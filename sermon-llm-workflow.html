@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>From Sermon Spark to Theological Depth · An LLM Workflow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --surface: #14141c;
+    --surface-2: #1c1c28;
+    --accent: #c9a227;
+    --accent-soft: #e8d5a3;
+    --text: #e8e6e3;
+    --text-dim: #a8a6a3;
+    --border: rgba(201, 162, 39, 0.2);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', system_ui, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+  
+  /* Hero */
+  .hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(ellipse at center, rgba(201,162,39,0.08) 0%, transparent 70%);
+    position: relative;
+    padding: 80px 24px;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 20h40M20 0v40" stroke="%23c9a227" stroke-width="0.2" opacity="0.15"/></pattern></defs><rect width="100" height="100" fill="url(%23g)"/></svg>');
+    opacity: 0.4;
+    pointer-events: none;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 8vw, 5.5rem);
+    font-weight: 800;
+    line-height: 1.05;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #fff 0%, var(--accent-soft) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero .subtitle {
+    font-size: 1.25rem;
+    color: var(--text-dim);
+    max-width: 640px;
+    margin-bottom: 32px;
+    font-weight: 300;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--accent);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  
+  /* Sections */
+  section { padding: 100px 0; }
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    margin-bottom: 16px;
+    color: #fff;
+  }
+  .section-intro {
+    color: var(--text-dim);
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin-bottom: 48px;
+  }
+  
+  /* Process flow */
+  .process {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+  }
+  .step {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    position: relative;
+    transition: transform 0.3s ease, border-color 0.3s;
+  }
+  .step:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+  }
+  .step-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--accent);
+    opacity: 0.3;
+    position: absolute;
+    top: 16px;
+    right: 24px;
+  }
+  .step h3 { font-size: 1.4rem; margin-bottom: 12px; }
+  .step p { color: var(--text-dim); font-size: 0.95rem; }
+  
+  /* Concepts */
+  .concepts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+  }
+  .concept {
+    background: linear-gradient(145deg, var(--surface), var(--surface-2));
+    border-radius: 20px;
+    padding: 36px;
+    border: 1px solid var(--border);
+    position: relative;
+    overflow: hidden;
+  }
+  .concept::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--accent);
+  }
+  .concept h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+  }
+  .concept .origin {
+    color: var(--accent);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 16px;
+  }
+  .concept p { color: var(--text-dim); margin-bottom: 12px; }
+  
+  /* Sermon connection */
+  .sermon-box {
+    background: var(--surface);
+    border-left: 4px solid var(--accent);
+    padding: 40px;
+    border-radius: 12px;
+    margin: 40px 0;
+  }
+  .sermon-box h3 { margin-bottom: 16px; }
+  .sermon-points { list-style: none; }
+  .sermon-points li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .sermon-points li:last-child { border-bottom: none; }
+  .sermon-points strong { color: var(--accent-soft); min-width: 140px; }
+  
+  /* Quote */
+  .quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    line-height: 1.4;
+    text-align: center;
+    max-width: 800px;
+    margin: 60px auto;
+    color: var(--accent-soft);
+    font-style: italic;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 60px 24px;
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  
+  @media (max-width: 768px) {
+    section { padding: 70px 0; }
+    .step-number { font-size: 2.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge">LLM × Scripture × Theology</div>
+  <h1>From Sermon Spark<br>to Theological Depth</h1>
+  <p class="subtitle">A living example of using large language models to take a Sunday morning message, research related ideas, and weave them back into the pastor’s own notes.</p>
+</div>
+
+<section>
+  <div class="container">
+    <h2>The Workflow</h2>
+    <p class="section-intro">One sermon. One curious question. One conversation that moved from the pulpit to Neoplatonism to the Fathers and back again—grounded the entire time in the actual notes the church published.</p>
+    
+    <div class="process">
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>The Spark</h3>
+        <p>A sermon on Philippians 2:3–6 titled “The Highest Became The Lowest.” The highest becoming the lowest. The mind of Christ. Humility that does not deny greatness.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>The Research</h3>
+        <p>Ask an LLM the conceptual question the sermon stirred: How is henosis different from kenosis? Then deepen it: compare theosis as well.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>The Return</h3>
+        <p>Hand the LLM the actual sermon notes from the church site and ask it to connect the research directly to what the pastor just taught.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface);">
+  <div class="container">
+    <h2>The Three Concepts</h2>
+    <p class="section-intro">What the conversation clarified, side by side.</p>
+    
+    <div class="concepts">
+      <div class="concept">
+        <div class="origin">Neoplatonism · Plotinus</div>
+        <h3>Henosis</h3>
+        <p>Mystical union or oneness with the One. An ascent of the soul through purification and contemplation toward simplicity, often described as the flight of the alone to the Alone.</p>
+        <p>The human soul is the primary agent rising.</p>
+      </div>
+      <div class="concept">
+        <div class="origin">Philippians 2 · Christian Theology</div>
+        <h3>Kenosis</h3>
+        <p>The self-emptying of Christ. He was in the form of God yet did not grasp equality as something to be exploited. He emptied himself by taking the form of a servant.</p>
+        <p>Descent of the divine Person in self-giving love. Addition of human nature, not subtraction of divinity.</p>
+      </div>
+      <div class="concept">
+        <div class="origin">Eastern Orthodoxy · 2 Peter 1:4</div>
+        <h3>Theosis</h3>
+        <p>Deification. Becoming partakers of the divine nature by grace, participating in God’s energies (not essence). Made possible by the Incarnation.</p>
+        <p>Synergistic: divine initiative + human cooperation. Christ’s kenosis opens the path; our own emptying of self-will is how we walk it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Tied Back to the Sermon</h2>
+    <p class="section-intro">The research was never allowed to float free. It was brought back to the exact notes published by the church.</p>
+    
+    <div class="sermon-box">
+      <h3>Waypoint Church · Bob Ingle · December 6, 2026<br>“The Highest Became The Lowest” · Philippians 2:3–6</h3>
+      <ul class="sermon-points">
+        <li><strong>Majesty</strong> Celebrate that he was in the form of God and did not count equality as something to be grasped. Full divine status, freely relinquished.</li>
+        <li><strong>Mindset</strong> Marvel that he did not deny his greatness in order to demonstrate humility (John 13 foot-washing). Kenosis as addition, not subtraction.</li>
+        <li><strong>Mandate</strong> Embrace the call: “Have this mind among yourselves.” Count others more significant. Let their needs influence our decisions.</li>
+      </ul>
+      <p style="margin-top: 20px; color: var(--text-dim);">Source: <a href="https://waypoint.info/notes" target="_blank">waypoint.info/notes</a></p>
+    </div>
+    
+    <p class="quote">“The humility we celebrate in Jesus should be the humility others experience in us.”</p>
+    
+    <p style="max-width: 700px; margin: 0 auto; color: var(--text-dim); text-align: center;">
+      The sermon is pastoral kenosis. The research showed why that kenosis is theologically distinctive (not henosis) and how it opens the door to theosis. The LLM’s job was to keep the two in conversation without letting the technical terms replace the pastor’s actual words.
+    </p>
+  </div>
+</section>
+
+<section style="background: var(--surface);">
+  <div class="container">
+    <h2>Why This Pattern Works</h2>
+    <div class="process" style="margin-top: 40px;">
+      <div class="step">
+        <h3>Grounded</h3>
+        <p>Always returns to primary sources—the actual sermon notes, the biblical text, historical definitions—rather than floating in abstraction.</p>
+      </div>
+      <div class="step">
+        <h3>Personal</h3>
+        <p>Starts from what stirred you in the room that morning, not from a generic “tell me about Philippians 2.”</p>
+      </div>
+      <div class="step">
+        <h3>Shareable</h3>
+        <p>Produces something you can hand to a friend or small group: “Here’s what I was thinking about after the sermon, and how I explored it.”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Created as a living example of LLM-assisted theological reflection.<br>
+    Hosted on <a href="https://github.com/cjfogerty/fogertycommunity">fogertycommunity</a> · December 2026</p>
+  </div>
+</footer>
+
+</body>
+</html>
