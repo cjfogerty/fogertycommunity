@@ -1,15 +1,20 @@
 {
  "meta": {
-  "generated": "2026-12-13T16:45:00-06:00",
+  "generated": "2026-12-13T17:07:06-06:00",
   "last_updated": "2026-12-13",
   "changes": [
-   "Initial report"
+   "Added a state toggle (Illinois / Missouri / Michigan) at the top. It remembers your last pick.",
+   "New region: Michigan around Grand Rapids (out to about an hour) with 19 new listings.",
+   "Missouri now includes St. Louis County, northern Jefferson County and eastern Franklin County, plus a larger-lot sweep of St. Louis County: 20 new listings.",
+   "Acreage is on every card. It was filled in for 50 saved Zillow homes from their listing pages; 8 records still show 'acres n/a'.",
+   "All 21 listings from the first report were re-checked and are still active at the same prices; no price or status changes on your saved Zillow homes today."
   ],
   "notes": "Distances are rough driving miles (straight-line from town center x1.25, rounded to 5). Fields are null when the listing does not state them.",
   "criteria": {
    "IL": "Around Knox County: 2+ acres with timber, land or home, up to $650K, no floor (top priority)",
-   "MO_homes": "$350K-$650K, 3+ beds, 2+ baths: St. Charles, west St. Louis, Lincoln, Pike, Ralls/Marion counties",
-   "MO_land": "Acreage at or under $650K in those areas, wooded preferred"
+   "MO_homes": "$350K-$650K, 3+ beds, 2+ baths: St. Louis, St. Charles, N. Jefferson (to about Hillsboro/Festus), E. Franklin, Lincoln, Pike, Ralls/Marion counties",
+   "MO_land": "Acreage at or under $650K in those areas, wooded preferred",
+   "MI": "Greater Grand Rapids out to about an hour: homes $350K-$650K, 3+ beds, 2+ baths; land at or under $650K; wooded ranks highest"
   }
  },
  "listings": [
@@ -52,7 +57,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "whitetail-2325-100th-st-monmouth",
@@ -93,7 +99,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landandfarm-43170340",
@@ -134,7 +141,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landandfarm-38220823",
@@ -175,7 +183,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5332775",
@@ -216,7 +225,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "whitetail-2310-100th-st-monmouth",
@@ -261,7 +271,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5489070",
@@ -304,7 +315,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5713235",
@@ -347,7 +359,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5701168",
@@ -388,7 +401,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5565011",
@@ -429,7 +443,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5600933",
@@ -470,7 +485,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landandfarm-42465664",
@@ -515,7 +531,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5429216",
@@ -562,7 +579,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5708144",
@@ -606,7 +624,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5719693",
@@ -647,7 +666,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5704192",
@@ -688,7 +708,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5716509",
@@ -729,7 +750,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5651980",
@@ -773,7 +795,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5428383",
@@ -814,7 +837,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5428334",
@@ -855,7 +879,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "landsearch-5615769",
@@ -896,7 +921,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "listing page"
   },
   {
    "id": "zpid-67511528",
@@ -921,7 +947,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 4.87,
    "land_only": false,
    "beds": 3,
    "baths": 3,
@@ -937,7 +963,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-59947500",
@@ -962,7 +989,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 4.75,
    "land_only": false,
    "beds": 3,
    "baths": 3,
@@ -978,7 +1005,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-101713766",
@@ -1003,7 +1031,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 10,
    "land_only": false,
    "beds": 3,
    "baths": 2,
@@ -1019,7 +1047,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-2571838",
@@ -1044,7 +1073,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 3.1,
    "land_only": false,
    "beds": 3,
    "baths": 3,
@@ -1060,7 +1089,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-2879633",
@@ -1085,7 +1115,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 3.44,
    "land_only": false,
    "beds": 3,
    "baths": 3,
@@ -1101,7 +1131,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-2781522",
@@ -1126,7 +1157,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 6.44,
    "land_only": false,
    "beds": 3,
    "baths": 3,
@@ -1142,7 +1173,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-101692743",
@@ -1167,7 +1199,7 @@
      "status": "pending"
     }
    ],
-   "acres": null,
+   "acres": 10.08,
    "land_only": false,
    "beds": 3,
    "baths": 2,
@@ -1183,7 +1215,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-12-13",
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-101706985",
@@ -1208,7 +1241,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 6.1,
    "land_only": false,
    "beds": 3,
    "baths": 2,
@@ -1224,7 +1257,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-61179520",
@@ -1249,7 +1283,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 1,
    "land_only": false,
    "beds": 6,
    "baths": 4,
@@ -1265,7 +1299,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-2551515",
@@ -1290,7 +1325,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 4,
    "land_only": false,
    "beds": 4,
    "baths": 3,
@@ -1306,7 +1341,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-125690544",
@@ -1331,7 +1367,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 5.24,
    "land_only": false,
    "beds": 4,
    "baths": 3,
@@ -1347,7 +1383,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-2552988",
@@ -1372,7 +1409,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 3.04,
    "land_only": false,
    "beds": 3,
    "baths": 3,
@@ -1388,7 +1425,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-2553111",
@@ -1413,7 +1451,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 3,
    "land_only": false,
    "beds": 4,
    "baths": 4,
@@ -1429,7 +1467,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-2552709",
@@ -1454,7 +1493,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 3.23,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -1470,7 +1509,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-2567405",
@@ -1495,7 +1535,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 4.06,
    "land_only": false,
    "beds": 3,
    "baths": 4,
@@ -1511,7 +1551,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91376737",
@@ -1536,7 +1577,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 0.27,
    "land_only": false,
    "beds": 5,
    "baths": 3,
@@ -1552,7 +1593,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91378727",
@@ -1577,7 +1619,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.3,
    "land_only": false,
    "beds": 4,
    "baths": 3,
@@ -1593,7 +1635,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-11-05",
    "sold_date": "2026-11-05",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-95192465",
@@ -1618,7 +1661,7 @@
      "status": "off market"
     }
    ],
-   "acres": null,
+   "acres": 3.86,
    "land_only": false,
    "beds": 5,
    "baths": 3,
@@ -1634,7 +1677,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91378402",
@@ -1659,7 +1703,7 @@
      "status": "pending"
     }
    ],
-   "acres": null,
+   "acres": 0.5,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -1675,7 +1719,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91378356",
@@ -1700,7 +1745,7 @@
      "status": "pending"
     }
    ],
-   "acres": null,
+   "acres": 0.17,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -1716,7 +1761,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
   },
   {
    "id": "zpid-91384517",
@@ -1757,7 +1803,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-10-09",
    "sold_date": "2026-10-09",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": null
   },
   {
    "id": "zpid-91384582",
@@ -1798,7 +1845,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-10-02",
    "sold_date": "2026-10-02",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": null
   },
   {
    "id": "zpid-91381003",
@@ -1823,7 +1871,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.3,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -1839,7 +1887,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-09-21",
    "sold_date": "2026-09-21",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91382802",
@@ -1864,7 +1913,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 2.61,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -1880,7 +1929,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-09-25",
    "sold_date": "2026-09-25",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91373557",
@@ -1905,7 +1955,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 1,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -1921,7 +1971,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-10-06",
    "sold_date": "2026-10-06",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-127030592",
@@ -1962,7 +2013,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-08-14",
    "sold_date": "2026-08-14",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": null
   },
   {
    "id": "zpid-84775320",
@@ -1987,7 +2039,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 16.3,
    "land_only": false,
    "beds": 4,
    "baths": 3,
@@ -2003,7 +2055,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-09-30",
    "sold_date": "2026-09-30",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-2065146635",
@@ -2028,7 +2081,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 0.96,
    "land_only": false,
    "beds": 4,
    "baths": 3,
@@ -2044,7 +2097,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-124909774",
@@ -2069,7 +2123,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.25,
    "land_only": false,
    "beds": 4,
    "baths": 1,
@@ -2085,7 +2139,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-10-05",
    "sold_date": "2026-10-05",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91385678",
@@ -2110,7 +2165,7 @@
      "status": "off market"
     }
    ],
-   "acres": null,
+   "acres": 0.22,
    "land_only": false,
    "beds": 3,
    "baths": 3,
@@ -2126,7 +2181,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
   },
   {
    "id": "zpid-2055226054",
@@ -2151,7 +2207,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 2.31,
    "land_only": true,
    "beds": null,
    "baths": null,
@@ -2167,7 +2223,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91375030",
@@ -2192,7 +2249,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.48,
    "land_only": false,
    "beds": 3,
    "baths": 2,
@@ -2208,7 +2265,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-11-10",
    "sold_date": "2026-11-10",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91376133",
@@ -2233,7 +2291,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.35,
    "land_only": false,
    "beds": 4,
    "baths": 4,
@@ -2249,7 +2307,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-09-02",
    "sold_date": "2026-09-02",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91381245",
@@ -2274,7 +2333,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.36,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -2290,7 +2349,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-10-06",
    "sold_date": "2026-10-06",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91380311",
@@ -2315,7 +2375,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.23,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -2331,7 +2391,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-08-13",
    "sold_date": "2026-08-13",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
   },
   {
    "id": "zpid-91377349",
@@ -2356,7 +2417,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 0.3,
    "land_only": false,
    "beds": 5,
    "baths": 4,
@@ -2372,7 +2433,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-115757880",
@@ -2397,7 +2459,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 1,
    "land_only": false,
    "beds": 4,
    "baths": 3,
@@ -2413,7 +2475,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91385089",
@@ -2438,7 +2501,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 0.22,
    "land_only": false,
    "beds": 5,
    "baths": 5,
@@ -2454,7 +2517,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
   },
   {
    "id": "zpid-115757896",
@@ -2479,7 +2543,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 1.47,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -2495,7 +2559,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-06-25",
    "sold_date": "2026-06-25",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-76842140",
@@ -2520,7 +2585,7 @@
      "status": "off market"
     }
    ],
-   "acres": null,
+   "acres": 1.96,
    "land_only": false,
    "beds": 5,
    "baths": 3,
@@ -2536,7 +2601,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91381216",
@@ -2561,7 +2627,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 0.25,
    "land_only": false,
    "beds": 6,
    "baths": 2,
@@ -2577,7 +2643,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91381244",
@@ -2618,7 +2685,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": null
   },
   {
    "id": "zpid-91379107",
@@ -2643,7 +2711,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.25,
    "land_only": false,
    "beds": 3,
    "baths": 2,
@@ -2659,7 +2727,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-08-25",
    "sold_date": "2026-08-25",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91373081",
@@ -2684,7 +2753,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.95,
    "land_only": false,
    "beds": 4,
    "baths": 4,
@@ -2700,7 +2769,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-07-28",
    "sold_date": "2026-07-28",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-460274247",
@@ -2736,7 +2806,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": null
   },
   {
    "id": "zpid-91370465",
@@ -2761,7 +2832,7 @@
      "status": "active"
     }
    ],
-   "acres": null,
+   "acres": 6.2,
    "land_only": false,
    "beds": 3,
    "baths": 2,
@@ -2777,7 +2848,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91386870",
@@ -2802,7 +2874,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.3,
    "land_only": false,
    "beds": 5,
    "baths": 2,
@@ -2818,7 +2890,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-07-24",
    "sold_date": "2026-07-24",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-250555019",
@@ -2843,7 +2916,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 1.77,
    "land_only": null,
    "beds": null,
    "baths": null,
@@ -2859,7 +2932,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-04-28",
    "sold_date": "2026-04-28",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-84771348",
@@ -2884,7 +2958,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.31,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -2900,7 +2974,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-05-21",
    "sold_date": "2026-05-21",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91375247",
@@ -2925,7 +3000,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.42,
    "land_only": false,
    "beds": 3,
    "baths": 2,
@@ -2941,7 +3016,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-04-24",
    "sold_date": "2026-04-24",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-91379050",
@@ -2982,7 +3058,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-09-25",
    "sold_date": "2026-09-25",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": null
   },
   {
    "id": "zpid-115760016",
@@ -3007,7 +3084,7 @@
      "status": "off market"
     }
    ],
-   "acres": null,
+   "acres": 0.2,
    "land_only": false,
    "beds": null,
    "baths": null,
@@ -3023,7 +3100,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
   },
   {
    "id": "zpid-91377346",
@@ -3048,7 +3126,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 0.2,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -3064,7 +3142,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-06-29",
    "sold_date": "2026-06-29",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
   },
   {
    "id": "zpid-91375219",
@@ -3105,7 +3184,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": null
   },
   {
    "id": "zpid-91370994",
@@ -3130,7 +3210,7 @@
      "status": "sold"
     }
    ],
-   "acres": null,
+   "acres": 2,
    "land_only": false,
    "beds": 4,
    "baths": 2,
@@ -3146,7 +3226,8 @@
    "last_checked": "2026-12-13",
    "status_changed": "2026-04-29",
    "sold_date": "2026-04-29",
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size"
   },
   {
    "id": "zpid-49685996",
@@ -3171,7 +3252,7 @@
      "status": "off market"
     }
    ],
-   "acres": null,
+   "acres": 0.24,
    "land_only": false,
    "beds": 4,
    "baths": 3,
@@ -3187,7 +3268,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
   },
   {
    "id": "zpid-81430469",
@@ -3228,7 +3310,8 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": null
   },
   {
    "id": "zpid-2892354",
@@ -3253,7 +3336,7 @@
      "status": "off market"
     }
    ],
-   "acres": null,
+   "acres": 0.23,
    "land_only": false,
    "beds": 3,
    "baths": 2,
@@ -3269,7 +3352,1753 @@
    "last_checked": "2026-12-13",
    "status_changed": null,
    "sold_date": null,
-   "removed_date": null
+   "removed_date": null,
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
+  },
+  {
+   "id": "landsearch-5524863",
+   "address": "8967 18 Mile Rd NE, Cedar Springs, MI 49319",
+   "town": "Cedar Springs",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.landsearch.com/properties/8967-18-mile-rd-ne-cedar-springs-mi-49319/5524863",
+   "source": "LandSearch",
+   "price": 599900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 599900
+    }
+   ],
+   "price_note": "$50.1k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 20,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2160,
+   "year_built": 1870,
+   "structures": [
+    "garage (built from original barn's wood)",
+    "shed"
+   ],
+   "woods_note": "Hidden pond; timber not described",
+   "highlights": "1870 home with wood beams and wainscotting",
+   "distance_mi": 25,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Aug 26, 2026"
+  },
+  {
+   "id": "landsearch-5605161",
+   "address": "410 20 Mile Rd NE, Cedar Springs, MI 49319",
+   "town": "Cedar Springs",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.landsearch.com/properties/410-20-mile-rd-ne-cedar-springs-mi-49319/5605161",
+   "source": "LandSearch",
+   "price": 625000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 625000
+    }
+   ],
+   "price_note": "$20k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 20,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1720,
+   "year_built": 1955,
+   "structures": [
+    "pole barn",
+    "garage",
+    "barn"
+   ],
+   "woods_note": "Part tillable, part wooded hobby farm; borders 6,000+ acres of state land",
+   "highlights": "Near Spring Lake and Duke Creek; trout stream mentioned",
+   "distance_mi": 25,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 3, 2026"
+  },
+  {
+   "id": "landsearch-5627904",
+   "address": "15378 Larsen Ave NE, Gowen, MI 49326",
+   "town": "Gowen",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.landsearch.com/properties/15378-larsen-ave-ne-gowen-mi-49326/5627904",
+   "source": "LandSearch",
+   "price": 529900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 529900
+    }
+   ],
+   "price_note": "$10k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 20,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1727,
+   "year_built": 2000,
+   "structures": [
+    "36x80 pole barn",
+    "outbuilding",
+    "garage"
+   ],
+   "woods_note": "Nearly 20 acres of wooded hunting property",
+   "highlights": null,
+   "distance_mi": 30,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 15, 2026"
+  },
+  {
+   "id": "landsearch-5539188",
+   "address": "15415 Simmons Ave NE, Cedar Springs, MI 49319",
+   "town": "Cedar Springs",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.landsearch.com/properties/15415-simmons-ave-ne-cedar-springs-mi-49319/5539188",
+   "source": "LandSearch",
+   "price": 545000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 545000
+    }
+   ],
+   "price_note": "$54k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 10,
+   "land_only": false,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2597,
+   "year_built": 1976,
+   "structures": [
+    "pole barn",
+    "2-car attached garage"
+   ],
+   "woods_note": "Lot features: level, tillable, wooded",
+   "highlights": "Fenced",
+   "distance_mi": 25,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Sept 3, 2026"
+  },
+  {
+   "id": "landsearch-5705315",
+   "address": "6168 W River Dr NE, Belmont, MI 49306",
+   "town": "Belmont",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.landsearch.com/properties/6168-w-river-dr-ne-belmont-mi-49306/5705315",
+   "source": "LandSearch",
+   "price": 460000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 460000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 15.6,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2462,
+   "year_built": 1969,
+   "structures": [
+    "pole barn",
+    "workshop",
+    "garage"
+   ],
+   "woods_note": "Lot features: wooded, wetland area",
+   "highlights": "Rockford schools",
+   "distance_mi": 10,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 20, 2026"
+  },
+  {
+   "id": "landsearch-5712460",
+   "address": "1440 Fero Ave NE, Lowell, MI 49331",
+   "town": "Lowell",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.landsearch.com/properties/1440-fero-ave-ne-lowell-mi-49331/5712460",
+   "source": "LandSearch",
+   "price": 599900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 599900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 5,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2554,
+   "year_built": 1979,
+   "structures": [
+    "30x40 pole barn",
+    "shed",
+    "garage"
+   ],
+   "woods_note": "Bass-stocked pond, winding creek and owner-made trails; timber not described",
+   "highlights": "Walkout ranch; listed Dec 2",
+   "distance_mi": 15,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 2, 2026"
+  },
+  {
+   "id": "landsearch-5702702",
+   "address": "4685 13 Mile Rd NE, Rockford, MI 49341",
+   "town": "Rockford",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.landsearch.com/properties/4685-13-mile-rd-ne-rockford-mi-49341/5702702",
+   "source": "LandSearch",
+   "price": 479900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 479900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 3.79,
+   "land_only": false,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 2520,
+   "year_built": 1985,
+   "structures": [
+    "garage",
+    "pole barn",
+    "workshop"
+   ],
+   "woods_note": "Wooded lot (Algoma Township)",
+   "highlights": "Fenced yard and pool mentioned",
+   "distance_mi": 20,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 24, 2026"
+  },
+  {
+   "id": "landsearch-5634844",
+   "address": "903 E Mill St, Hastings, MI 49058",
+   "town": "Hastings",
+   "state": "MI",
+   "county": "Barry",
+   "url": "https://www.landsearch.com/properties/903-e-mill-st-hastings-mi-49058/5634844",
+   "source": "LandSearch",
+   "price": 554900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 554900
+    }
+   ],
+   "price_note": "$20k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 17.1,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2136,
+   "year_built": 1890,
+   "structures": [
+    "garage",
+    "shed"
+   ],
+   "woods_note": "16 acres of woods with trails",
+   "highlights": "1890 home",
+   "distance_mi": 35,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 19, 2026"
+  },
+  {
+   "id": "landsearch-5669098",
+   "address": "9651 Gold Lake Rd, Belding, MI 48809",
+   "town": "Belding",
+   "state": "MI",
+   "county": "Ionia",
+   "url": "https://www.landsearch.com/properties/9651-gold-lake-rd-belding-mi-48809/5669098",
+   "source": "LandSearch",
+   "price": 599000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 599000
+    }
+   ],
+   "price_note": "$16k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 10.3,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2461,
+   "year_built": 1996,
+   "structures": [
+    "2-car attached garage"
+   ],
+   "woods_note": "Pond and creek; lot features: wooded, recreational",
+   "highlights": null,
+   "distance_mi": 25,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 31, 2026"
+  },
+  {
+   "id": "landsearch-5436520",
+   "address": "100 W Musgrove Hwy, Lake Odessa, MI 48849",
+   "town": "Lake Odessa",
+   "state": "MI",
+   "county": "Ionia",
+   "url": "https://www.landsearch.com/properties/100-w-musgrove-hwy-lake-odessa-mi-48849/5436520",
+   "source": "LandSearch",
+   "price": 550000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 550000
+    }
+   ],
+   "price_note": "$25k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 20,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3471,
+   "year_built": 1970,
+   "structures": [
+    "garage",
+    "outbuilding",
+    "workshop"
+   ],
+   "woods_note": "Lot features: wooded, wetland, recreational",
+   "highlights": "Listed as recreational land with home",
+   "distance_mi": 40,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "July 14, 2026"
+  },
+  {
+   "id": "landsearch-5717596",
+   "address": "496 Leboeuf Ln, Wayland, MI 49348",
+   "town": "Wayland",
+   "state": "MI",
+   "county": "Allegan",
+   "url": "https://www.landsearch.com/properties/496-leboeuf-ln-wayland-mi-49348/5717596",
+   "source": "LandSearch",
+   "price": 599900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 599900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 7.45,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2310,
+   "year_built": 1999,
+   "structures": [
+    "workshop",
+    "barn",
+    "garage"
+   ],
+   "woods_note": "Spring-fed pond; timber not described",
+   "highlights": "Homesteading setup; listed Dec 5",
+   "distance_mi": 30,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 5, 2026"
+  },
+  {
+   "id": "landsearch-5675274",
+   "address": "1856 N Wisner Ave, White Cloud, MI 49349",
+   "town": "White Cloud",
+   "state": "MI",
+   "county": "Newaygo",
+   "url": "https://www.landsearch.com/properties/1856-n-wisner-ave-white-cloud-mi-49349/5675274",
+   "source": "LandSearch",
+   "price": 589000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 589000
+    }
+   ],
+   "price_note": "$11k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 13,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2878,
+   "year_built": 2017,
+   "structures": [
+    "garage",
+    "barn",
+    "shed"
+   ],
+   "woods_note": "13 rolling wooded acres adjoining Manistee National Forest",
+   "highlights": "2017 custom ranch",
+   "distance_mi": 55,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 9, 2026"
+  },
+  {
+   "id": "landsearch-5549927",
+   "address": "15833 Meddler Ave NE, Cedar Springs, MI 49319",
+   "town": "Cedar Springs",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.landsearch.com/properties/15833-meddler-ave-ne-cedar-springs-mi-49319/5549927",
+   "source": "LandSearch",
+   "price": 449000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 449000
+    }
+   ],
+   "price_note": "$10k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 27,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Listed in LandSearch's wooded-land category",
+   "highlights": null,
+   "distance_mi": 30,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Sept 9, 2026"
+  },
+  {
+   "id": "landsearch-5640808",
+   "address": "8747 Vergennes St SE, Ada, MI 49506",
+   "town": "Ada",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.landsearch.com/properties/8747-vergennes-st-se-ada-mi-49506/5640808",
+   "source": "LandSearch",
+   "price": 525000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 525000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 7,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Heavily wooded, private",
+   "highlights": "Rolling hills",
+   "distance_mi": 15,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 22, 2026"
+  },
+  {
+   "id": "landsearch-5490861",
+   "address": "1099 Lincoln Rd, Allegan, MI 49010",
+   "town": "Allegan",
+   "state": "MI",
+   "county": "Allegan",
+   "url": "https://www.landsearch.com/properties/1099-lincoln-rd-allegan-mi-49010/5490861",
+   "source": "LandSearch",
+   "price": 599900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 599900
+    }
+   ],
+   "price_note": "$100k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 35.2,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Dense woods",
+   "highlights": null,
+   "distance_mi": 40,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Aug 16, 2026"
+  },
+  {
+   "id": "landsearch-5631612",
+   "address": "136th Ave, Hamilton, MI 49419",
+   "town": "Hamilton",
+   "state": "MI",
+   "county": "Allegan",
+   "url": "https://www.landsearch.com/properties/136th-ave-hamilton-mi-49419/5631612",
+   "source": "LandSearch",
+   "price": 530000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 530000
+    }
+   ],
+   "price_note": "$40k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 30.4,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Primarily wooded; buildable",
+   "highlights": "Hunting and recreation",
+   "distance_mi": 30,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 18, 2026"
+  },
+  {
+   "id": "landsearch-5398101",
+   "address": "7758 Riverside Dr, Saranac, MI 48881",
+   "town": "Saranac",
+   "state": "MI",
+   "county": "Ionia",
+   "url": "https://www.landsearch.com/properties/7758-riverside-dr-saranac-mi-48881/5398101",
+   "source": "LandSearch",
+   "price": 494900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 494900
+    }
+   ],
+   "price_note": "$5k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 45,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Woods, pasture, pond, food plots, trails",
+   "highlights": "900+ ft of Grand River frontage",
+   "distance_mi": 30,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "July 8, 2026"
+  },
+  {
+   "id": "landsearch-5464023",
+   "address": "Barry County, Hastings, MI 49058",
+   "town": "Hastings",
+   "state": "MI",
+   "county": "Barry",
+   "url": "https://www.landsearch.com/properties/hastings-mi-49058/5464023",
+   "source": "LandSearch",
+   "price": 295000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 295000
+    }
+   ],
+   "price_note": "$35k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 26.3,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Mature hardwoods and pines on rolling land",
+   "highlights": null,
+   "distance_mi": 35,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Aug 4, 2026"
+  },
+  {
+   "id": "landsearch-5567731",
+   "address": "168th Ave, Spring Lake, MI 49456",
+   "town": "Spring Lake",
+   "state": "MI",
+   "county": "Ottawa",
+   "url": "https://www.landsearch.com/properties/168th-ave-spring-lake-mi-49456/5567731",
+   "source": "LandSearch",
+   "price": 330000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 330000
+    }
+   ],
+   "price_note": "$45k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 21,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Listed in LandSearch's wooded-land category",
+   "highlights": "Recreational and residential land",
+   "distance_mi": 35,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Sept 16, 2026"
+  },
+  {
+   "id": "landsearch-5562722",
+   "address": "5080 Hillcrest Rd, Arnold, MO 63010",
+   "town": "Arnold",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/5080-hillcrest-rd-arnold-mo-63010/5562722",
+   "source": "LandSearch",
+   "price": 525000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 525000
+    }
+   ],
+   "price_note": "$25k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 26.5,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1087,
+   "year_built": 1936,
+   "structures": [
+    "garage",
+    "barn"
+   ],
+   "woods_note": "Heavily wooded; nearly 27 acres of mature woods",
+   "highlights": "1936 home; level buildable ground",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Sept 16, 2026"
+  },
+  {
+   "id": "landsearch-5645345",
+   "address": "10224 Cedar Tree Ln, Dittmer, MO 63023",
+   "town": "Dittmer",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/10224-cedar-tree-ln-dittmer-mo-63023/5645345",
+   "source": "LandSearch",
+   "price": 589000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 589000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 20.8,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1496,
+   "year_built": 1999,
+   "structures": [
+    "garage"
+   ],
+   "woods_note": "Private woods, small pond, wet-weather creek",
+   "highlights": null,
+   "distance_mi": 35,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 26, 2026"
+  },
+  {
+   "id": "landsearch-5592394",
+   "address": "6606 Old Lemay Ferry Rd, Imperial, MO 63052",
+   "town": "Imperial",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/6606-old-lemay-ferry-rd-imperial-mo-63052/5592394",
+   "source": "LandSearch",
+   "price": 351170,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 351170
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 59,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Timbered hunting property",
+   "highlights": "Hunting tract with visible deer sign",
+   "distance_mi": 30,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Sept 30, 2026"
+  },
+  {
+   "id": "landsearch-5516509",
+   "address": "Monticello Ct, House Springs, MO 63051",
+   "town": "House Springs",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/monticello-ct-house-springs-mo-63051/5516509",
+   "source": "LandSearch",
+   "price": 560000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 560000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 54.7,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Mature hardwood timber",
+   "highlights": "Estate or hunting tract",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "June 22, 2026"
+  },
+  {
+   "id": "landsearch-5621816",
+   "address": "17 Ashwood Dr, Fenton, MO 63026",
+   "town": "Fenton",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/17-ashwood-dr-fenton-mo-63026/5621816",
+   "source": "LandSearch",
+   "price": 445000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 445000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 2.66,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Mature trees; unincorporated Jefferson County",
+   "highlights": "Near I-44 and Gravois Bluffs",
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 14, 2026"
+  },
+  {
+   "id": "landsearch-5705809",
+   "address": "110 Summerset Ln, Festus, MO 63028",
+   "town": "Festus",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/110-summerset-ln-festus-mo-63028/5705809",
+   "source": "LandSearch",
+   "price": 489900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 489900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 4.2,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2374,
+   "year_built": 1978,
+   "structures": [
+    "garage",
+    "workshop"
+   ],
+   "woods_note": "Mix of open yard, mature woods and a wet-weather creek",
+   "highlights": "Cul-de-sac",
+   "distance_mi": 40,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 29, 2026"
+  },
+  {
+   "id": "landsearch-5672255",
+   "address": "10144 Kelemen Farms W, Big River Township, MO 63023",
+   "town": "Big River Township",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/10144-kelemen-farms-w-big-river-township-mo-63023/5672255",
+   "source": "LandSearch",
+   "price": 439900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 439900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 5.12,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1656,
+   "year_built": 2023,
+   "structures": [
+    "garage"
+   ],
+   "woods_note": "Timber not described",
+   "highlights": "2023 build",
+   "distance_mi": 40,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 9, 2026"
+  },
+  {
+   "id": "landsearch-5612932",
+   "address": "675 Rocky Top Rd, Pacific, MO 63069",
+   "town": "Pacific",
+   "state": "MO",
+   "county": "Franklin",
+   "url": "https://www.landsearch.com/properties/675-rocky-top-rd-pacific-mo-63069/5612932",
+   "source": "LandSearch",
+   "price": 365000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 365000
+    }
+   ],
+   "price_note": "$5k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 3.65,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1584,
+   "year_built": 1987,
+   "structures": [],
+   "woods_note": "Wooded, private, many trees",
+   "highlights": "Walk-out basement ranch",
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 9, 2026"
+  },
+  {
+   "id": "landsearch-5552439",
+   "address": "119 Willow Creek Rd, Union, MO 63084",
+   "town": "Union",
+   "state": "MO",
+   "county": "Franklin",
+   "url": "https://www.landsearch.com/properties/119-willow-creek-rd-union-mo-63084/5552439",
+   "source": "LandSearch",
+   "price": 599000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 599000
+    }
+   ],
+   "price_note": "$21k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 3.8,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1716,
+   "year_built": 1990,
+   "structures": [
+    "garage"
+   ],
+   "woods_note": "Adjoins a wooded area",
+   "highlights": "Sauna included",
+   "distance_mi": 35,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Sept 11, 2026"
+  },
+  {
+   "id": "landsearch-5133734",
+   "address": "Franklin County, Villa Ridge, MO 63089",
+   "town": "Villa Ridge",
+   "state": "MO",
+   "county": "Franklin",
+   "url": "https://www.landsearch.com/properties/villa-ridge-mo-63089/5133734",
+   "source": "LandSearch",
+   "price": 315000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 315000
+    }
+   ],
+   "price_note": "$2k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 18.2,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Pond; pasture; wooded nearby",
+   "highlights": "Gently rolling",
+   "distance_mi": 25,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Mar 26, 2026"
+  },
+  {
+   "id": "landsearch-5721618",
+   "address": "109 Lamar Pkwy, Pacific, MO 63069",
+   "town": "Pacific",
+   "state": "MO",
+   "county": "Franklin",
+   "url": "https://www.landsearch.com/properties/109-lamar-pkwy-pacific-mo-63069/5721618",
+   "source": "LandSearch",
+   "price": 499900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 499900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 7.1,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot features: many trees",
+   "highlights": "Brush Creek community; listed Dec 8",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 8, 2026"
+  },
+  {
+   "id": "landsearch-5708129",
+   "address": "364 Whispering Forest Ln, Pacific, MO 63069",
+   "town": "Pacific",
+   "state": "MO",
+   "county": "Franklin",
+   "url": "https://www.landsearch.com/properties/364-whispering-forest-ln-pacific-mo-63069/5708129",
+   "source": "LandSearch",
+   "price": 525000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 525000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 2.6,
+   "land_only": false,
+   "beds": 5,
+   "baths": 3.5,
+   "sqft": 3825,
+   "year_built": 2002,
+   "structures": [
+    "garage"
+   ],
+   "woods_note": "Trees and woods surround the home",
+   "highlights": "Cul-de-sac",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 1, 2026"
+  },
+  {
+   "id": "landsearch-5719704",
+   "address": "3536 Aitch Rd, Union, MO 63084",
+   "town": "Union",
+   "state": "MO",
+   "county": "Franklin",
+   "url": "https://www.landsearch.com/properties/3536-aitch-rd-union-mo-63084/5719704",
+   "source": "LandSearch",
+   "price": 399000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 399000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 7.44,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2370,
+   "year_built": 2008,
+   "structures": [
+    "garage"
+   ],
+   "woods_note": "Mature woodlands on a secluded lot; pond",
+   "highlights": "Listed Dec 6",
+   "distance_mi": 35,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 6, 2026"
+  },
+  {
+   "id": "landsearch-5627180",
+   "address": "8910 Moss Farms Rd, Hillsboro, MO 63050",
+   "town": "Hillsboro",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/8910-moss-farms-rd-hillsboro-mo-63050/5627180",
+   "source": "LandSearch",
+   "price": 650000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 650000
+    }
+   ],
+   "price_note": "$10k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 4.6,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 3528,
+   "year_built": 2004,
+   "structures": [
+    "garage"
+   ],
+   "woods_note": "Private pond; woods not described",
+   "highlights": "At the $650K cap",
+   "distance_mi": 30,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 16, 2026"
+  },
+  {
+   "id": "landsearch-5668266",
+   "address": "18337 Acorn Ridge Rd, Wildwood, MO 63069",
+   "town": "Wildwood",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.landsearch.com/properties/18337-acorn-ridge-rd-wildwood-mo-63069/5668266",
+   "source": "LandSearch",
+   "price": 599999,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 599999
+    }
+   ],
+   "price_note": "$49.9k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 7,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2706,
+   "year_built": 1976,
+   "structures": [
+    "garage"
+   ],
+   "woods_note": "Pond with a mix of wooded acreage and open ground",
+   "highlights": "St. Louis County",
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 6, 2026"
+  },
+  {
+   "id": "landsearch-5640591",
+   "address": "1444 Eagle Ridge Rd, Wildwood, MO 63038",
+   "town": "Wildwood",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.landsearch.com/properties/1444-eagle-ridge-rd-wildwood-mo-63038/5640591",
+   "source": "LandSearch",
+   "price": 599900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 599900
+    }
+   ],
+   "price_note": "$25.1k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 3.68,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3052,
+   "year_built": 1977,
+   "structures": [
+    "garage"
+   ],
+   "woods_note": "Adjoins wooded area and common ground",
+   "highlights": "St. Louis County",
+   "distance_mi": 10,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 23, 2026"
+  },
+  {
+   "id": "landsearch-5643926",
+   "address": "19539 St Albans Rd, Wildwood, MO 63038",
+   "town": "Wildwood",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.landsearch.com/properties/19539-st-albans-rd-wildwood-mo-63038/5643926",
+   "source": "LandSearch",
+   "price": 550000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 550000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 11.4,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Timber not described",
+   "highlights": "St. Louis County",
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Oct 24, 2026"
+  },
+  {
+   "id": "landsearch-5685060",
+   "address": "5624 Hunters Ford Rd, Eureka, MO 63069",
+   "town": "Eureka",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.landsearch.com/properties/5624-hunters-ford-rd-eureka-mo-63069/5685060",
+   "source": "LandSearch",
+   "price": 380000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 380000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 3.26,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2019,
+   "year_built": 1970,
+   "structures": [
+    "garage",
+    "shed"
+   ],
+   "woods_note": "Rolling, wooded acres; koi pond",
+   "highlights": "St. Louis County",
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 15, 2026"
+  },
+  {
+   "id": "landsearch-5700651",
+   "address": "4879 Lookout Mtn, High Ridge, MO 63049",
+   "town": "High Ridge",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/4879-lookout-mtn-high-ridge-mo-63049/5700651",
+   "source": "LandSearch",
+   "price": 475000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 475000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 30,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Wildrose Creek along the property; woods not described",
+   "highlights": null,
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 24, 2026"
+  },
+  {
+   "id": "landsearch-5493057",
+   "address": "3700 Pioneer Dr, Imperial, MO 63052",
+   "town": "Imperial",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.landsearch.com/properties/3700-pioneer-dr-imperial-mo-63052/5493057",
+   "source": "LandSearch",
+   "price": 500000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 500000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 40,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Heavy woods",
+   "highlights": null,
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Aug 18, 2026"
   }
  ]
 }
