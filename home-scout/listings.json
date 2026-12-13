@@ -1,0 +1,3275 @@
+{
+ "meta": {
+  "generated": "2026-12-13T16:45:00-06:00",
+  "last_updated": "2026-12-13",
+  "changes": [
+   "Initial report"
+  ],
+  "notes": "Distances are rough driving miles (straight-line from town center x1.25, rounded to 5). Fields are null when the listing does not state them.",
+  "criteria": {
+   "IL": "Around Knox County: 2+ acres with timber, land or home, up to $650K, no floor (top priority)",
+   "MO_homes": "$350K-$650K, 3+ beds, 2+ baths: St. Charles, west St. Louis, Lincoln, Pike, Ralls/Marion counties",
+   "MO_land": "Acreage at or under $650K in those areas, wooded preferred"
+  }
+ },
+ "listings": [
+  {
+   "id": "landwatch-423868765",
+   "address": "200 5th St, East Galesburg, IL 61430",
+   "town": "East Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.landwatch.com/knox-county-illinois-recreational-property-for-sale/pid/423868765",
+   "source": "LandWatch",
+   "price": 210000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 210000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 31.92,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Listed as timberland; TSI (timber stand improvement) done; intact dam could restore ~7-acre pond",
+   "highlights": "Trail system, food plots, new hunting blind, switchgrass screens; 4 tax parcels; building site",
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "whitetail-2325-100th-st-monmouth",
+   "address": "2325 100th St, Monmouth, IL 61462",
+   "town": "Monmouth",
+   "state": "IL",
+   "county": "Warren",
+   "url": "https://www.whitetailproperties.com/hunting-land/illinois/warren/beautiful-combination-farm-with-hunting-tillable-and-recreational-opportunities",
+   "source": "Whitetail Properties",
+   "price": 369850,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 369850
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 56.9,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Hardwood/softwood timber ridge along entire south side; small creek (Talbot Creek tributary)",
+   "highlights": "~22 tillable acres cash-rented at $300/acre; deeded easement access; shooting range",
+   "distance_mi": 20,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landandfarm-43170340",
+   "address": "3740 Township Rd 50 E, Toulon, IL 61483",
+   "town": "Toulon",
+   "state": "IL",
+   "county": "Stark",
+   "url": "https://www.landandfarm.com/property/stark-county-hunting-and-recreational-property-with-creek-deer-habitat-and-43170340/",
+   "source": "Land and Farm",
+   "price": 148000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 148000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 18.5,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "All-wooded parcel; creek through the center",
+   "highlights": "Near West Jersey; road frontage; potential campsite",
+   "distance_mi": 35,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landandfarm-38220823",
+   "address": "33-acre tract (no street address), Dahinda, IL 61428",
+   "town": "Dahinda",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.landandfarm.com/property/33-acres-of-hunting-land-for-sale-with-great-return-38220823/",
+   "source": "Land and Farm",
+   "price": 319200,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 319200
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 33,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "8.5 acres of planted hardwoods (walnut) in CRP along the Spoon River",
+   "highlights": "19 tillable acres; CRP pays $2,550/yr (expires 2036); Spoon River access; near Oak Run",
+   "distance_mi": 15,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5332775",
+   "address": "1502 Knox Rd 300 N, Maquon, IL 61458",
+   "town": "Maquon",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.landsearch.com/properties/1502-knox-rd-300-n-maquon-il-61458/5332775",
+   "source": "LandSearch",
+   "price": 570000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 570000
+    }
+   ],
+   "price_note": "$20k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 73,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Mostly cropland; timbered draw through the center; creek",
+   "highlights": "~46.5 acres row crop/hay + 4.7 CRP (~$9,748/yr); 119.3 PI; Hwy 97 frontage",
+   "distance_mi": 20,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "whitetail-2310-100th-st-monmouth",
+   "address": "2310 100th St, Monmouth, IL 61462",
+   "town": "Monmouth",
+   "state": "IL",
+   "county": "Warren",
+   "url": "https://www.whitetailproperties.com/hunting-land/illinois/warren/exceptional-all-brick-hilltop-home-on-20-scenic-acres-just-outside-monmouth",
+   "source": "Whitetail Properties",
+   "price": 630000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 630000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 20,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": null,
+   "year_built": 2001,
+   "structures": [
+    "2-car garage",
+    "30x50 machine shed",
+    "barn"
+   ],
+   "woods_note": "Listing notes open timber and a creek/spring (timber not described in detail)",
+   "highlights": "All-brick hilltop home; new roof summer 2026; ~8 acres hay; fencing",
+   "distance_mi": 20,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5489070",
+   "address": "2932 State Route 17, Galva, IL 61434",
+   "town": "Galva",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.landsearch.com/properties/2932-state-route-17-galva-il-61434/5489070",
+   "source": "LandSearch",
+   "price": 362000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 362000
+    }
+   ],
+   "price_note": "$5k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 3.75,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1828,
+   "year_built": 1895,
+   "structures": [
+    "2-car garage"
+   ],
+   "woods_note": "Lot features listed as wooded",
+   "highlights": null,
+   "distance_mi": 30,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5713235",
+   "address": "1463 Knox Rd 1600 E, Dahinda, IL 61428",
+   "town": "Dahinda",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.landsearch.com/properties/1463-knox-rd-1600-e-dahinda-il-61428/5713235",
+   "source": "LandSearch",
+   "price": 429000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 429000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 6,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1400,
+   "year_built": 2000,
+   "structures": [
+    "54x42 outbuilding with lean-to"
+   ],
+   "woods_note": "Mature trees (not described as timber); stocked half-acre pond",
+   "highlights": "Finished basement; hard-surface road. Near-miss on the timber rule",
+   "distance_mi": 15,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5701168",
+   "address": "9721 E Lasswell Rd, Cuba, IL 61427",
+   "town": "Cuba",
+   "state": "IL",
+   "county": "Fulton",
+   "url": "https://www.landsearch.com/properties/9721-e-lasswell-rd-cuba-il-61427/5701168",
+   "source": "LandSearch",
+   "price": 345000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 345000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 6,
+   "land_only": false,
+   "beds": 2,
+   "baths": 2,
+   "sqft": 2592,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot features listed as pasture and wooded",
+   "highlights": "Ranch style",
+   "distance_mi": 40,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5565011",
+   "address": "8671 Timber Rd, Kewanee, IL 61443",
+   "town": "Kewanee",
+   "state": "IL",
+   "county": "Henry",
+   "url": "https://www.landsearch.com/properties/8671-timber-rd-kewanee-il-61443/5565011",
+   "source": "LandSearch",
+   "price": 195000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 195000
+    }
+   ],
+   "price_note": "$5k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 12,
+   "land_only": false,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1456,
+   "year_built": 1907,
+   "structures": [],
+   "woods_note": "Surrounded by mature trees (timber not described)",
+   "highlights": null,
+   "distance_mi": 40,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5600933",
+   "address": "15510 Highway NN, Bowling Green, MO 63334",
+   "town": "Bowling Green",
+   "state": "MO",
+   "county": "Pike",
+   "url": "https://www.landsearch.com/properties/15510-highway-nn-bowling-green-mo-63334/5600933",
+   "source": "LandSearch",
+   "price": 399500,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 399500
+    }
+   ],
+   "price_note": "$25.5k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 8,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3292,
+   "year_built": 2001,
+   "structures": [],
+   "woods_note": "Mostly timbered; mature timber and trails behind the home",
+   "highlights": "Cape Cod, finished walk-out basement; new roof 2026; no subdivision restrictions",
+   "distance_mi": 70,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landandfarm-42465664",
+   "address": "98 Wooden Nickel Dr, Foley, MO 63347",
+   "town": "Foley",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.landandfarm.com/property/4-bedroom-home-on-23-acres-of-tranquility-versatility-lincoln-county-42465664/",
+   "source": "Land and Farm",
+   "price": 640000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 640000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 23,
+   "land_only": false,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2542,
+   "year_built": null,
+   "structures": [
+    "2-car attached garage",
+    "4-car detached garage",
+    "large outbuilding (former living quarters)"
+   ],
+   "woods_note": "Creek; cleared trails throughout",
+   "highlights": "Full finished basement; deer and turkey",
+   "distance_mi": 35,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5429216",
+   "address": "1 Meadowbrook Hts, Hannibal, MO 63401",
+   "town": "Hannibal",
+   "state": "MO",
+   "county": "Marion",
+   "url": "https://www.landsearch.com/properties/1-meadowbrook-hts-hannibal-mo-63401/5429216",
+   "source": "LandSearch",
+   "price": 450000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 450000
+    }
+   ],
+   "price_note": "$49.5k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 13,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2584,
+   "year_built": 1970,
+   "structures": [
+    "35x25 outbuilding with loft",
+    "2-car tuck-under garage",
+    "1-car detached garage",
+    "old barn",
+    "gazebo"
+   ],
+   "woods_note": "Wooded acres",
+   "highlights": "Brick raised ranch inside Hannibal city limits; 2 fireplaces; radiant floors",
+   "distance_mi": 105,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5708144",
+   "address": "29 Turkey Crk, Hawk Point, MO 63349",
+   "town": "Hawk Point",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.landsearch.com/properties/29-turkey-crk-hawk-point-mo-63349/5708144",
+   "source": "LandSearch",
+   "price": 411000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 411000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 29.38,
+   "land_only": false,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [
+    "small cabin",
+    "deer stands"
+   ],
+   "woods_note": "Wooded areas; year-round creek",
+   "highlights": "~12 tillable acres; multiple homesites; Troy R-III schools; listed Dec 1, 2026",
+   "distance_mi": 45,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5719693",
+   "address": "56 Snow Hills Ln, Foley, MO 63347",
+   "town": "Foley",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.landsearch.com/properties/56-snow-hills-ln-foley-mo-63347/5719693",
+   "source": "LandSearch",
+   "price": 425000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 425000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 3,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 1880,
+   "year_built": 1991,
+   "structures": [],
+   "woods_note": "Wooded, rolling; adjoins wooded area",
+   "highlights": "Listed Dec 6, 2026",
+   "distance_mi": 35,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5704192",
+   "address": "Walnut Hill Ln, Elsberry, MO 63343",
+   "town": "Elsberry",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.landsearch.com/properties/walnut-hill-ln-elsberry-mo-63343/5704192",
+   "source": "LandSearch",
+   "price": 279900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 279900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 17.7,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Some tillable ground; remainder mature trees and a creek",
+   "highlights": "Listed Nov 26, 2026",
+   "distance_mi": 45,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5716509",
+   "address": "Wisteria Ln, Troy, MO 63379",
+   "town": "Troy",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.landsearch.com/properties/wisteria-ln-troy-mo-63379/5716509",
+   "source": "LandSearch",
+   "price": 190000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 190000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 7.44,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Few trees; open lot and pasture (not wooded)",
+   "highlights": "Listed Dec 3, 2026",
+   "distance_mi": 40,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5651980",
+   "address": "229 Highway D, Hawk Point, MO 63349",
+   "town": "Hawk Point",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.landsearch.com/properties/229-highway-d-hawk-point-mo-63349/5651980",
+   "source": "LandSearch",
+   "price": 199750,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 199750
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 5.46,
+   "land_only": false,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [
+    "grain storage",
+    "storage building"
+   ],
+   "woods_note": "Wooded, pasture, native plants; corner lot",
+   "highlights": "Improved land (no house listed)",
+   "distance_mi": 45,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5428383",
+   "address": "Dow Trl, Hannibal, MO 63401",
+   "town": "Hannibal",
+   "state": "MO",
+   "county": "Marion",
+   "url": "https://www.landsearch.com/properties/dow-trl-hannibal-mo-63401/5428383",
+   "source": "LandSearch",
+   "price": 543200,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 543200
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 67.4,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Wooded tract; many trees, scattered woods; forest and hill views",
+   "highlights": "Trails, hunting, camping or custom home site",
+   "distance_mi": 105,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5428334",
+   "address": "44 Wilderness Ln, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.landsearch.com/properties/44-wilderness-ln-defiance-mo-63341/5428334",
+   "source": "LandSearch",
+   "price": 575000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 575000
+    }
+   ],
+   "price_note": "$25k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 3.25,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 3000,
+   "year_built": 1980,
+   "structures": [],
+   "woods_note": "Surrounded by trees; adjoins wooded government land",
+   "highlights": "Horse-friendly; fruit trees, garden; cul-de-sac",
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "landsearch-5615769",
+   "address": "15102 Pike 317, Bowling Green, MO 63334",
+   "town": "Bowling Green",
+   "state": "MO",
+   "county": "Pike",
+   "url": "https://www.landsearch.com/properties/15102-pike-317-bowling-green-mo-63334/5615769",
+   "source": "LandSearch",
+   "price": 590000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 590000
+    }
+   ],
+   "price_note": "$10k drop (per LandSearch)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": 21,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2380,
+   "year_built": 1995,
+   "structures": [],
+   "woods_note": "Mix of open land and woods; 1.5-acre lake",
+   "highlights": "All-brick ranch; 3 dry lots, 4 pastures (horse-ready); 2022 granite kitchen",
+   "distance_mi": 70,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-67511528",
+   "address": "834 Jake Ln, Washington, MO 63090",
+   "town": "Washington",
+   "state": "MO",
+   "county": "Franklin",
+   "url": "https://www.zillow.com/homedetails/67511528_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 549990,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 549990
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3200,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 30,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-59947500",
+   "address": "85 Mar Len Dr, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.zillow.com/homedetails/59947500_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 625000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 625000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 3730,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-101713766",
+   "address": "245 Mcclay Rd, Winfield, MO 63389",
+   "town": "Winfield",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.zillow.com/homedetails/101713766_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 515000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 515000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2877,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 30,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2571838",
+   "address": "2460 Country Pointe Ln, Wentzville, MO 63385",
+   "town": "Wentzville",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.zillow.com/homedetails/2571838_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 500000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 500000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2464,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 25,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2879633",
+   "address": "1315 Forest Splendor Trl, Ballwin, MO 63021",
+   "town": "Ballwin",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.zillow.com/homedetails/2879633_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 400000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 400000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2162,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2781522",
+   "address": "17775 Orrville Rd, Chesterfield, MO 63005",
+   "town": "Chesterfield",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.zillow.com/homedetails/2781522_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 599900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 599900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2800,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-101692743",
+   "address": "31 Fawn Trl, Eolia, MO 63344",
+   "town": "Eolia",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.zillow.com/homedetails/101692743_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 480000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 480000
+    }
+   ],
+   "price_note": null,
+   "status": "pending",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "pending"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1668,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": "Went pending on Zillow 2026-12-13",
+   "distance_mi": 55,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-12-13",
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-101706985",
+   "address": "140 Parkside Ln, Troy, MO 63379",
+   "town": "Troy",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.zillow.com/homedetails/101706985_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 485000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 485000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1320,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 40,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-61179520",
+   "address": "6811 Autumn Cv, House Springs, MO 63051",
+   "town": "House Springs",
+   "state": "MO",
+   "county": "Jefferson",
+   "url": "https://www.zillow.com/homedetails/61179520_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 565000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 565000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 3640,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2551515",
+   "address": "4200 Wincliff Dr, Saint Charles, MO 63304",
+   "town": "Saint Charles",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.zillow.com/homedetails/2551515_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 539900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 539900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2520,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 10,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-125690544",
+   "address": "1600 Koch Rd, O'Fallon, MO 63366",
+   "town": "O'Fallon",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.zillow.com/homedetails/125690544_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 468000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 468000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2600,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2552988",
+   "address": "19 Greenview Dr, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.zillow.com/homedetails/2552988_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 499000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 499000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 1935,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2553111",
+   "address": "601 Callaway Ridge Dr, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.zillow.com/homedetails/2553111_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 524900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 524900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 3139,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2552709",
+   "address": "4 Wolf Trail Ct, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.zillow.com/homedetails/2552709_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 600000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 600000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2634,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2567405",
+   "address": "42 Timberland Ct, Foristell, MO 63348",
+   "town": "Foristell",
+   "state": "MO",
+   "county": null,
+   "url": "https://www.zillow.com/homedetails/2567405_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 625000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 625000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 4,
+   "sqft": 2772,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 30,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91376737",
+   "address": "748 Bateman St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91376737_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 239900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 239900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 3283,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91378727",
+   "address": "1121 N Kellogg St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91378727_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 270000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 270000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2060,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-11-05",
+   "sold_date": "2026-11-05",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-95192465",
+   "address": "2310 Knox Road 150 E, Rio, IL 61472",
+   "town": "Rio",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/95192465_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 59690,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 59690
+    }
+   ],
+   "price_note": null,
+   "status": "off market",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "off market"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 4224,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91378402",
+   "address": "818 Maple Ave, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91378402_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 189900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 189900
+    }
+   ],
+   "price_note": null,
+   "status": "pending",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "pending"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2028,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91378356",
+   "address": "625 W Losey St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91378356_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 79900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 79900
+    }
+   ],
+   "price_note": null,
+   "status": "pending",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "pending"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1976,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": "Listed as under contract",
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91384517",
+   "address": "1883 Cornelia Rd, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91384517_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 265000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 265000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2908,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-10-09",
+   "sold_date": "2026-10-09",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91384582",
+   "address": "1861 Cornelia Rd, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91384582_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 340000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 340000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 3044,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-10-02",
+   "sold_date": "2026-10-02",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91381003",
+   "address": "1021 E Brooks St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91381003_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 142500,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 142500
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2040,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-09-21",
+   "sold_date": "2026-09-21",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91382802",
+   "address": "1590 W Main St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91382802_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 53000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 53000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 4362,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-09-25",
+   "sold_date": "2026-09-25",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91373557",
+   "address": "302 W Bernard St, Abingdon, IL 61410",
+   "town": "Abingdon",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91373557_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 180000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 180000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1957,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-10-06",
+   "sold_date": "2026-10-06",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-127030592",
+   "address": "3 Chapel Ct, Andover, IL 61233",
+   "town": "Andover",
+   "state": "IL",
+   "county": "Henry",
+   "url": "https://www.zillow.com/homedetails/127030592_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 205000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 205000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2672,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 30,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-08-14",
+   "sold_date": "2026-08-14",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-84775320",
+   "address": "1200 James B Young Rd, Galva, IL 61434",
+   "town": "Galva",
+   "state": "IL",
+   "county": "Henry",
+   "url": "https://www.zillow.com/homedetails/84775320_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 560000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 560000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3088,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 30,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-09-30",
+   "sold_date": "2026-09-30",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2065146635",
+   "address": "1077 W Knox Rd #500, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/2065146635_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 299000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 299000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2796,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-124909774",
+   "address": "502 Bruner St, North Henderson, IL 61466",
+   "town": "North Henderson",
+   "state": "IL",
+   "county": "Mercer",
+   "url": "https://www.zillow.com/homedetails/124909774_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 166000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 166000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 3446,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-10-05",
+   "sold_date": "2026-10-05",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91385678",
+   "address": "1047 Woodbine Cir E, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91385678_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 178300,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 178300
+    }
+   ],
+   "price_note": null,
+   "status": "off market",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "off market"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2128,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2055226054",
+   "address": "Lot 8 Shepherd Dr, Rio, IL 61472",
+   "town": "Rio",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/2055226054_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 45000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 45000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91375030",
+   "address": "201 Mcmurtry Dr, Henderson, IL 61439",
+   "town": "Henderson",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91375030_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 160000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 160000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1872,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-11-10",
+   "sold_date": "2026-11-10",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91376133",
+   "address": "3063 Winchester Cir, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91376133_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 395000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 395000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 4,
+   "sqft": 2652,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-09-02",
+   "sold_date": "2026-09-02",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91381245",
+   "address": "486 N Prairie St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91381245_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 220000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 220000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2872,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-10-06",
+   "sold_date": "2026-10-06",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91380311",
+   "address": "1715 Meadow Lark Dr, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91380311_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 223000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 223000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2124,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-08-13",
+   "sold_date": "2026-08-13",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91377349",
+   "address": "520 N Chambers St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91377349_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 205000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 205000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 5,
+   "baths": 4,
+   "sqft": 2700,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-115757880",
+   "address": "2026 62nd St, Monmouth, IL 61462",
+   "town": "Monmouth",
+   "state": "IL",
+   "county": "Warren",
+   "url": "https://www.zillow.com/homedetails/115757880_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 370000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 370000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2362,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 20,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91385089",
+   "address": "237 Park Lane Dr, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91385089_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 314900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 314900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 5,
+   "baths": 5,
+   "sqft": 4050,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-115757896",
+   "address": "646 US Highway 34, Monmouth, IL 61462",
+   "town": "Monmouth",
+   "state": "IL",
+   "county": "Warren",
+   "url": "https://www.zillow.com/homedetails/115757896_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 189000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 189000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 3136,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 20,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-06-25",
+   "sold_date": "2026-06-25",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-76842140",
+   "address": "1836 W 43rd St, Davenport, IA 52806",
+   "town": "Davenport",
+   "state": "IA",
+   "county": "Scott",
+   "url": "https://www.zillow.com/homedetails/76842140_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 403550,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 403550
+    }
+   ],
+   "price_note": null,
+   "status": "off market",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "off market"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 3412,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 50,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91381216",
+   "address": "1443 E Knox St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91381216_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 140000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 140000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 6,
+   "baths": 2,
+   "sqft": 2444,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91381244",
+   "address": "373 N Cherry St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91381244_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 172000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 172000
+    }
+   ],
+   "price_note": null,
+   "status": "pending",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "pending"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 6,
+   "baths": 4,
+   "sqft": 3000,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91379107",
+   "address": "738 N Broad St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91379107_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 200000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 200000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 3228,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-08-25",
+   "sold_date": "2026-08-25",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91373081",
+   "address": "116 Lakeview Dr, East Galesburg, IL 61430",
+   "town": "East Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91373081_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 243000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 243000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 4,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-07-28",
+   "sold_date": "2026-07-28",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-460274247",
+   "address": "Highway 21, Ellington, MO 63638",
+   "town": "Ellington",
+   "state": "MO",
+   "county": "Reynolds",
+   "url": "https://www.zillow.com/homedetails/460274247_zpid/",
+   "source": "Zillow (saved home)",
+   "price": null,
+   "price_history": [],
+   "price_note": null,
+   "status": "off market",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "off market"
+    }
+   ],
+   "acres": null,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 125,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91370465",
+   "address": "20 Villa Ct, Knoxville, IL 61448",
+   "town": "Knoxville",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91370465_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 345000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 345000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "active"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 2340,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91386870",
+   "address": "933 W Main St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91386870_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 168000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 168000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 5,
+   "baths": 2,
+   "sqft": 2270,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-07-24",
+   "sold_date": "2026-07-24",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-250555019",
+   "address": "1438 245th Ave, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/250555019_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 210000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 210000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": null,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-04-28",
+   "sold_date": "2026-04-28",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-84771348",
+   "address": "592 Lake Dr, Woodhull, IL 61490",
+   "town": "Woodhull",
+   "state": "IL",
+   "county": "Henry",
+   "url": "https://www.zillow.com/homedetails/84771348_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 235000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 235000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1920,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 20,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-05-21",
+   "sold_date": "2026-05-21",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91375247",
+   "address": "128 Lakeland Dr, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91375247_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 210000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 210000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1826,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-04-24",
+   "sold_date": "2026-04-24",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91379050",
+   "address": "192 Potawatomi Rd, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91379050_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 250000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 250000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2413,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-09-25",
+   "sold_date": "2026-09-25",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-115760016",
+   "address": "820 W Boston Ave, Monmouth, IL 61462",
+   "town": "Monmouth",
+   "state": "IL",
+   "county": "Warren",
+   "url": "https://www.zillow.com/homedetails/115760016_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 216700,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 216700
+    }
+   ],
+   "price_note": null,
+   "status": "off market",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "off market"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 20,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91377346",
+   "address": "581 N Seminary St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91377346_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 103000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 103000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2304,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-06-29",
+   "sold_date": "2026-06-29",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91375219",
+   "address": "137 Lakeland Dr, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91375219_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 228100,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 228100
+    }
+   ],
+   "price_note": null,
+   "status": "off market",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "off market"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1029,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-91370994",
+   "address": "1125 Windcrest Acres, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.zillow.com/homedetails/91370994_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 190000,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 190000
+    }
+   ],
+   "price_note": null,
+   "status": "sold",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "sold"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1728,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": "2026-04-29",
+   "sold_date": "2026-04-29",
+   "removed_date": null
+  },
+  {
+   "id": "zpid-49685996",
+   "address": "929 Winter Park Dr, Fenton, MO 63026",
+   "town": "Fenton",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.zillow.com/homedetails/49685996_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 369900,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 369900
+    }
+   ],
+   "price_note": null,
+   "status": "off market",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "off market"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2200,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-81430469",
+   "address": "208 Le Beau Ln, Saint Charles, MO 63303",
+   "town": "Saint Charles",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.zillow.com/homedetails/81430469_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 343100,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 343100
+    }
+   ],
+   "price_note": null,
+   "status": "off market",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "off market"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2039,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 10,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  },
+  {
+   "id": "zpid-2892354",
+   "address": "2012 Bentley Manor Dr, Fenton, MO 63026",
+   "town": "Fenton",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.zillow.com/homedetails/2892354_zpid/",
+   "source": "Zillow (saved home)",
+   "price": 311500,
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 311500
+    }
+   ],
+   "price_note": null,
+   "status": "off market",
+   "status_history": [
+    {
+     "date": "2026-12-13",
+     "status": "off market"
+    }
+   ],
+   "acres": null,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1607,
+   "year_built": null,
+   "structures": [],
+   "woods_note": null,
+   "highlights": null,
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": true,
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null
+  }
+ ]
+}
