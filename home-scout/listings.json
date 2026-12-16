@@ -1,11 +1,12 @@
 {
  "meta": {
-  "generated": "2026-12-15T07:15:00-06:00",
-  "last_updated": "2026-12-15",
+  "generated": "2026-12-16T07:11:00-06:00",
+  "last_updated": "2026-12-16",
   "changes": [
-   "4 new listings: 3 Missouri (Troy home on 3 acres, House Springs and Foristell wooded land), 1 Michigan (Byron Center, 8.96 acres).",
-   "3 saved homes went pending: 2460 Country Pointe Ln (Wentzville), 1600 Koch Rd (O'Fallon), 1443 E Knox St (Galesburg).",
-   "All other tracked listings re-checked: no price or status changes."
+   "59 listings added that match the criteria but weren't tracked yet (many listed in November or early December): Illinois 3, Missouri 25, Michigan 31.",
+   "Price drops: 4685 13 Mile Rd NE, Rockford MI ($479,900 to $459,900) and 1444 Eagle Ridge Rd, Wildwood MO ($599,900 to $589,900).",
+   "Under contract: Walnut Hill Ln, Elsberry MO and 15102 Pike 317, Bowling Green MO.",
+   "Zillow favorites: no changes (58 saved homes)."
   ],
   "notes": "Distances are rough driving miles (straight-line from town center x1.25, rounded to 5). Fields are null when the listing does not state them.",
   "criteria": {
@@ -52,7 +53,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -94,7 +95,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -136,7 +137,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -178,7 +179,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -220,7 +221,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -266,7 +267,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -310,7 +311,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -354,7 +355,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -396,7 +397,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -438,7 +439,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -480,7 +481,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -526,7 +527,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -574,7 +575,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -619,7 +620,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -661,7 +662,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -683,11 +684,15 @@
     }
    ],
    "price_note": null,
-   "status": "active",
+   "status": "pending",
    "status_history": [
     {
      "date": "2026-12-13",
      "status": "active"
+    },
+    {
+     "date": "2026-12-16",
+     "status": "pending"
     }
    ],
    "acres": 17.7,
@@ -704,7 +709,7 @@
    "is_favorite": false,
    "first_seen": "2026-12-13",
    "last_checked": "2026-12-15",
-   "status_changed": null,
+   "status_changed": "2026-12-16",
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page"
@@ -745,7 +750,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -790,7 +795,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -832,7 +837,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -874,7 +879,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -896,11 +901,15 @@
     }
    ],
    "price_note": "$10k drop (per LandSearch)",
-   "status": "active",
+   "status": "pending",
    "status_history": [
     {
      "date": "2026-12-13",
      "status": "active"
+    },
+    {
+     "date": "2026-12-16",
+     "status": "pending"
     }
    ],
    "acres": 21,
@@ -917,7 +926,7 @@
    "is_favorite": false,
    "first_seen": "2026-12-13",
    "last_checked": "2026-12-15",
-   "status_changed": null,
+   "status_changed": "2026-12-16",
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page"
@@ -958,7 +967,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1000,7 +1009,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1042,7 +1051,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1088,7 +1097,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-12-15",
    "sold_date": null,
    "removed_date": null,
@@ -1130,7 +1139,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1172,7 +1181,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1214,7 +1223,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-12-13",
    "sold_date": null,
    "removed_date": null,
@@ -1256,7 +1265,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1298,7 +1307,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1340,7 +1349,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1386,7 +1395,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-12-15",
    "sold_date": null,
    "removed_date": null,
@@ -1428,7 +1437,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1470,7 +1479,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1512,7 +1521,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1554,7 +1563,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1596,7 +1605,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1638,7 +1647,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-11-05",
    "sold_date": "2026-11-05",
    "removed_date": null,
@@ -1680,7 +1689,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1722,7 +1731,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1764,7 +1773,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -1806,7 +1815,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-10-09",
    "sold_date": "2026-10-09",
    "removed_date": null,
@@ -1848,7 +1857,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-10-02",
    "sold_date": "2026-10-02",
    "removed_date": null,
@@ -1890,7 +1899,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-09-21",
    "sold_date": "2026-09-21",
    "removed_date": null,
@@ -1932,7 +1941,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-09-25",
    "sold_date": "2026-09-25",
    "removed_date": null,
@@ -1974,7 +1983,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-10-06",
    "sold_date": "2026-10-06",
    "removed_date": null,
@@ -2016,7 +2025,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-08-14",
    "sold_date": "2026-08-14",
    "removed_date": null,
@@ -2058,7 +2067,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-09-30",
    "sold_date": "2026-09-30",
    "removed_date": null,
@@ -2100,7 +2109,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2142,7 +2151,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-10-05",
    "sold_date": "2026-10-05",
    "removed_date": null,
@@ -2184,7 +2193,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2226,7 +2235,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2268,7 +2277,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-11-10",
    "sold_date": "2026-11-10",
    "removed_date": null,
@@ -2310,7 +2319,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-09-02",
    "sold_date": "2026-09-02",
    "removed_date": null,
@@ -2352,7 +2361,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-10-06",
    "sold_date": "2026-10-06",
    "removed_date": null,
@@ -2394,7 +2403,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-08-13",
    "sold_date": "2026-08-13",
    "removed_date": null,
@@ -2436,7 +2445,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2478,7 +2487,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2520,7 +2529,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2562,7 +2571,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-06-25",
    "sold_date": "2026-06-25",
    "removed_date": null,
@@ -2604,7 +2613,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2650,7 +2659,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-12-15",
    "sold_date": null,
    "removed_date": null,
@@ -2692,7 +2701,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2734,7 +2743,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-08-25",
    "sold_date": "2026-08-25",
    "removed_date": null,
@@ -2776,7 +2785,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-07-28",
    "sold_date": "2026-07-28",
    "removed_date": null,
@@ -2813,7 +2822,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2855,7 +2864,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -2897,7 +2906,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-07-24",
    "sold_date": "2026-07-24",
    "removed_date": null,
@@ -2939,7 +2948,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-04-28",
    "sold_date": "2026-04-28",
    "removed_date": null,
@@ -2981,7 +2990,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-05-21",
    "sold_date": "2026-05-21",
    "removed_date": null,
@@ -3023,7 +3032,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-04-24",
    "sold_date": "2026-04-24",
    "removed_date": null,
@@ -3065,7 +3074,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-09-25",
    "sold_date": "2026-09-25",
    "removed_date": null,
@@ -3107,7 +3116,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3149,7 +3158,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-06-29",
    "sold_date": "2026-06-29",
    "removed_date": null,
@@ -3191,7 +3200,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3233,7 +3242,7 @@
    "distance_from": "Galesburg",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": "2026-04-29",
    "sold_date": "2026-04-29",
    "removed_date": null,
@@ -3275,7 +3284,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3317,7 +3326,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3359,7 +3368,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": true,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3404,7 +3413,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3451,7 +3460,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3498,7 +3507,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3544,7 +3553,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3591,7 +3600,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3638,7 +3647,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3653,11 +3662,15 @@
    "county": "Kent",
    "url": "https://www.landsearch.com/properties/4685-13-mile-rd-ne-rockford-mi-49341/5702702",
    "source": "LandSearch",
-   "price": 479900,
+   "price": 459900,
    "price_history": [
     {
      "date": "2026-12-13",
      "price": 479900
+    },
+    {
+     "date": "2026-12-16",
+     "price": 459900
     }
    ],
    "price_note": null,
@@ -3685,7 +3698,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3731,7 +3744,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3776,7 +3789,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3823,7 +3836,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3870,7 +3883,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3917,7 +3930,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -3960,7 +3973,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4003,7 +4016,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4046,7 +4059,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4089,7 +4102,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4132,7 +4145,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4175,7 +4188,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4218,7 +4231,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4264,7 +4277,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4309,7 +4322,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4352,7 +4365,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4395,7 +4408,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4438,7 +4451,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4484,7 +4497,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4529,7 +4542,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4572,7 +4585,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4617,7 +4630,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4660,7 +4673,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4703,7 +4716,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4748,7 +4761,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4793,7 +4806,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4838,7 +4851,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4883,7 +4896,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4898,11 +4911,15 @@
    "county": "St. Louis",
    "url": "https://www.landsearch.com/properties/1444-eagle-ridge-rd-wildwood-mo-63038/5640591",
    "source": "LandSearch",
-   "price": 599900,
+   "price": 589900,
    "price_history": [
     {
      "date": "2026-12-13",
      "price": 599900
+    },
+    {
+     "date": "2026-12-16",
+     "price": 589900
     }
    ],
    "price_note": "$25.1k drop (per LandSearch)",
@@ -4928,7 +4945,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -4971,7 +4988,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5017,7 +5034,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5060,7 +5077,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5103,7 +5120,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5148,7 +5165,7 @@
    "distance_from": "Galesburg",
    "is_favorite": false,
    "first_seen": "2026-12-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5193,7 +5210,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5238,7 +5255,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5284,7 +5301,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5331,7 +5348,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5374,7 +5391,7 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5417,7 +5434,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5464,7 +5481,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5507,7 +5524,7 @@
    "distance_from": "Chesterfield",
    "is_favorite": false,
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
@@ -5550,12 +5567,2622 @@
    "distance_from": "Grand Rapids",
    "is_favorite": false,
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
    "listed_date": "Nov 29, 2026"
+  },
+  {
+   "id": "realtor-9427701674",
+   "address": "W Main St, Galesburg, IL 61401",
+   "town": "Galesburg",
+   "state": "IL",
+   "county": "Knox",
+   "url": "https://www.realtor.com/realestateandhomes-detail/000-W-Main-St_Galesburg_IL_61401_M94277-01674",
+   "source": "Realtor.com",
+   "price": 159900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 159900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 14.6,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Mixture of tillable/pasture and wooded seclusion; MLS farm info: wooded area 4 ac, cultivated 8 ac",
+   "highlights": "Land on south side of W Main St, west end of Galesburg; 3 parcels; pasture currently hayed/leased through end of 2026 season; no water; taxes $555; listed Jun 15, 2026 (earlier miss)",
+   "distance_mi": 5,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Jun 15, 2026"
+  },
+  {
+   "id": "realtor-7283686700",
+   "address": "15201 W Todd School Rd, Glasford, IL 61533",
+   "town": "Glasford",
+   "state": "IL",
+   "county": "Peoria",
+   "url": "https://www.realtor.com/realestateandhomes-detail/15201-W-Todd-School-Rd_Glasford_IL_61533_M72836-86700",
+   "source": "Realtor.com",
+   "price": 499000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 499000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 21.0,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3012,
+   "year_built": 1974,
+   "structures": [
+    "two horse barns (one with stalls)",
+    "three-sided shed",
+    "attached 2-car garage"
+   ],
+   "woods_note": "Beyond the open areas, rolling hardwood timber with mature oak and walnut; deer sign, trails",
+   "highlights": "Split-level rural home NW of Glasford; East Branch of Copperas Creek winds through western portion; pasture/hay potential; Peoria County edge",
+   "distance_mi": 45,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 8, 2026"
+  },
+  {
+   "id": "realtor-7956419872",
+   "address": "25670 N County Highway 16, Canton, IL 61520",
+   "town": "Canton",
+   "state": "IL",
+   "county": "Fulton",
+   "url": "https://www.realtor.com/realestateandhomes-detail/25670-N-County-Highway-16_Canton_IL_61520_M79564-19872",
+   "source": "Realtor.com",
+   "price": 399900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 399900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 30.41,
+   "land_only": false,
+   "beds": 1,
+   "baths": 2,
+   "sqft": 1820,
+   "year_built": 2007,
+   "structures": [
+    "livestock building",
+    "outbuilding"
+   ],
+   "woods_note": "Lot description lists 'Wooded' (plus pasture, pond/lake, fruit trees); amount of timber not stated",
+   "highlights": "Small country home (listing text says ~1,200 sqft; MLS sqft 1,820) on ~30 ac with shared lake, ~10 ac hay ground; Fulton County, ~35 mi from Galesburg",
+   "distance_mi": 35,
+   "distance_from": "Galesburg",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 13, 2026"
+  },
+  {
+   "id": "realtor-8688661035",
+   "address": "25 Robin Rd, Foley, MO 63347",
+   "town": "Foley",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/25-Robin-Rd_Foley_MO_63347_M86886-61035",
+   "source": "Realtor.com",
+   "price": 600000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 600000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 26.45,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1280,
+   "year_built": 2026,
+   "structures": [
+    "40x64 shop/shouse with living quarters",
+    "several smaller sheds",
+    "equipment shed",
+    "metal building",
+    "pond"
+   ],
+   "woods_note": "Mixture of woods and pasture; lot description: scattered woods, wooded, adjoins wooded area, pond on lot",
+   "highlights": "Yesterday's unverified lead, now confirmed on its own Realtor.com page (Active). New 2026 shouse/barndominium by Blunier Builders; separate meter for 2nd residence; fiber internet; private gravel road; well/septic; views",
+   "distance_mi": 40,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 10, 2026"
+  },
+  {
+   "id": "realtor-7706075923",
+   "address": "8 Whippoorwill Ct, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.realtor.com/realestateandhomes-detail/8-Whippoorwill-Ct_Defiance_MO_63341_M77060-75923",
+   "source": "Realtor.com",
+   "price": 539900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 539900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 3.17,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3.5,
+   "sqft": 3057,
+   "year_built": 1987,
+   "structures": [
+    "2-car garage",
+    "covered front and back decks"
+   ],
+   "woods_note": "Surrounded by mature trees; lot description: heavy woods, many trees, native plants",
+   "highlights": "Log home on cul-de-sac; renovated kitchen; two-story great room; Gmail Zillow recommendation Dec 15; price cut $10K on 12/6 per email",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (lot 138,085 sqft)",
+   "listed_date": "Jul 15, 2026"
+  },
+  {
+   "id": "realtor-7293684002",
+   "address": "505 Bridle Path Ln, O'Fallon, MO 63366",
+   "town": "O'Fallon",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.realtor.com/realestateandhomes-detail/505-Bridle-Path-Ln_O-Fallon_MO_63366_M72936-84002",
+   "source": "Realtor.com",
+   "price": 500000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 500000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 3.31,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2142,
+   "year_built": 1991,
+   "structures": [],
+   "woods_note": "No woods stated; 'a little over 3 beautiful, flat acres', level lot",
+   "highlights": "Full basement with 9-ft pour, tornado shelter; back on market at no fault of seller; Gmail saved-home nudge Dec 15 shows For sale $500,000",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (lot 144,184 sqft)",
+   "listed_date": "Aug 27, 2026"
+  },
+  {
+   "id": "realtor-7774894379",
+   "address": "795 Moonlight Trl, Robertsville, MO 63072",
+   "town": "Robertsville",
+   "state": "MO",
+   "county": "Franklin",
+   "url": "https://www.realtor.com/realestateandhomes-detail/795-Moonlight-Trl_Robertsville_MO_63072_M77748-94379",
+   "source": "Realtor.com",
+   "price": 485000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 485000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 14.6,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2067,
+   "year_built": 2003,
+   "structures": [
+    "3+ car garage with loft",
+    "walkout basement (partially finished)"
+   ],
+   "woods_note": "Surrounded by woods and nature; lot description: heavy woods, adjoins wooded area, natural foliage",
+   "highlights": "End of gravel road, home in middle of 14 acres, no neighbors visible; stone fireplace; primary suite on main floor",
+   "distance_mi": 30,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 15, 2026"
+  },
+  {
+   "id": "realtor-7286477674",
+   "address": "3524 Scenic Circle Dr, Saint Louis, MO 63129",
+   "town": "Saint Louis (Oakville)",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3524-Scenic-Circle-Dr_Saint-Louis_MO_63129_M72864-77674",
+   "source": "Realtor.com",
+   "price": 525000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 525000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.48,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1176,
+   "year_built": 1980,
+   "structures": [
+    "detached garage",
+    "another outbuilding"
+   ],
+   "woods_note": "Lot description: wooded; backs to woods and common area; plenty of trees for privacy",
+   "highlights": "Marketed as 4.48 ac to build a dream home; existing 3+ bd/2 ba home can be lived in or rented; public water/sewer; duplicate MLS listing",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 30, 2026"
+  },
+  {
+   "id": "realtor-8243630295",
+   "address": "3480 County Road 333, Palmyra, MO 63461",
+   "town": "Palmyra",
+   "state": "MO",
+   "county": "Marion",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3480-County-Road-333_Palmyra_MO_63461_M82436-30295",
+   "source": "Realtor.com",
+   "price": 590000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 590000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 9.9,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3.5,
+   "sqft": 3330,
+   "year_built": 1994,
+   "structures": [
+    "attached 2-car garage",
+    "detached garage with heated floors"
+   ],
+   "woods_note": "Lot description: scattered woods, few trees, pasture; listing says cleared acreage",
+   "highlights": "Cabin with 5th sleeping room and loft, two kitchens; new metal roof/windows; geothermal; off blacktop",
+   "distance_mi": 120,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 3, 2026"
+  },
+  {
+   "id": "realtor-8691544606",
+   "address": "58 Walker Rd, Troy, MO 63379",
+   "town": "Troy",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/58-Walker-Rd_Troy_MO_63379_M86915-44606",
+   "source": "Realtor.com",
+   "price": 450000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 450000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.13,
+   "land_only": false,
+   "beds": 4,
+   "baths": 4.5,
+   "sqft": 4269,
+   "year_built": 1986,
+   "structures": [
+    "3-car garage",
+    "wrap-around deck",
+    "screened deck"
+   ],
+   "woods_note": "Rustic setting surrounded by trees; lot description: heavy woods, natural foliage, secluded",
+   "highlights": "Custom atrium ranch nestled in the heart of Cuivre River State Park; 2 primary suites; earlier miss (listed Nov 20)",
+   "distance_mi": 40,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 20, 2026"
+  },
+  {
+   "id": "realtor-8007525755",
+   "address": "659 Quarry Rd, Silex, MO 63377",
+   "town": "Silex",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/659-Quarry-Rd_Silex_MO_63377_M80075-25755",
+   "source": "Realtor.com",
+   "price": 624900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 624900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 11.6,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2200,
+   "year_built": 1999,
+   "structures": [
+    "40x60 machine shed",
+    "two ponds"
+   ],
+   "woods_note": "Mixture of open ground and woods; lot description: wooded, secluded",
+   "highlights": "Seller offering $15,000 credit toward rate buydown until end of year; Troy R-3; earlier miss (listed Nov 17)",
+   "distance_mi": 50,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (survey)",
+   "listed_date": "Nov 17, 2026"
+  },
+  {
+   "id": "realtor-7717959539",
+   "address": "80 Morgan Valley Ln, Foley, MO 63347",
+   "town": "Foley",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/80-Morgan-Valley-Ln_Foley_MO_63347_M77179-59539",
+   "source": "Realtor.com",
+   "price": 544900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 544900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 5.0,
+   "land_only": false,
+   "beds": 5,
+   "baths": 3.5,
+   "sqft": 3214,
+   "year_built": 2006,
+   "structures": [
+    "covered front porch",
+    "covered composite deck"
+   ],
+   "woods_note": "Lot description: adjoins wooded area",
+   "highlights": "1.5-story estate, office, great room with fireplace, butler's pantry; earlier miss (listed Nov 12)",
+   "distance_mi": 40,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 12, 2026"
+  },
+  {
+   "id": "realtor-7480315571",
+   "address": "100 Casmer Dr, Troy, MO 63379",
+   "town": "Troy",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/100-Casmer-Dr_Troy_MO_63379_M74803-15571",
+   "source": "Realtor.com",
+   "price": 550000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 550000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 3.21,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 2214,
+   "year_built": 2007,
+   "structures": [
+    "garage(s)"
+   ],
+   "woods_note": "No woods stated; lot description: corner lot",
+   "highlights": "Atrium ranch, partially finished basement; earlier miss (listed Nov 2)",
+   "distance_mi": 45,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 2, 2026"
+  },
+  {
+   "id": "realtor-8072629357",
+   "address": "3480 Highway KK, Troy, MO 63379",
+   "town": "Troy",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3480-Highway-KK_Troy_MO_63379_M80726-29357",
+   "source": "Realtor.com",
+   "price": 379000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 379000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 5.0,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1480,
+   "year_built": 1945,
+   "structures": [],
+   "woods_note": "Lot description: many trees, private; no timber stated",
+   "highlights": "5 unrestricted acres between Troy, Winfield and Foley near Cuivre River State Park; extensive updates (roof, windows, HVAC, electrical, plumbing); earlier miss (listed Nov 5)",
+   "distance_mi": 45,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 5, 2026"
+  },
+  {
+   "id": "realtor-7435820036",
+   "address": "86 Michael Ct, Troy, MO 63379",
+   "town": "Troy",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/86-Michael-Ct_Troy_MO_63379_M74358-20036",
+   "source": "Realtor.com",
+   "price": 439900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 439900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 3.0,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2850,
+   "year_built": 1987,
+   "structures": [
+    "2-car garage"
+   ],
+   "woods_note": "Lot description: many trees, gently rolling; no timber stated",
+   "highlights": "Fully renovated 4-level split in large-lot subdivision; earlier miss (listed Nov 12)",
+   "distance_mi": 45,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 12, 2026"
+  },
+  {
+   "id": "realtor-8256141746",
+   "address": "4236 Highway D, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.realtor.com/realestateandhomes-detail/4236-Highway-D_Defiance_MO_63341_M82561-41746",
+   "source": "Realtor.com",
+   "price": 399900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 399900
+    }
+   ],
+   "price_note": "Price is for two adjoining parcels (6.06 ac combined)",
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 6.06,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [
+    "existing mobile home and dog kennel/run (tear-downs)"
+   ],
+   "woods_note": "Combination of cleared, level/hilly ground and wooded areas; lot description: heavy woods, wooded",
+   "highlights": "$399,900 buys BOTH 4236 and 4230 Highway D (two adjoining 3.03-ac parcels, 6.06 ac); split sale only if both under contract; sold as-is; no HOA",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (both parcels combined, 6.06 ac, sold together for $399,900)",
+   "listed_date": "Dec 15, 2026"
+  },
+  {
+   "id": "realtor-9911347585",
+   "address": "Wilderness Ln, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.realtor.com/realestateandhomes-detail/Wilderness-Ln_Defiance_MO_63341_M99113-47585",
+   "source": "Realtor.com",
+   "price": 500000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 500000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 10.0,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Ten unrestricted wooded acres; massive mature trees; adjoins wooded area / government land",
+   "highlights": "Adjoins Weldon Spring Conservation Area; dead-end road; public water and buried utilities; no HOA; distinct from tracked 44 Wilderness Ln (home)",
+   "distance_mi": 15,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (survey)",
+   "listed_date": "Dec 4, 2026"
+  },
+  {
+   "id": "realtor-9391811401",
+   "address": "Highway B, Elsberry, MO 63343",
+   "town": "Elsberry",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/Highway-B_Elsberry_MO_63343_M93918-11401",
+   "source": "Realtor.com",
+   "price": 259250,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 259250
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 17.0,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Blend of timber and open ground; lot description: wooded, views",
+   "highlights": "~7 ac tillable; private shared road off Hwy B; electricity available; hunting; additional acreage available",
+   "distance_mi": 50,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 30, 2026"
+  },
+  {
+   "id": "realtor-9429689147",
+   "address": "1619 Sneak Rd Lot 2, Foristell, MO 63348",
+   "town": "Foristell",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.realtor.com/realestateandhomes-detail/1619-Sneak-Rd-2_Foristell_MO_63348_M94296-89147",
+   "source": "Realtor.com",
+   "price": 249600,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 249600
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 5.2,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Gently rolling to level wooded ground; trails throughout; used for recreation/hunting",
+   "highlights": "Wet-weather creek through eastern portion; Francis Howell schools near New Melle; sibling of tracked Lot 1 (landsearch-5716500)",
+   "distance_mi": 25,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 30, 2026"
+  },
+  {
+   "id": "realtor-8468876871",
+   "address": "19 Hammoch Ct, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.realtor.com/realestateandhomes-detail/19-Hammoch-Ct_Defiance_MO_63341_M84688-76871",
+   "source": "Realtor.com",
+   "price": 239970,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 239970
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 3.0,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [
+    "covered concrete dock with 22-ft boat slip (2024)"
+   ],
+   "woods_note": "Wooded lot sloping toward the water",
+   "highlights": "~600 ft shoreline on 168-acre Callaway Lake; Callaway Valley subdivision amenities; electric, fiber, public water at road",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 1, 2026"
+  },
+  {
+   "id": "realtor-9972249380",
+   "address": "445 Stone Throw Ct, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.realtor.com/realestateandhomes-detail/445-Stone-Throw-Ct_Defiance_MO_63341_M99722-49380",
+   "source": "Realtor.com",
+   "price": 420000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 420000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 5.25,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot description: heavy woods, natural foliage",
+   "highlights": "Lakefront cul-de-sac lot in Callaway Lake Estates (luxury custom-home community); 2,400 sqft minimum and architectural approval",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (5.2481 ac)",
+   "listed_date": "Dec 5, 2026"
+  },
+  {
+   "id": "realtor-9619339089",
+   "address": "45 Woodridge Dr, Defiance, MO 63341",
+   "town": "Defiance",
+   "state": "MO",
+   "county": "St. Charles",
+   "url": "https://www.realtor.com/realestateandhomes-detail/45-Woodridge-Dr_Defiance_MO_63341_M96193-39089",
+   "source": "Realtor.com",
+   "price": 437600,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 437600
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 5.47,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot description: heavy woods, natural foliage, views",
+   "highlights": "Hilltop pond-frontage lot in Callaway Lake Estates; 2,400 sqft minimum and architectural approval",
+   "distance_mi": 20,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (5.4738 ac)",
+   "listed_date": "Dec 5, 2026"
+  },
+  {
+   "id": "realtor-9766512212",
+   "address": "2A Rockwood Forest Gln, Wildwood, MO 63025",
+   "town": "Wildwood",
+   "state": "MO",
+   "county": "St. Louis",
+   "url": "https://www.realtor.com/realestateandhomes-detail/2A-Rockwood-Forest-Gln_Wildwood_MO_63025_M97665-12212",
+   "source": "Realtor.com",
+   "price": 125000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 125000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.07,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot description: wooded, secluded; 'clear a small pocket of trees'",
+   "highlights": "Rockwood Forest subdivision near Eureka; downward sloping with view; electric, gas, paved road; survey completed fall 2026",
+   "distance_mi": 10,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 11, 2026"
+  },
+  {
+   "id": "realtor-9306527090",
+   "address": "4.11 Ac M/L Penrod Rd, Troy, MO 63379",
+   "town": "Troy",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/398-Penrod-Rd_Troy_MO_63379_M93065-27090",
+   "source": "Realtor.com",
+   "price": 139000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 139000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.11,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [
+    "old corn crib",
+    "pond"
+   ],
+   "woods_note": "Several scattered trees; lot description: few trees, natural foliage (mostly open)",
+   "highlights": "Surveyed; blacktop county road frontage; electric along road; Troy schools",
+   "distance_mi": 45,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (survey)",
+   "listed_date": "Dec 15, 2026"
+  },
+  {
+   "id": "realtor-7525690541",
+   "address": "60 Summers Dr, Hawk Point, MO 63349",
+   "town": "Hawk Point",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/60-Summers-Dr_Hawk-Point_MO_63349_M75256-90541",
+   "source": "Realtor.com",
+   "price": 75000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 75000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 3.0,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot description lists 'Wooded' along with level, open lot, sloped; text mentions brush at back of lot and valley view",
+   "highlights": "Summers Crossing subdivision lot; deed restrictions (no mobile/modular); underground utilities",
+   "distance_mi": 45,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 15, 2026"
+  },
+  {
+   "id": "realtor-9981152502",
+   "address": "Windy Hill Rd Lot 3, Elsberry, MO 63343",
+   "town": "Elsberry",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/Windy-Hill-Rd-Lot-3_Elsberry_MO_63343_M99811-52502",
+   "source": "Realtor.com",
+   "price": 203500,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 203500
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 11.0,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "No woods stated; lot description: agricultural",
+   "highlights": "Surveyed lot with gravel driveway established; own deeded access; shouses/barndominiums welcomed; light restrictions; agent owned",
+   "distance_mi": 50,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (survey)",
+   "listed_date": "Dec 7, 2026"
+  },
+  {
+   "id": "realtor-9579769908",
+   "address": "Windy Hill Rd Lot 2, Elsberry, MO 63343",
+   "town": "Elsberry",
+   "state": "MO",
+   "county": "Lincoln",
+   "url": "https://www.realtor.com/realestateandhomes-detail/Windy-Hill-Rd-Lot-2_Elsberry_MO_63343_M95797-69908",
+   "source": "Realtor.com",
+   "price": 90000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 90000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.5,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "No woods stated; lot description: agricultural",
+   "highlights": "Surveyed lot with gravel driveway; own access off Windy Hill Rd; adjacent lots 1 (4.5 ac) and 3 (11 ac) available; agent owned",
+   "distance_mi": 50,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (survey)",
+   "listed_date": "Dec 7, 2026"
+  },
+  {
+   "id": "realtor-9613625542",
+   "address": "19829 Highway 54, Louisiana, MO 63353",
+   "town": "Louisiana",
+   "state": "MO",
+   "county": "Pike",
+   "url": "https://www.realtor.com/realestateandhomes-detail/19829-Highway-54_Louisiana_MO_63353_M96136-25542",
+   "source": "Realtor.com",
+   "price": 615000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 615000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 82.0,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [
+    "several older warehouse buildings (need repair)"
+   ],
+   "woods_note": "Hunting opportunities, big terrain; timber not explicitly stated",
+   "highlights": "Noix Creek runs through property; Hwy 54 frontage; recreational/commercial potential",
+   "distance_mi": 75,
+   "distance_from": "Chesterfield",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 10, 2026"
+  },
+  {
+   "id": "realtor-3073943797",
+   "address": "9910 Ramsdell Dr NE, Rockford, MI 49341",
+   "town": "Rockford",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.realtor.com/realestateandhomes-detail/9910-Ramsdell-Dr-NE_Rockford_MI_49341_M30739-43797",
+   "source": "Realtor.com",
+   "price": 499900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 499900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 9.18,
+   "land_only": false,
+   "beds": 5,
+   "baths": 2.5,
+   "sqft": 2348,
+   "year_built": 1989,
+   "structures": [
+    "finished basement"
+   ],
+   "woods_note": "Lot description: level, wooded",
+   "highlights": "Two combined parcels; 150 ft private frontage on 6-acre Davis Lake across the street; new metal roof; Greenville schools",
+   "distance_mi": 20,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 15, 2026"
+  },
+  {
+   "id": "realtor-4122686446",
+   "address": "10374 Fulton St E, Ada, MI 49301",
+   "town": "Ada",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.realtor.com/realestateandhomes-detail/10374-Fulton-St-E_Ada_MI_49301_M41226-86446",
+   "source": "Realtor.com",
+   "price": 399900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 399900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 14.0,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1458,
+   "year_built": 1803,
+   "structures": [
+    "barn",
+    "2-car garage"
+   ],
+   "woods_note": "Lot description: wooded, rolling hills, wetland area",
+   "highlights": "Historic 1803 two-story home; nearly 1,000 ft frontage on the Grand River",
+   "distance_mi": 15,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 13, 2026"
+  },
+  {
+   "id": "realtor-4576706348",
+   "address": "10557 W Cannonsville Rd, Pine Township (Trufant), MI 49347",
+   "town": "Trufant",
+   "state": "MI",
+   "county": "Montcalm",
+   "url": "https://www.realtor.com/realestateandhomes-detail/10557-W-Cannonsville-Rd_Trufant_MI_49347_M45767-06348",
+   "source": "Realtor.com",
+   "price": 549900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 549900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 10.39,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1600,
+   "year_built": 2002,
+   "structures": [
+    "walkout basement (finished)"
+   ],
+   "woods_note": "Lot description: wooded, hilly-ravine",
+   "highlights": "2002 modular home, 3,200 total finished sqft incl. walkout basement (1,600 sqft main floor); 300+ ft frontage on private 15-acre Moore Lake; updated 2026",
+   "distance_mi": 40,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 15, 2026"
+  },
+  {
+   "id": "realtor-9572432348",
+   "address": "11393 Podunk Ave NE, Greenville, MI 48838",
+   "town": "Greenville",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.realtor.com/realestateandhomes-detail/11393-Podunk-Ave-NE_Greenville_MI_48838_M95724-32348",
+   "source": "Realtor.com",
+   "price": 389900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 389900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 2.02,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2386,
+   "year_built": 1900,
+   "structures": [],
+   "woods_note": "Lot description: wooded",
+   "highlights": "Irregular wooded lot",
+   "distance_mi": 25,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 11, 2026"
+  },
+  {
+   "id": "realtor-4869355794",
+   "address": "11793 W Baker Rd, Greenville, MI 48838",
+   "town": "Greenville",
+   "state": "MI",
+   "county": "Montcalm",
+   "url": "https://www.realtor.com/realestateandhomes-detail/11793-Baker-Rd_Greenville_MI_48838_M48693-55794",
+   "source": "Realtor.com",
+   "price": 570000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 570000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 2.37,
+   "land_only": false,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2874,
+   "year_built": 1995,
+   "structures": [],
+   "woods_note": "Nestled on 2.37 beautifully landscaped, wooded acres; lot description: wooded, rolling hills",
+   "highlights": "Contemporary 5bd home; decks, patios, fire pit tucked beneath the trees",
+   "distance_mi": 30,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 11, 2026"
+  },
+  {
+   "id": "realtor-4532335940",
+   "address": "1037 Parsons St SW, Grandville, MI 49418",
+   "town": "Grandville",
+   "state": "MI",
+   "county": "Ottawa",
+   "url": "https://www.realtor.com/realestateandhomes-detail/1037-Parsons-St-SW_Grandville_MI_49418_M45323-35940",
+   "source": "Realtor.com",
+   "price": 579000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 579000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.1,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2284,
+   "year_built": 1985,
+   "structures": [
+    "heated and air-conditioned barn (24x48)"
+   ],
+   "woods_note": "Prime wooded location; lot description: wooded, ravine, rolling hills",
+   "highlights": "On hill overlooking Glen Eagle golf course community; finished lower level with full bath and rec room",
+   "distance_mi": 10,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 9, 2026"
+  },
+  {
+   "id": "realtor-4997792424",
+   "address": "3540 McCabe Ave NE, Ada, MI 49301",
+   "town": "Ada",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3540-McCabe-Ave-NE_Ada_MI_49301_M49977-92424",
+   "source": "Realtor.com",
+   "price": 549900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 549900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 9.42,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 1616,
+   "year_built": 1890,
+   "structures": [
+    "large pole barn",
+    "chicken coop"
+   ],
+   "woods_note": "No woods stated; listing mentions 'private slice of nature'",
+   "highlights": "Partially fenced back acreage; hobby farm potential; Lowell schools; no HOA",
+   "distance_mi": 15,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (9.423 ac)",
+   "listed_date": "Dec 10, 2026"
+  },
+  {
+   "id": "realtor-3061240207",
+   "address": "1755 W McMillan Rd, Muskegon, MI 49445",
+   "town": "Muskegon",
+   "state": "MI",
+   "county": "Muskegon",
+   "url": "https://www.realtor.com/realestateandhomes-detail/1755-W-McMillan-Rd_Muskegon_MI_49445_M30612-40207",
+   "source": "Realtor.com",
+   "price": 399900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 399900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 15.22,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1465,
+   "year_built": 1989,
+   "structures": [],
+   "woods_note": "Lot description: wooded; open yard space surrounded by mature trees",
+   "highlights": "Rural Muskegon County parcel",
+   "distance_mi": 50,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 4, 2026"
+  },
+  {
+   "id": "realtor-9288092370",
+   "address": "3467 W 72nd St, Newaygo, MI 49337",
+   "town": "Newaygo",
+   "state": "MI",
+   "county": "Newaygo",
+   "url": "https://www.realtor.com/realestateandhomes-detail/3467-W-72nd-St_Newaygo_MI_49337_M92880-92370",
+   "source": "Realtor.com",
+   "price": 449900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 449900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 12.16,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 2274,
+   "year_built": 1890,
+   "structures": [
+    "two barns",
+    "garage",
+    "two additional outbuildings (sheds, pole barn)"
+   ],
+   "woods_note": "No woods stated on listing",
+   "highlights": "Updated 4bd farmhouse with abundant outbuilding space",
+   "distance_mi": 40,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 5, 2026"
+  },
+  {
+   "id": "realtor-3025017711",
+   "address": "5154 W Lakewood Rd, Whitehall, MI 49461",
+   "town": "Whitehall",
+   "state": "MI",
+   "county": "Muskegon",
+   "url": "https://www.realtor.com/realestateandhomes-detail/5154-Lakewood-Rd_Whitehall_MI_49461_M30250-17711",
+   "source": "Realtor.com",
+   "price": 549900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 549900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.35,
+   "land_only": false,
+   "beds": 7,
+   "baths": 3.5,
+   "sqft": 3226,
+   "year_built": 1966,
+   "structures": [],
+   "woods_note": "4.35 private, wooded acres; lot description: wooded",
+   "highlights": "Updated home with in-law suite; minutes from White Lake and Lake Michigan",
+   "distance_mi": 55,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 11, 2026"
+  },
+  {
+   "id": "realtor-3755514253",
+   "address": "6457 Van Buren St, Hudsonville, MI 49426",
+   "town": "Hudsonville",
+   "state": "MI",
+   "county": "Ottawa",
+   "url": "https://www.realtor.com/realestateandhomes-detail/6457-Van-Buren-St_Hudsonville_MI_49426_M37555-14253",
+   "source": "Realtor.com",
+   "price": 552000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 552000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.0,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 2558,
+   "year_built": 1983,
+   "structures": [],
+   "woods_note": "Covered deck overlooking level, wooded yard; lot description: wooded, flag lot",
+   "highlights": "Flag lot",
+   "distance_mi": 20,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 27, 2026"
+  },
+  {
+   "id": "realtor-4287107512",
+   "address": "6675 and Vl 122nd Ave, Fennville, MI 49408",
+   "town": "Fennville",
+   "state": "MI",
+   "county": "Allegan",
+   "url": "https://www.realtor.com/realestateandhomes-detail/6675-122nd-Ave_Fennville_MI_49408_M42871-07512",
+   "source": "Realtor.com",
+   "price": 479900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 479900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.29,
+   "land_only": false,
+   "beds": 5,
+   "baths": 3,
+   "sqft": 2824,
+   "year_built": 1998,
+   "structures": [],
+   "woods_note": "Lot description: wooded",
+   "highlights": "Allegan County, ~45 mi from Grand Rapids (outer edge of ~1 hour)",
+   "distance_mi": 45,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 11, 2026"
+  },
+  {
+   "id": "realtor-3610949301",
+   "address": "6973 Seventeen Mile Rd NE, Cedar Springs, MI 49319",
+   "town": "Cedar Springs",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.realtor.com/realestateandhomes-detail/6973-17-Mile-Rd-NE_Cedar-Springs_MI_49319_M36109-49301",
+   "source": "Realtor.com",
+   "price": 385000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 385000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 4.0,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 2536,
+   "year_built": 1986,
+   "structures": [
+    "32x56 pole barn (insulated)"
+   ],
+   "woods_note": "Four acres that extend into the woods; lot description: wooded, treed, rural",
+   "highlights": "Wraparound porch",
+   "distance_mi": 25,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 28, 2026"
+  },
+  {
+   "id": "realtor-4581214458",
+   "address": "6978 E Sternberg Rd, Fruitport, MI 49415",
+   "town": "Fruitport",
+   "state": "MI",
+   "county": "Muskegon",
+   "url": "https://www.realtor.com/realestateandhomes-detail/6978-E-Sternberg-Rd_Fruitport_MI_49415_M45812-14458",
+   "source": "Realtor.com",
+   "price": 499900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 499900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 9.6,
+   "land_only": false,
+   "beds": 6,
+   "baths": 3,
+   "sqft": 3406,
+   "year_built": 1976,
+   "structures": [
+    "shed(s)"
+   ],
+   "woods_note": "Lot description: wooded",
+   "highlights": "'Ten gorgeous acres' with pond, trails, wildlife; needs updating; duplex potential",
+   "distance_mi": 30,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 15, 2026"
+  },
+  {
+   "id": "realtor-4771694722",
+   "address": "7272 Blue Lake Rd, Twin Lake, MI 49457",
+   "town": "Twin Lake",
+   "state": "MI",
+   "county": "Muskegon",
+   "url": "https://www.realtor.com/realestateandhomes-detail/7272-Blue-Lake-Rd_Twin-Lake_MI_49457_M47716-94722",
+   "source": "Realtor.com",
+   "price": 407000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 407000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 8.57,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 1652,
+   "year_built": 1996,
+   "structures": [
+    "outbuildings for trailers/boats/RVs, workshop"
+   ],
+   "woods_note": "Over 8 wooded, rolling acres; deck overlooking the woods; lot description: wooded, rolling hills",
+   "highlights": "Blue Lake Township",
+   "distance_mi": 50,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (county GIS)",
+   "listed_date": "Nov 24, 2026"
+  },
+  {
+   "id": "realtor-3217122453",
+   "address": "7330 Kalamazoo Ave SE, Caledonia, MI 49316",
+   "town": "Caledonia",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.realtor.com/realestateandhomes-detail/7330-Kalamazoo-Ave-SE_Caledonia_MI_49316_M32171-22453",
+   "source": "Realtor.com",
+   "price": 525000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 525000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 3.21,
+   "land_only": false,
+   "beds": 4,
+   "baths": 3,
+   "sqft": 3032,
+   "year_built": 1986,
+   "structures": [],
+   "woods_note": "Lot description: wooded, corner lot; primary suite looks out over mature trees and open green space",
+   "highlights": "Finished lower level; gas fireplace",
+   "distance_mi": 10,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 25, 2026"
+  },
+  {
+   "id": "realtor-3150044948",
+   "address": "7776 Sweeter Rd, Twin Lake, MI 49457",
+   "town": "Twin Lake",
+   "state": "MI",
+   "county": "Muskegon",
+   "url": "https://www.realtor.com/realestateandhomes-detail/7776-Sweeter-Rd_Twin-Lake_MI_49457_M31500-44948",
+   "source": "Realtor.com",
+   "price": 595000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 595000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 46.15,
+   "land_only": false,
+   "beds": 4,
+   "baths": 2.5,
+   "sqft": 2595,
+   "year_built": 1992,
+   "structures": [],
+   "woods_note": "46.15 beautiful, wooded acres; lot description: wooded, ravine, recreational",
+   "highlights": "Large wooded acreage near Manistee National Forest / Muskegon River corridor",
+   "distance_mi": 40,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 15, 2026"
+  },
+  {
+   "id": "realtor-9228333215",
+   "address": "7925 Amelia Ln, Howard City, MI 49329",
+   "town": "Howard City",
+   "state": "MI",
+   "county": "Montcalm",
+   "url": "https://www.realtor.com/realestateandhomes-detail/7925-Ameilia-Ln_Howard-City_MI_49329_M92283-33215",
+   "source": "Realtor.com",
+   "price": 365000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 365000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 2.34,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1295,
+   "year_built": 2026,
+   "structures": [],
+   "woods_note": "Peaceful wooded setting; lot description: wooded",
+   "highlights": "New construction 2026",
+   "distance_mi": 40,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 4, 2026"
+  },
+  {
+   "id": "realtor-4716528164",
+   "address": "8053 N Backus Rd, Greenville, MI 48838",
+   "town": "Greenville",
+   "state": "MI",
+   "county": "Montcalm",
+   "url": "https://www.realtor.com/realestateandhomes-detail/8053-Backus-Rd_Greenville_MI_48838_M47165-28164",
+   "source": "Realtor.com",
+   "price": 565000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 565000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 9.41,
+   "land_only": false,
+   "beds": 3,
+   "baths": 3.5,
+   "sqft": 3138,
+   "year_built": 2008,
+   "structures": [],
+   "woods_note": "Lot description: wooded, level, wetland area",
+   "highlights": "Walkout lower level; new geothermal 2026; paved driveway 2026; acreage conflict between MLS lot size (9.41) and description (3.5)",
+   "distance_mi": 35,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page (lot 409,900 sqft); description text says 'situated on 3.5 acres'",
+   "listed_date": "Dec 16, 2026"
+  },
+  {
+   "id": "realtor-3913234758",
+   "address": "9460 Murphy Rd, Lyons, MI 48851",
+   "town": "Lyons",
+   "state": "MI",
+   "county": "Ionia",
+   "url": "https://www.realtor.com/realestateandhomes-detail/9460-Murphy-Rd_Lyons_MI_48851_M39132-34758",
+   "source": "Realtor.com",
+   "price": 439900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 439900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 2.75,
+   "land_only": false,
+   "beds": 3,
+   "baths": 2.5,
+   "sqft": 1975,
+   "year_built": 1994,
+   "structures": [
+    "40x60 pole barn",
+    "attached 2-car garage"
+   ],
+   "woods_note": "No woods stated",
+   "highlights": "1994 Cape Cod; bonus room; unfinished basement; Ionia schools; eastern Ionia County ~50 mi",
+   "distance_mi": 50,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 16, 2026"
+  },
+  {
+   "id": "realtor-9979630558",
+   "address": "10.75 Adams St SW Parcel F, Byron Center, MI 49315",
+   "town": "Byron Center",
+   "state": "MI",
+   "county": "Ottawa",
+   "url": "https://www.realtor.com/realestateandhomes-detail/1075-Adams-St-SW_Byron-Center_MI_49315_M99796-30558",
+   "source": "Realtor.com",
+   "price": 450000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 450000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 10.75,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot description: wooded, cleared, level, buildable",
+   "highlights": "Jamestown Township homesite off 8th Ave; approved septic perk; no HOA; same area as tracked 8.96A 8th Ave (landsearch-5706489) but separate parcel",
+   "distance_mi": 20,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 1, 2026"
+  },
+  {
+   "id": "realtor-9462033464",
+   "address": "11355 Angel Woods Dr NE Unit G, Rockford, MI 49341",
+   "town": "Rockford",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.realtor.com/realestateandhomes-detail/11355-Angel-Woods-Dr-NE-Unit-G_Rockford_MI_49341_M94620-33464",
+   "source": "Realtor.com",
+   "price": 119900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 119900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 2.16,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot description: wooded, level, rolling hills",
+   "highlights": "Walkout homesite in Angel Woods luxury development off 14 Mile Rd; larger acreage options up to 9 ac mentioned",
+   "distance_mi": 25,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 10, 2026"
+  },
+  {
+   "id": "realtor-9022981019",
+   "address": "152nd Ave, West Olive, MI 49460",
+   "town": "West Olive",
+   "state": "MI",
+   "county": "Ottawa",
+   "url": "https://www.realtor.com/realestateandhomes-detail/152nd-Ave_West-Olive_MI_49460_M90229-81019",
+   "source": "Realtor.com",
+   "price": 474900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 474900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 12.84,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Nearly 13 acre wooded parcel; lot description: wooded, rolling hills, recreational",
+   "highlights": "Port Sheldon Twp, 152nd Ave south of Barry St; gas, electric, cable available; room for horses/barndominium",
+   "distance_mi": 30,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Nov 24, 2026"
+  },
+  {
+   "id": "realtor-9021662637",
+   "address": "2140 9 Mile Rd NW, Alpine Township (Grand Rapids), MI 49544",
+   "town": "Grand Rapids",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.realtor.com/realestateandhomes-detail/2140-9-Mile-Rd-NW_Grand-Rapids_MI_49544_M90216-62637",
+   "source": "Realtor.com",
+   "price": 239900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 239900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 10.11,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot still partially wooded, providing privacy; lot description: hilly-ravine, irregular, possible walkout",
+   "highlights": "Direct frontage on a small lake",
+   "distance_mi": 10,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 3, 2026"
+  },
+  {
+   "id": "realtor-4495312332",
+   "address": "4081 62nd St, Holland, MI 49423",
+   "town": "Holland",
+   "state": "MI",
+   "county": "Allegan",
+   "url": "https://www.realtor.com/realestateandhomes-detail/4081-62nd-St_Holland_MI_49423_M44953-12332",
+   "source": "Realtor.com",
+   "price": 449000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 449000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 10.0,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Mostly wooded for privacy with a cleared area; big variety of trees (red/silver maple, sassafras, hawthorn...); lot description: wooded, cleared, wetland",
+   "highlights": "Cul-de-sac parcel",
+   "distance_mi": 35,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 15, 2026"
+  },
+  {
+   "id": "realtor-9062381820",
+   "address": "4750 E 88th St, Brooks Township (Newaygo), MI 49337",
+   "town": "Newaygo",
+   "state": "MI",
+   "county": "Newaygo",
+   "url": "https://www.realtor.com/realestateandhomes-detail/4750-E-88th-St_Newaygo_MI_49337_M90623-81820",
+   "source": "Realtor.com",
+   "price": 159900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 159900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 20.0,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Borders 2,000+ acres of Manistee National Forest on two sides; hunting/recreation (timber on parcel itself not explicitly described)",
+   "highlights": "Near wetland and duck pond; snowmobile trails; Bills Lake access; residential zoning",
+   "distance_mi": 40,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 11, 2026"
+  },
+  {
+   "id": "realtor-4608290351",
+   "address": "V/L Vinton Ave NW Lot 1, Comstock Park, MI 49321",
+   "town": "Comstock Park",
+   "state": "MI",
+   "county": "Kent",
+   "url": "https://www.realtor.com/realestateandhomes-detail/6675-Vinton-Ave-NW_Comstock-Park_MI_49321_M46082-90351",
+   "source": "Realtor.com",
+   "price": 149900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 149900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 3.4,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Cleared build site framed by mature, towering trees; lot description: wooded",
+   "highlights": "Lot 1",
+   "distance_mi": 10,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 4, 2026"
+  },
+  {
+   "id": "realtor-9659716386",
+   "address": "E Bear Paw Dr Lot 1, White Cloud, MI 49349",
+   "town": "White Cloud",
+   "state": "MI",
+   "county": "Newaygo",
+   "url": "https://www.realtor.com/realestateandhomes-detail/E-Bear-Paw-Dr-Lot-1_White-Cloud_MI_49349_M96597-16386",
+   "source": "Realtor.com",
+   "price": 144700,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 144700
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 27.0,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Mix of rolling open hills and wooded land; adjacent to thousands of acres of Manistee National Forest",
+   "highlights": "Underground electric; Lot 1",
+   "distance_mi": 55,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 8, 2026"
+  },
+  {
+   "id": "realtor-9018078530",
+   "address": "E Pontaluna Rd, Fruitport, MI 49415",
+   "town": "Fruitport",
+   "state": "MI",
+   "county": "Muskegon",
+   "url": "https://www.realtor.com/realestateandhomes-detail/Pontaluna-Rd_Fruitport_MI_49415_M90180-78530",
+   "source": "Realtor.com",
+   "price": 369900,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 369900
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 9.39,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot description: wooded, level, buildable",
+   "highlights": null,
+   "distance_mi": 35,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 1, 2026"
+  },
+  {
+   "id": "realtor-3960982521",
+   "address": "V/L S Sullivan Rd, Ravenna (Sullivan), MI 49451",
+   "town": "Ravenna",
+   "state": "MI",
+   "county": "Muskegon",
+   "url": "https://www.realtor.com/realestateandhomes-detail/S-Sullivan-Rd_Sullivan_MI_49451_M39609-82521",
+   "source": "Realtor.com",
+   "price": 150000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 150000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 10.53,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "Lot description: cleared, wooded",
+   "highlights": null,
+   "distance_mi": 30,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 3, 2026"
+  },
+  {
+   "id": "realtor-9329633233",
+   "address": "Youngman Rd Parcel D, Trufant, MI 49347",
+   "town": "Trufant",
+   "state": "MI",
+   "county": "Montcalm",
+   "url": "https://www.realtor.com/realestateandhomes-detail/Youngman-Rd-Parcel-D_Trufant_MI_49347_M93296-33233",
+   "source": "Realtor.com",
+   "price": 125000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 125000
+    }
+   ],
+   "price_note": null,
+   "status": "active",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "active"
+    }
+   ],
+   "acres": 10.03,
+   "land_only": true,
+   "beds": null,
+   "baths": null,
+   "sqft": null,
+   "year_built": null,
+   "structures": [],
+   "woods_note": "10 acre wooded retreat; mature trees, dense woods, scenic ravines",
+   "highlights": "Must walk with an agent; hunting/hiking; Parcels A, B, C also listed at $125,000 / 10.03 ac each",
+   "distance_mi": 40,
+   "distance_from": "Grand Rapids",
+   "is_favorite": false,
+   "first_seen": "2026-12-16",
+   "last_checked": "2026-12-16",
+   "status_changed": null,
+   "sold_date": null,
+   "removed_date": null,
+   "acres_source": "listing page",
+   "listed_date": "Dec 9, 2026"
   }
  ]
 }
