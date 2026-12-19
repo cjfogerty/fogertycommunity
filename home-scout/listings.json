@@ -58,7 +58,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 1116,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -875
+   },
+   "resilience_score": 5
   },
   {
    "id": "whitetail-2325-100th-st-monmouth",
@@ -100,7 +107,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 1928,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": -63
+   },
+   "resilience_score": 5
   },
   {
    "id": "landandfarm-43170340",
@@ -142,7 +156,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 801,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1190
+   },
+   "resilience_score": 5
   },
   {
    "id": "landandfarm-38220823",
@@ -184,7 +205,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 1670,
+    "financial_score": 5,
+    "reserve_score": 2,
+    "change_vs_baseline": -321
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5332775",
@@ -226,7 +254,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 2944,
+    "financial_score": 3,
+    "reserve_score": 1,
+    "change_vs_baseline": 953
+   },
+   "resilience_score": 5
   },
   {
    "id": "whitetail-2310-100th-st-monmouth",
@@ -272,7 +307,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 4687,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2696
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5489070",
@@ -316,7 +358,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 2778,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 787
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5713235",
@@ -364,7 +413,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 3049,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1058
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5701168",
@@ -406,7 +462,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 2657,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 666
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5565011",
@@ -448,7 +511,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 1589,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -402
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5600933",
@@ -490,7 +560,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 2763,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 772
+   },
+   "resilience_score": 3
   },
   {
    "id": "landandfarm-42465664",
@@ -536,7 +613,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 4305,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2314
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5429216",
@@ -584,7 +668,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 3086,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1095
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5708144",
@@ -629,7 +720,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 2836,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 845
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5719693",
@@ -671,7 +769,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 2926,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 935
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5704192",
@@ -717,7 +822,14 @@
    "status_changed": "2026-12-16",
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 1273,
+    "financial_score": 5,
+    "reserve_score": 3,
+    "change_vs_baseline": -718
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5716509",
@@ -759,7 +871,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 880,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -1111
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5651980",
@@ -804,7 +923,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 1481,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -510
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5428383",
@@ -846,7 +972,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 2423,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 432
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5428334",
@@ -888,7 +1021,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 3888,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1897
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5615769",
@@ -934,7 +1074,14 @@
    "status_changed": "2026-12-16",
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 3984,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1993
+   },
+   "resilience_score": 5
   },
   {
    "id": "zpid-67511528",
@@ -976,7 +1123,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3728,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1737
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-59947500",
@@ -1018,7 +1172,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 4209,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2218
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-101713766",
@@ -1060,7 +1221,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3503,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1512
+   },
+   "resilience_score": 3
   },
   {
    "id": "zpid-2571838",
@@ -1106,7 +1274,14 @@
    "status_changed": "2026-12-15",
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3407,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1416
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-2879633",
@@ -1148,7 +1323,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 2766,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 775
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-2781522",
@@ -1190,7 +1372,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 4048,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2057
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-101692743",
@@ -1232,7 +1421,14 @@
    "status_changed": "2026-12-13",
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3279,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1288
+   },
+   "resilience_score": 3
   },
   {
    "id": "zpid-101706985",
@@ -1274,7 +1470,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3311,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1320
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-61179520",
@@ -1316,7 +1519,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3824,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1833
+   },
+   "resilience_score": 1
   },
   {
    "id": "zpid-2551515",
@@ -1358,7 +1568,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3663,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1672
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-125690544",
@@ -1404,7 +1621,14 @@
    "status_changed": "2026-12-15",
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3202,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1211
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-2552988",
@@ -1446,7 +1670,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3401,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1410
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-2553111",
@@ -1488,7 +1719,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3567,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1576
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-2552709",
@@ -1530,7 +1768,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 4049,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2058
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-2567405",
@@ -1572,7 +1817,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 4209,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2218
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91376737",
@@ -1614,7 +1866,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1909,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -82
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91378727",
@@ -1656,7 +1915,14 @@
    "status_changed": "2026-11-05",
    "sold_date": "2026-11-05",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 2123,
+    "financial_score": 4,
+    "reserve_score": 5,
+    "change_vs_baseline": 132
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-95192465",
@@ -1698,7 +1964,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 503,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1488
+   },
+   "resilience_score": 3
   },
   {
    "id": "zpid-91378402",
@@ -1740,7 +2013,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1553,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -438
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91378356",
@@ -1782,7 +2062,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)",
+   "financial": {
+    "estimated_piti": 606,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1385
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91384517",
@@ -1824,7 +2111,14 @@
    "status_changed": "2026-10-09",
    "sold_date": "2026-10-09",
    "removed_date": null,
-   "acres_source": null
+   "acres_source": null,
+   "financial": {
+    "estimated_piti": 2088,
+    "financial_score": 4,
+    "reserve_score": 5,
+    "change_vs_baseline": 97
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91384582",
@@ -1866,7 +2160,14 @@
    "status_changed": "2026-10-02",
    "sold_date": "2026-10-02",
    "removed_date": null,
-   "acres_source": null
+   "acres_source": null,
+   "financial": {
+    "estimated_piti": 2622,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 631
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91381003",
@@ -1908,7 +2209,14 @@
    "status_changed": "2026-09-21",
    "sold_date": "2026-09-21",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1215,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -776
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91382802",
@@ -1950,7 +2258,14 @@
    "status_changed": "2026-09-25",
    "sold_date": "2026-09-25",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 469,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1522
+   },
+   "resilience_score": 3
   },
   {
    "id": "zpid-91373557",
@@ -1992,7 +2307,14 @@
    "status_changed": "2026-10-06",
    "sold_date": "2026-10-06",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1482,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -509
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-127030592",
@@ -2034,7 +2356,14 @@
    "status_changed": "2026-08-14",
    "sold_date": "2026-08-14",
    "removed_date": null,
-   "acres_source": null
+   "acres_source": null,
+   "financial": {
+    "estimated_piti": 1660,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -331
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-84775320",
@@ -2076,7 +2405,14 @@
    "status_changed": "2026-09-30",
    "sold_date": "2026-09-30",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 4189,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2198
+   },
+   "resilience_score": 4
   },
   {
    "id": "zpid-2065146635",
@@ -2118,7 +2454,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 2330,
+    "financial_score": 4,
+    "reserve_score": 5,
+    "change_vs_baseline": 339
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-124909774",
@@ -2160,7 +2503,14 @@
    "status_changed": "2026-10-05",
    "sold_date": "2026-10-05",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1382,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -609
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91385678",
@@ -2202,7 +2552,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)",
+   "financial": {
+    "estimated_piti": 1470,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -521
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-2055226054",
@@ -2244,7 +2601,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 278,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1713
+   },
+   "resilience_score": 3
   },
   {
    "id": "zpid-91375030",
@@ -2286,7 +2650,14 @@
    "status_changed": "2026-11-10",
    "sold_date": "2026-11-10",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1340,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -651
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91376133",
@@ -2328,7 +2699,14 @@
    "status_changed": "2026-09-02",
    "sold_date": "2026-09-02",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 3013,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1022
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91381245",
@@ -2370,7 +2748,14 @@
    "status_changed": "2026-10-06",
    "sold_date": "2026-10-06",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1767,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -224
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91380311",
@@ -2412,7 +2797,14 @@
    "status_changed": "2026-08-13",
    "sold_date": "2026-08-13",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)",
+   "financial": {
+    "estimated_piti": 1788,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -203
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91377349",
@@ -2454,7 +2846,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1660,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -331
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-115757880",
@@ -2496,7 +2895,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 2835,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 844
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91385089",
@@ -2538,7 +2944,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)",
+   "financial": {
+    "estimated_piti": 2443,
+    "financial_score": 4,
+    "reserve_score": 5,
+    "change_vs_baseline": 452
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-115757896",
@@ -2580,7 +2993,14 @@
    "status_changed": "2026-06-25",
    "sold_date": "2026-06-25",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1546,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -445
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-76842140",
@@ -2622,7 +3042,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 2906,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 915
+   },
+   "resilience_score": 1
   },
   {
    "id": "zpid-91381216",
@@ -2668,7 +3095,14 @@
    "status_changed": "2026-12-15",
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1197,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -794
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91381244",
@@ -2710,7 +3144,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": null
+   "acres_source": null,
+   "financial": {
+    "estimated_piti": 1425,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -566
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91379107",
@@ -2752,7 +3193,14 @@
    "status_changed": "2026-08-25",
    "sold_date": "2026-08-25",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1625,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -366
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91373081",
@@ -2794,7 +3242,14 @@
    "status_changed": "2026-07-28",
    "sold_date": "2026-07-28",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1931,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -60
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-460274247",
@@ -2831,7 +3286,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": null
+   "acres_source": null,
+   "financial": {
+    "estimated_piti": 50,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1941
+   },
+   "resilience_score": 1
   },
   {
    "id": "zpid-91370465",
@@ -2873,7 +3335,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 2657,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 666
+   },
+   "resilience_score": 3
   },
   {
    "id": "zpid-91386870",
@@ -2915,7 +3384,14 @@
    "status_changed": "2026-07-24",
    "sold_date": "2026-07-24",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1397,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -594
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-250555019",
@@ -2957,7 +3433,14 @@
    "status_changed": "2026-04-28",
    "sold_date": "2026-04-28",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1696,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -295
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-84771348",
@@ -2999,7 +3482,14 @@
    "status_changed": "2026-05-21",
    "sold_date": "2026-05-21",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1874,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -117
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91375247",
@@ -3041,7 +3531,14 @@
    "status_changed": "2026-04-24",
    "sold_date": "2026-04-24",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1696,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -295
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91379050",
@@ -3083,7 +3580,14 @@
    "status_changed": "2026-09-25",
    "sold_date": "2026-09-25",
    "removed_date": null,
-   "acres_source": null
+   "acres_source": null,
+   "financial": {
+    "estimated_piti": 1981,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -10
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-115760016",
@@ -3125,7 +3629,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)",
+   "financial": {
+    "estimated_piti": 1743,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -248
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91377346",
@@ -3167,7 +3678,14 @@
    "status_changed": "2026-06-29",
    "sold_date": "2026-06-29",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)",
+   "financial": {
+    "estimated_piti": 934,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1057
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91375219",
@@ -3209,7 +3727,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": null
+   "acres_source": null,
+   "financial": {
+    "estimated_piti": 1825,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -166
+   },
+   "resilience_score": 2
   },
   {
    "id": "zpid-91370994",
@@ -3251,7 +3776,14 @@
    "status_changed": "2026-04-29",
    "sold_date": "2026-04-29",
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size"
+   "acres_source": "Zillow listing page, lot size",
+   "financial": {
+    "estimated_piti": 1553,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -438
+   },
+   "resilience_score": 3
   },
   {
    "id": "zpid-49685996",
@@ -3293,7 +3825,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)",
+   "financial": {
+    "estimated_piti": 2573,
+    "financial_score": 4,
+    "reserve_score": 5,
+    "change_vs_baseline": 582
+   },
+   "resilience_score": 1
   },
   {
    "id": "zpid-81430469",
@@ -3335,7 +3874,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": null
+   "acres_source": null,
+   "financial": {
+    "estimated_piti": 2401,
+    "financial_score": 4,
+    "reserve_score": 5,
+    "change_vs_baseline": 410
+   },
+   "resilience_score": 1
   },
   {
    "id": "zpid-2892354",
@@ -3377,7 +3923,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)"
+   "acres_source": "Zillow listing page, lot size (sq ft / 43,560)",
+   "financial": {
+    "estimated_piti": 2198,
+    "financial_score": 4,
+    "reserve_score": 5,
+    "change_vs_baseline": 207
+   },
+   "resilience_score": 1
   },
   {
    "id": "landsearch-5524863",
@@ -3423,7 +3976,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Aug 26, 2026"
+   "listed_date": "Aug 26, 2026",
+   "financial": {
+    "estimated_piti": 4223,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2232
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5605161",
@@ -3470,7 +4030,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 3, 2026"
+   "listed_date": "Oct 3, 2026",
+   "financial": {
+    "estimated_piti": 4391,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2400
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5627904",
@@ -3517,7 +4084,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 15, 2026"
+   "listed_date": "Oct 15, 2026",
+   "financial": {
+    "estimated_piti": 3754,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1763
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5539188",
@@ -3563,7 +4137,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Sept 3, 2026"
+   "listed_date": "Sept 3, 2026",
+   "financial": {
+    "estimated_piti": 3855,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1864
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5705315",
@@ -3610,7 +4191,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 20, 2026"
+   "listed_date": "Nov 20, 2026",
+   "financial": {
+    "estimated_piti": 3285,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1294
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5712460",
@@ -3657,7 +4245,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 2, 2026"
+   "listed_date": "Dec 2, 2026",
+   "financial": {
+    "estimated_piti": 4223,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2232
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5702702",
@@ -3708,7 +4303,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 24, 2026"
+   "listed_date": "Nov 24, 2026",
+   "financial": {
+    "estimated_piti": 3284,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1293
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5634844",
@@ -3754,7 +4356,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 19, 2026"
+   "listed_date": "Oct 19, 2026",
+   "financial": {
+    "estimated_piti": 3921,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1930
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5669098",
@@ -3799,7 +4408,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 31, 2026"
+   "listed_date": "Oct 31, 2026",
+   "financial": {
+    "estimated_piti": 4217,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2226
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5436520",
@@ -3846,7 +4462,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "July 14, 2026"
+   "listed_date": "July 14, 2026",
+   "financial": {
+    "estimated_piti": 3888,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1897
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5717596",
@@ -3893,7 +4516,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 5, 2026"
+   "listed_date": "Dec 5, 2026",
+   "financial": {
+    "estimated_piti": 4223,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2232
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5675274",
@@ -3940,7 +4570,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 9, 2026"
+   "listed_date": "Nov 9, 2026",
+   "financial": {
+    "estimated_piti": 4150,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2159
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5549927",
@@ -3983,7 +4620,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Sept 9, 2026"
+   "listed_date": "Sept 9, 2026",
+   "financial": {
+    "estimated_piti": 2142,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 151
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5640808",
@@ -4026,7 +4670,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 22, 2026"
+   "listed_date": "Oct 22, 2026",
+   "financial": {
+    "estimated_piti": 2496,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 506
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5490861",
@@ -4069,7 +4720,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Aug 16, 2026"
+   "listed_date": "Aug 16, 2026",
+   "financial": {
+    "estimated_piti": 2846,
+    "financial_score": 3,
+    "reserve_score": 1,
+    "change_vs_baseline": 855
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5631612",
@@ -4112,7 +4770,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 18, 2026"
+   "listed_date": "Oct 18, 2026",
+   "financial": {
+    "estimated_piti": 2520,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 529
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5398101",
@@ -4155,7 +4820,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "July 8, 2026"
+   "listed_date": "July 8, 2026",
+   "financial": {
+    "estimated_piti": 2356,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 365
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5464023",
@@ -4198,7 +4870,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Aug 4, 2026"
+   "listed_date": "Aug 4, 2026",
+   "financial": {
+    "estimated_piti": 1425,
+    "financial_score": 5,
+    "reserve_score": 3,
+    "change_vs_baseline": -566
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5567731",
@@ -4241,7 +4920,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Sept 16, 2026"
+   "listed_date": "Sept 16, 2026",
+   "financial": {
+    "estimated_piti": 1588,
+    "financial_score": 5,
+    "reserve_score": 2,
+    "change_vs_baseline": -403
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5562722",
@@ -4287,7 +4973,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Sept 16, 2026"
+   "listed_date": "Sept 16, 2026",
+   "financial": {
+    "estimated_piti": 3568,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1577
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5645345",
@@ -4332,7 +5025,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 26, 2026"
+   "listed_date": "Oct 26, 2026",
+   "financial": {
+    "estimated_piti": 3978,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1987
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5592394",
@@ -4375,7 +5075,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Sept 30, 2026"
+   "listed_date": "Sept 30, 2026",
+   "financial": {
+    "estimated_piti": 1584,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": -407
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5516509",
@@ -4418,7 +5125,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "June 22, 2026"
+   "listed_date": "June 22, 2026",
+   "financial": {
+    "estimated_piti": 2496,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 505
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5621816",
@@ -4461,7 +5175,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 14, 2026"
+   "listed_date": "Oct 14, 2026",
+   "financial": {
+    "estimated_piti": 1994,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": 3
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5705809",
@@ -4507,7 +5228,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 29, 2026"
+   "listed_date": "Nov 29, 2026",
+   "financial": {
+    "estimated_piti": 3342,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1351
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5672255",
@@ -4552,7 +5280,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 9, 2026"
+   "listed_date": "Nov 9, 2026",
+   "financial": {
+    "estimated_piti": 3022,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1031
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5612932",
@@ -4595,7 +5330,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 9, 2026"
+   "listed_date": "Oct 9, 2026",
+   "financial": {
+    "estimated_piti": 2541,
+    "financial_score": 4,
+    "reserve_score": 5,
+    "change_vs_baseline": 550
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5552439",
@@ -4640,7 +5382,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Sept 11, 2026"
+   "listed_date": "Sept 11, 2026",
+   "financial": {
+    "estimated_piti": 4042,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2051
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5133734",
@@ -4683,7 +5432,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Mar 26, 2026"
+   "listed_date": "Mar 26, 2026",
+   "financial": {
+    "estimated_piti": 1426,
+    "financial_score": 5,
+    "reserve_score": 2,
+    "change_vs_baseline": -565
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5721618",
@@ -4726,7 +5482,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 8, 2026"
+   "listed_date": "Dec 8, 2026",
+   "financial": {
+    "estimated_piti": 2234,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 243
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5708129",
@@ -4771,7 +5534,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 1, 2026"
+   "listed_date": "Dec 1, 2026",
+   "financial": {
+    "estimated_piti": 3568,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1577
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5719704",
@@ -4816,7 +5586,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 6, 2026"
+   "listed_date": "Dec 6, 2026",
+   "financial": {
+    "estimated_piti": 2759,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 768
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5627180",
@@ -4861,7 +5638,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 16, 2026"
+   "listed_date": "Oct 16, 2026",
+   "financial": {
+    "estimated_piti": 4369,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2378
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5668266",
@@ -4906,7 +5690,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 6, 2026"
+   "listed_date": "Nov 6, 2026",
+   "financial": {
+    "estimated_piti": 4049,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2058
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5640591",
@@ -4955,7 +5746,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 23, 2026"
+   "listed_date": "Oct 23, 2026",
+   "financial": {
+    "estimated_piti": 3984,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1993
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5643926",
@@ -4998,7 +5796,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Oct 24, 2026"
+   "listed_date": "Oct 24, 2026",
+   "financial": {
+    "estimated_piti": 2453,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 462
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5685060",
@@ -5048,7 +5853,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 15, 2026"
+   "listed_date": "Nov 15, 2026",
+   "financial": {
+    "estimated_piti": 2637,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 646
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5700651",
@@ -5091,7 +5903,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 24, 2026"
+   "listed_date": "Nov 24, 2026",
+   "financial": {
+    "estimated_piti": 2125,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 134
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5493057",
@@ -5134,7 +5953,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Aug 18, 2026"
+   "listed_date": "Aug 18, 2026",
+   "financial": {
+    "estimated_piti": 2234,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 243
+   },
+   "resilience_score": 5
   },
   {
    "id": "landguys-125433",
@@ -5179,7 +6005,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 11, 2026"
+   "listed_date": "Dec 11, 2026",
+   "financial": {
+    "estimated_piti": 4758,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2767
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5727152",
@@ -5224,7 +6057,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 10, 2026"
+   "listed_date": "Dec 10, 2026",
+   "financial": {
+    "estimated_piti": 3022,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1031
+   },
+   "resilience_score": 2
   },
   {
    "id": "landsearch-5726413",
@@ -5269,7 +6109,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 10, 2026"
+   "listed_date": "Dec 10, 2026",
+   "financial": {
+    "estimated_piti": 2030,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 40
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5726407",
@@ -5315,7 +6162,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 10, 2026"
+   "listed_date": "Dec 10, 2026",
+   "financial": {
+    "estimated_piti": 3214,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1223
+   },
+   "resilience_score": 3
   },
   {
    "id": "landsearch-5726409",
@@ -5362,7 +6216,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 10, 2026"
+   "listed_date": "Dec 10, 2026",
+   "financial": {
+    "estimated_piti": 3083,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1092
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5726892",
@@ -5405,7 +6266,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 10, 2026"
+   "listed_date": "Dec 10, 2026",
+   "financial": {
+    "estimated_piti": 1448,
+    "financial_score": 5,
+    "reserve_score": 3,
+    "change_vs_baseline": -543
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5723484",
@@ -5448,7 +6316,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 10, 2026"
+   "listed_date": "Dec 10, 2026",
+   "financial": {
+    "estimated_piti": 705,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1286
+   },
+   "resilience_score": 5
   },
   {
    "id": "landsearch-5706212",
@@ -5495,7 +6370,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 30, 2026"
+   "listed_date": "Nov 30, 2026",
+   "financial": {
+    "estimated_piti": 3568,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1577
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5716500",
@@ -5538,7 +6420,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 3, 2026 (MLS new listing Dec 5)"
+   "listed_date": "Dec 3, 2026 (MLS new listing Dec 5)",
+   "financial": {
+    "estimated_piti": 1465,
+    "financial_score": 5,
+    "reserve_score": 2,
+    "change_vs_baseline": -526
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5706489",
@@ -5581,7 +6470,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 29, 2026"
+   "listed_date": "Nov 29, 2026",
+   "financial": {
+    "estimated_piti": 2147,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 156
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9427701674",
@@ -5624,7 +6520,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Jun 15, 2026"
+   "listed_date": "Jun 15, 2026",
+   "financial": {
+    "estimated_piti": 862,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1129
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-7283686700",
@@ -5671,7 +6574,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 8, 2026"
+   "listed_date": "Dec 8, 2026",
+   "financial": {
+    "estimated_piti": 3754,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1763
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-7956419872",
@@ -5717,7 +6627,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 13, 2026"
+   "listed_date": "Dec 13, 2026",
+   "financial": {
+    "estimated_piti": 3048,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1057
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-8688661035",
@@ -5766,7 +6683,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 10, 2026"
+   "listed_date": "Nov 10, 2026",
+   "financial": {
+    "estimated_piti": 4049,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2058
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-7706075923",
@@ -5812,7 +6736,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 138,085 sqft)",
-   "listed_date": "Jul 15, 2026"
+   "listed_date": "Jul 15, 2026",
+   "financial": {
+    "estimated_piti": 3663,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1672
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-7293684002",
@@ -5855,7 +6786,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 144,184 sqft)",
-   "listed_date": "Aug 27, 2026"
+   "listed_date": "Aug 27, 2026",
+   "financial": {
+    "estimated_piti": 3407,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1416
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-7774894379",
@@ -5901,7 +6839,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 15, 2026"
+   "listed_date": "Dec 15, 2026",
+   "financial": {
+    "estimated_piti": 3311,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1320
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-7286477674",
@@ -5947,7 +6892,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 30, 2026"
+   "listed_date": "Nov 30, 2026",
+   "financial": {
+    "estimated_piti": 3568,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1577
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-8243630295",
@@ -5993,7 +6945,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 3, 2026"
+   "listed_date": "Dec 3, 2026",
+   "financial": {
+    "estimated_piti": 3984,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1993
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-8691544606",
@@ -6040,7 +6999,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 20, 2026"
+   "listed_date": "Nov 20, 2026",
+   "financial": {
+    "estimated_piti": 3086,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1095
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-8007525755",
@@ -6086,7 +7052,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (survey)",
-   "listed_date": "Nov 17, 2026"
+   "listed_date": "Nov 17, 2026",
+   "financial": {
+    "estimated_piti": 4208,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2217
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-7717959539",
@@ -6132,7 +7105,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 12, 2026"
+   "listed_date": "Nov 12, 2026",
+   "financial": {
+    "estimated_piti": 3695,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1704
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-7480315571",
@@ -6177,7 +7157,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 2, 2026"
+   "listed_date": "Nov 2, 2026",
+   "financial": {
+    "estimated_piti": 3728,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1737
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-8072629357",
@@ -6220,7 +7207,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 5, 2026"
+   "listed_date": "Nov 5, 2026",
+   "financial": {
+    "estimated_piti": 2631,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 640
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-7435820036",
@@ -6265,7 +7259,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 12, 2026"
+   "listed_date": "Nov 12, 2026",
+   "financial": {
+    "estimated_piti": 3022,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1031
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-8256141746",
@@ -6310,7 +7311,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (both parcels combined, 6.06 ac, sold together for $399,900)",
-   "listed_date": "Dec 15, 2026"
+   "listed_date": "Dec 15, 2026",
+   "financial": {
+    "estimated_piti": 1797,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": -194
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9911347585",
@@ -6353,7 +7361,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (survey)",
-   "listed_date": "Dec 4, 2026"
+   "listed_date": "Dec 4, 2026",
+   "financial": {
+    "estimated_piti": 2234,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 243
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9391811401",
@@ -6396,7 +7411,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 30, 2026"
+   "listed_date": "Nov 30, 2026",
+   "financial": {
+    "estimated_piti": 1182,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -809
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9429689147",
@@ -6439,7 +7461,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 30, 2026"
+   "listed_date": "Nov 30, 2026",
+   "financial": {
+    "estimated_piti": 1140,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -851
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-8468876871",
@@ -6484,7 +7513,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 1, 2026"
+   "listed_date": "Dec 1, 2026",
+   "financial": {
+    "estimated_piti": 1098,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -893
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9972249380",
@@ -6527,7 +7563,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (5.2481 ac)",
-   "listed_date": "Dec 5, 2026"
+   "listed_date": "Dec 5, 2026",
+   "financial": {
+    "estimated_piti": 1885,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": -106
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9619339089",
@@ -6570,7 +7613,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (5.4738 ac)",
-   "listed_date": "Dec 5, 2026"
+   "listed_date": "Dec 5, 2026",
+   "financial": {
+    "estimated_piti": 1962,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": -29
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9766512212",
@@ -6613,7 +7663,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 11, 2026"
+   "listed_date": "Dec 11, 2026",
+   "financial": {
+    "estimated_piti": 596,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1395
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-9306527090",
@@ -6659,7 +7716,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (survey)",
-   "listed_date": "Dec 15, 2026"
+   "listed_date": "Dec 15, 2026",
+   "financial": {
+    "estimated_piti": 657,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1334
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-7525690541",
@@ -6702,7 +7766,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 15, 2026"
+   "listed_date": "Dec 15, 2026",
+   "financial": {
+    "estimated_piti": 378,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1613
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-9981152502",
@@ -6745,7 +7816,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (survey)",
-   "listed_date": "Dec 7, 2026"
+   "listed_date": "Dec 7, 2026",
+   "financial": {
+    "estimated_piti": 939,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -1052
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9579769908",
@@ -6788,7 +7866,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (survey)",
-   "listed_date": "Dec 7, 2026"
+   "listed_date": "Dec 7, 2026",
+   "financial": {
+    "estimated_piti": 443,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1548
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-9613625542",
@@ -6833,7 +7918,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 10, 2026"
+   "listed_date": "Dec 10, 2026",
+   "financial": {
+    "estimated_piti": 2737,
+    "financial_score": 3,
+    "reserve_score": 1,
+    "change_vs_baseline": 746
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-3073943797",
@@ -6878,7 +7970,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 15, 2026"
+   "listed_date": "Dec 15, 2026",
+   "financial": {
+    "estimated_piti": 3552,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1561
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-4122686446",
@@ -6928,7 +8027,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 13, 2026"
+   "listed_date": "Dec 13, 2026",
+   "financial": {
+    "estimated_piti": 2882,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 891
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-4576706348",
@@ -6973,7 +8079,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 15, 2026"
+   "listed_date": "Dec 15, 2026",
+   "financial": {
+    "estimated_piti": 3888,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1897
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9572432348",
@@ -7016,7 +8129,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 11, 2026"
+   "listed_date": "Dec 11, 2026",
+   "financial": {
+    "estimated_piti": 2815,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 824
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-4869355794",
@@ -7059,7 +8179,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 11, 2026"
+   "listed_date": "Dec 11, 2026",
+   "financial": {
+    "estimated_piti": 4022,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2031
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-4532335940",
@@ -7108,7 +8235,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 9, 2026"
+   "listed_date": "Dec 9, 2026",
+   "financial": {
+    "estimated_piti": 3821,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1830
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-4997792424",
@@ -7154,7 +8288,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (9.423 ac)",
-   "listed_date": "Dec 10, 2026"
+   "listed_date": "Dec 10, 2026",
+   "financial": {
+    "estimated_piti": 3888,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1897
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-3061240207",
@@ -7197,7 +8338,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 4, 2026"
+   "listed_date": "Dec 4, 2026",
+   "financial": {
+    "estimated_piti": 2882,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 891
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9288092370",
@@ -7244,7 +8392,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 5, 2026"
+   "listed_date": "Dec 5, 2026",
+   "financial": {
+    "estimated_piti": 3217,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1226
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-3025017711",
@@ -7287,7 +8442,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 11, 2026"
+   "listed_date": "Dec 11, 2026",
+   "financial": {
+    "estimated_piti": 3888,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1897
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-3755514253",
@@ -7330,7 +8492,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 27, 2026"
+   "listed_date": "Nov 27, 2026",
+   "financial": {
+    "estimated_piti": 3902,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1911
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-4287107512",
@@ -7373,7 +8542,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 11, 2026"
+   "listed_date": "Dec 11, 2026",
+   "financial": {
+    "estimated_piti": 3418,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1427
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-3610949301",
@@ -7418,7 +8594,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 28, 2026"
+   "listed_date": "Nov 28, 2026",
+   "financial": {
+    "estimated_piti": 2782,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 791
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-4581214458",
@@ -7463,7 +8646,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 15, 2026"
+   "listed_date": "Dec 15, 2026",
+   "financial": {
+    "estimated_piti": 3552,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1561
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-4771694722",
@@ -7508,7 +8698,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (county GIS)",
-   "listed_date": "Nov 24, 2026"
+   "listed_date": "Nov 24, 2026",
+   "financial": {
+    "estimated_piti": 2929,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 938
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-3217122453",
@@ -7555,7 +8752,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 25, 2026"
+   "listed_date": "Nov 25, 2026",
+   "financial": {
+    "estimated_piti": 3721,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1730
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-3150044948",
@@ -7598,7 +8802,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 15, 2026"
+   "listed_date": "Dec 15, 2026",
+   "financial": {
+    "estimated_piti": 4190,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 2199
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9228333215",
@@ -7641,7 +8852,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 4, 2026"
+   "listed_date": "Dec 4, 2026",
+   "financial": {
+    "estimated_piti": 2648,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 657
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-4716528164",
@@ -7684,7 +8902,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 409,900 sqft); description text says 'situated on 3.5 acres'",
-   "listed_date": "Dec 16, 2026"
+   "listed_date": "Dec 16, 2026",
+   "financial": {
+    "estimated_piti": 3989,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1998
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-3913234758",
@@ -7730,7 +8955,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 16, 2026"
+   "listed_date": "Dec 16, 2026",
+   "financial": {
+    "estimated_piti": 3150,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1159
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-9979630558",
@@ -7773,7 +9005,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 1, 2026"
+   "listed_date": "Dec 1, 2026",
+   "financial": {
+    "estimated_piti": 2147,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 156
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9462033464",
@@ -7816,7 +9055,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 10, 2026"
+   "listed_date": "Dec 10, 2026",
+   "financial": {
+    "estimated_piti": 609,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1382
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-9022981019",
@@ -7859,7 +9105,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Nov 24, 2026"
+   "listed_date": "Nov 24, 2026",
+   "financial": {
+    "estimated_piti": 2263,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 272
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9021662637",
@@ -7902,7 +9155,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 3, 2026"
+   "listed_date": "Dec 3, 2026",
+   "financial": {
+    "estimated_piti": 1168,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -823
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-4495312332",
@@ -7945,7 +9205,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 15, 2026"
+   "listed_date": "Dec 15, 2026",
+   "financial": {
+    "estimated_piti": 2142,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 151
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9062381820",
@@ -7988,7 +9255,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 11, 2026"
+   "listed_date": "Dec 11, 2026",
+   "financial": {
+    "estimated_piti": 795,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1196
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-4608290351",
@@ -8031,7 +9305,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 4, 2026"
+   "listed_date": "Dec 4, 2026",
+   "financial": {
+    "estimated_piti": 749,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1242
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-9659716386",
@@ -8074,7 +9355,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 8, 2026"
+   "listed_date": "Dec 8, 2026",
+   "financial": {
+    "estimated_piti": 724,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1267
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9018078530",
@@ -8117,7 +9405,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 1, 2026"
+   "listed_date": "Dec 1, 2026",
+   "financial": {
+    "estimated_piti": 1774,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": -217
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-3960982521",
@@ -8164,7 +9459,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 3, 2026"
+   "listed_date": "Dec 3, 2026",
+   "financial": {
+    "estimated_piti": 749,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1242
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9329633233",
@@ -8207,7 +9509,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Dec 9, 2026"
+   "listed_date": "Dec 9, 2026",
+   "financial": {
+    "estimated_piti": 632,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1358
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9617517462",
@@ -8250,7 +9559,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 1,349,924 sqft)",
-   "listed_date": "Dec 16, 2026"
+   "listed_date": "Dec 16, 2026",
+   "financial": {
+    "estimated_piti": 1466,
+    "financial_score": 5,
+    "reserve_score": 3,
+    "change_vs_baseline": -525
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9353276568",
@@ -8293,7 +9609,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 435,164 sqft)",
-   "listed_date": "Sep 12, 2026"
+   "listed_date": "Sep 12, 2026",
+   "financial": {
+    "estimated_piti": 809,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1182
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-7670339351",
@@ -8347,7 +9670,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 395,089 sqft)",
-   "listed_date": "Nov 4, 2026"
+   "listed_date": "Nov 4, 2026",
+   "financial": {
+    "estimated_piti": 1974,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -17
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-8194341851",
@@ -8394,7 +9724,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 217,800 sqft)",
-   "listed_date": "Dec 16, 2026"
+   "listed_date": "Dec 16, 2026",
+   "financial": {
+    "estimated_piti": 4369,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2378
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-8819208738",
@@ -8442,7 +9779,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 527,947 sqft)",
-   "listed_date": "Nov 20, 2026"
+   "listed_date": "Nov 20, 2026",
+   "financial": {
+    "estimated_piti": 3721,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1730
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-7706022546",
@@ -8488,7 +9832,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 149,846 sqft)",
-   "listed_date": "Nov 19, 2026"
+   "listed_date": "Nov 19, 2026",
+   "financial": {
+    "estimated_piti": 3465,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1474
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-7695320220",
@@ -8538,7 +9889,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 182,952 sqft)",
-   "listed_date": "Nov 18, 2026"
+   "listed_date": "Nov 18, 2026",
+   "financial": {
+    "estimated_piti": 3272,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1281
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-8528623440",
@@ -8584,7 +9942,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 130,680 sqft)",
-   "listed_date": "Nov 16, 2026"
+   "listed_date": "Nov 16, 2026",
+   "financial": {
+    "estimated_piti": 4369,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2378
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9005179455",
@@ -8627,7 +9992,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 456,073 sqft)",
-   "listed_date": "Nov 20, 2026"
+   "listed_date": "Nov 20, 2026",
+   "financial": {
+    "estimated_piti": 1356,
+    "financial_score": 5,
+    "reserve_score": 3,
+    "change_vs_baseline": -635
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9133254067",
@@ -8670,7 +10042,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 949,608 sqft)",
-   "listed_date": "Nov 17, 2026"
+   "listed_date": "Nov 17, 2026",
+   "financial": {
+    "estimated_piti": 1011,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -980
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-8263933721",
@@ -8713,7 +10092,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 153,767 sqft)",
-   "listed_date": "Nov 23, 2026"
+   "listed_date": "Nov 23, 2026",
+   "financial": {
+    "estimated_piti": 399,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1592
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-7711631298",
@@ -8756,7 +10142,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (survey)",
-   "listed_date": "Nov 24, 2026"
+   "listed_date": "Nov 24, 2026",
+   "financial": {
+    "estimated_piti": 799,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -1192
+   },
+   "resilience_score": 4
   },
   {
    "id": "landandfarm-43135094",
@@ -8799,7 +10192,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (survey)",
-   "listed_date": null
+   "listed_date": null,
+   "financial": {
+    "estimated_piti": 2241,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 250
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9353671068",
@@ -8846,7 +10246,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 1,960,200 sqft)",
-   "listed_date": "Sep 29, 2026"
+   "listed_date": "Sep 29, 2026",
+   "financial": {
+    "estimated_piti": 1743,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": -248
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9908374278",
@@ -8889,7 +10296,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 1,222,294 sqft)",
-   "listed_date": "Dec 16, 2026"
+   "listed_date": "Dec 16, 2026",
+   "financial": {
+    "estimated_piti": 900,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -1091
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9265654761",
@@ -8936,7 +10350,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 232,175 sqft)",
-   "listed_date": "Dec 16, 2026"
+   "listed_date": "Dec 16, 2026",
+   "financial": {
+    "estimated_piti": 1292,
+    "financial_score": 5,
+    "reserve_score": 3,
+    "change_vs_baseline": -699
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-3385628376",
@@ -8983,7 +10404,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 97,574 sqft)",
-   "listed_date": "Dec 11, 2026"
+   "listed_date": "Dec 11, 2026",
+   "financial": {
+    "estimated_piti": 2881,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 890
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-4856425614",
@@ -9031,7 +10459,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 589,367 sqft)",
-   "listed_date": "Dec 5, 2026"
+   "listed_date": "Dec 5, 2026",
+   "financial": {
+    "estimated_piti": 3888,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1897
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-3177396101",
@@ -9077,7 +10512,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 213,008 sqft)",
-   "listed_date": "Nov 17, 2026"
+   "listed_date": "Nov 17, 2026",
+   "financial": {
+    "estimated_piti": 2781,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 790
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-3240010496",
@@ -9122,7 +10564,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 117,612 sqft)",
-   "listed_date": "Dec 16, 2026"
+   "listed_date": "Dec 16, 2026",
+   "financial": {
+    "estimated_piti": 3218,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1227
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-9824642568",
@@ -9169,7 +10618,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 435,600 sqft)",
-   "listed_date": "Dec 16, 2026"
+   "listed_date": "Dec 16, 2026",
+   "financial": {
+    "estimated_piti": 2547,
+    "financial_score": 4,
+    "reserve_score": 5,
+    "change_vs_baseline": 556
+   },
+   "resilience_score": 4
   },
   {
    "id": "landsearch-5590437",
@@ -9217,7 +10673,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page",
-   "listed_date": "Sep 29, 2026"
+   "listed_date": "Sep 29, 2026",
+   "financial": {
+    "estimated_piti": 3352,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1361
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-7942415061",
@@ -9264,7 +10727,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 253,519 sqft)",
-   "listed_date": "Nov 20, 2026"
+   "listed_date": "Nov 20, 2026",
+   "financial": {
+    "estimated_piti": 3401,
+    "financial_score": 2,
+    "reserve_score": 4,
+    "change_vs_baseline": 1410
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-7723952537",
@@ -9311,7 +10781,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 174,240 sqft)",
-   "listed_date": "Oct 23, 2026"
+   "listed_date": "Oct 23, 2026",
+   "financial": {
+    "estimated_piti": 2605,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 614
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-8128866141",
@@ -9358,7 +10835,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 158,994 sqft)",
-   "listed_date": "Oct 27, 2026"
+   "listed_date": "Oct 27, 2026",
+   "financial": {
+    "estimated_piti": 2926,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 935
+   },
+   "resilience_score": 2
   },
   {
    "id": "realtor-9648552913",
@@ -9401,7 +10885,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 130,680 sqft)",
-   "listed_date": "Nov 17, 2026"
+   "listed_date": "Nov 17, 2026",
+   "financial": {
+    "estimated_piti": 486,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1505
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-4287219310",
@@ -9451,7 +10942,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 348,480 sqft)",
-   "listed_date": "Nov 19, 2026"
+   "listed_date": "Nov 19, 2026",
+   "financial": {
+    "estimated_piti": 3050,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 1059
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-4839997935",
@@ -9498,7 +10996,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 217,800 sqft)",
-   "listed_date": "Nov 18, 2026"
+   "listed_date": "Nov 18, 2026",
+   "financial": {
+    "estimated_piti": 3888,
+    "financial_score": 1,
+    "reserve_score": 4,
+    "change_vs_baseline": 1897
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-3879752516",
@@ -9546,7 +11051,14 @@
    "sold_date": null,
    "removed_date": null,
    "acres_source": "listing page (lot 181,645 sqft)",
-   "listed_date": "Nov 16, 2026"
+   "listed_date": "Nov 16, 2026",
+   "financial": {
+    "estimated_piti": 4391,
+    "financial_score": 1,
+    "reserve_score": 3,
+    "change_vs_baseline": 2400
+   },
+   "resilience_score": 3
   },
   {
    "id": "realtor-7592359036",
@@ -9588,7 +11100,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 133,729 sqft)"
+   "acres_source": "listing page (lot 133,729 sqft)",
+   "financial": {
+    "estimated_piti": 301,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1690
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-8367912061",
@@ -9633,7 +11152,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 287,496 sqft)"
+   "acres_source": "listing page (lot 287,496 sqft)",
+   "financial": {
+    "estimated_piti": 2926,
+    "financial_score": 3,
+    "reserve_score": 4,
+    "change_vs_baseline": 935
+   },
+   "resilience_score": 4
   },
   {
    "id": "landwatch-427859088",
@@ -9675,7 +11201,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 3020,
+    "financial_score": 3,
+    "reserve_score": 1,
+    "change_vs_baseline": 1029
+   },
+   "resilience_score": 5
   },
   {
    "id": "landandfarm-43563524",
@@ -9719,7 +11252,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 2572,
+    "financial_score": 4,
+    "reserve_score": 1,
+    "change_vs_baseline": 581
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9096606794",
@@ -9766,7 +11306,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 1,516,324 sqft)"
+   "acres_source": "listing page (lot 1,516,324 sqft)",
+   "financial": {
+    "estimated_piti": 2693,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 702
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9851554815",
@@ -9808,7 +11355,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 1,524,600 sqft)"
+   "acres_source": "listing page (lot 1,524,600 sqft)",
+   "financial": {
+    "estimated_piti": 1350,
+    "financial_score": 5,
+    "reserve_score": 3,
+    "change_vs_baseline": -641
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9112156405",
@@ -9850,7 +11404,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 204,732 sqft)"
+   "acres_source": "listing page (lot 204,732 sqft)",
+   "financial": {
+    "estimated_piti": 596,
+    "financial_score": 5,
+    "reserve_score": 5,
+    "change_vs_baseline": -1395
+   },
+   "resilience_score": 4
   },
   {
    "id": "realtor-9877116903",
@@ -9892,7 +11453,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 2,003,760 sqft)"
+   "acres_source": "listing page (lot 2,003,760 sqft)",
+   "financial": {
+    "estimated_piti": 1959,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": -32
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9428241361",
@@ -9934,7 +11502,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 1,132,560 sqft)"
+   "acres_source": "listing page (lot 1,132,560 sqft)",
+   "financial": {
+    "estimated_piti": 1129,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -862
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9296913343",
@@ -9976,7 +11551,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 871,200 sqft)"
+   "acres_source": "listing page (lot 871,200 sqft)",
+   "financial": {
+    "estimated_piti": 880,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -1111
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-9818337221",
@@ -10018,7 +11600,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 1,742,400 sqft)"
+   "acres_source": "listing page (lot 1,742,400 sqft)",
+   "financial": {
+    "estimated_piti": 1658,
+    "financial_score": 5,
+    "reserve_score": 1,
+    "change_vs_baseline": -333
+   },
+   "resilience_score": 5
   },
   {
    "id": "acrevalue-peach-ave-white-cloud",
@@ -10064,7 +11653,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page"
+   "acres_source": "listing page",
+   "financial": {
+    "estimated_piti": 982,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -1009
+   },
+   "resilience_score": 5
   },
   {
    "id": "acrevalue-brucker-ave-fremont",
@@ -10110,7 +11706,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (10 ac m/l, two parcels)"
+   "acres_source": "listing page (10 ac m/l, two parcels)",
+   "financial": {
+    "estimated_piti": 912,
+    "financial_score": 5,
+    "reserve_score": 4,
+    "change_vs_baseline": -1079
+   },
+   "resilience_score": 5
   },
   {
    "id": "realtor-4360206447",
@@ -10156,7 +11759,14 @@
    "status_changed": null,
    "sold_date": null,
    "removed_date": null,
-   "acres_source": "listing page (lot 174,240 sqft)"
+   "acres_source": "listing page (lot 174,240 sqft)",
+   "financial": {
+    "estimated_piti": 2809,
+    "financial_score": 3,
+    "reserve_score": 5,
+    "change_vs_baseline": 818
+   },
+   "resilience_score": 4
   }
  ]
 }
