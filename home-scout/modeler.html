@@ -35,7 +35,8 @@ main{max-width:1100px;margin:0 auto;padding:16px}
 .price{font-weight:700}
 .facts{font-size:13px;color:var(--mute);margin-top:4px}
 .hide{display:none}
-#status{font-size:13px;color:var(--mute);margin:8px 0}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 10px;font-size:13px;margin-right:6px;cursor:pointer}
+.chip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
 </style>
 </head>
 <body>
@@ -61,7 +62,20 @@ main{max-width:1100px;margin:0 auto;padding:16px}
     <div class="slider-row"><label>IL tax rate</label><input type="range" id="tax-il" min="0.5" max="3.5" step="0.1" value="2.0"><span class="val" id="tax-il-val">2.0%</span></div>
     <div class="slider-row"><label>MO tax rate</label><input type="range" id="tax-mo" min="0.5" max="2.5" step="0.05" value="1.15"><span class="val" id="tax-mo-val">1.15%</span></div>
     <div class="slider-row"><label>Insurance / mo (house)</label><input type="range" id="ins" min="50" max="400" step="10" value="200"><span class="val" id="ins-val">$200</span></div>
+    <div class="slider-row"><label>Build cost (land only)</label><input type="range" id="build" min="200000" max="700000" step="25000" value="400000"><span class="val" id="build-val">$400k</span></div>
+    <div class="slider-row"><label>Land strategy</label>
+      <select id="land-mode" style="flex:1;padding:4px">
+        <option value="sell-build">Sell current + build</option>
+        <option value="keep-add">Keep current + land only</option>
+      </select>
+    </div>
     <hr style="border:0;border-top:1px solid var(--line);margin:12px 0">
+    <div style="margin:8px 0">
+      <button type="button" class="chip on" data-region="all">All areas</button>
+      <button type="button" class="chip" data-region="galesburg">Galesburg area</button>
+      <button type="button" class="chip" data-region="peoria">Peoria area</button>
+      <button type="button" class="chip" data-region="qc">Quad Cities (IL+IA)</button>
+    </div>
     <div class="slider-row"><label>Acres weight</label><input type="range" id="w-acres" min="0" max="3" step="0.1" value="1"><span class="val" id="w-acres-val">1.0</span></div>
     <div class="slider-row"><label>Water weight</label><input type="range" id="w-water" min="0" max="2" step="0.1" value="1"><span class="val" id="w-water-val">1.0</span></div>
     <div class="slider-row"><label>Woods weight</label><input type="range" id="w-woods" min="0" max="2" step="0.1" value="1"><span class="val" id="w-woods-val">1.0</span></div>
@@ -95,15 +109,36 @@ function computeScores(l, params) {
   const landOnly = !!l.land_only;
   const dist = l.distance_mi || 50;
   const text = ((l.woods_note||'') + ' ' + (l.highlights||'')).toLowerCase();
+  const town = (l.town || '').toLowerCase();
+  const county = (l.county || '').toLowerCase();
 
-  const taxRate = state === 'IL' ? params.taxIL : (state === 'MO' ? params.taxMO : 0.015);
+  // Region tagging for filters
+  let region = 'other';
+  if (state === 'IL' && (dist <= 25 || /galesburg|knox|dahinda|rio|maquon|knoxville|abingdon/.test(town+county))) region = 'galesburg';
+  else if (state === 'IL' && (dist >= 30 && dist <= 55 || /peoria|trivoli|canton|lewistown|cuba|glasford/.test(town+county))) region = 'peoria';
+  else if ((state === 'IL' || state === 'IA') && /davenport|bettendorf|rock island|moline|east moline|eldredge|orion|coal valley|leclaire|muscatine/.test(town+county)) region = 'qc';
+  l._region = region;
+
+  const taxRate = state === 'IL' ? params.taxIL : (state === 'MO' ? params.taxMO : (state === 'IA' ? 1.6 : 0.015));
   const monthlyTax = (price * taxRate / 100) / 12;
   const monthlyIns = landOnly ? 50 : params.ins;
+
+  let effectivePrice = price;
+  let extraMonthly = 0;
+  if (landOnly) {
+    if (params.landMode === 'sell-build') {
+      effectivePrice = price + params.buildCost;  // finance land + build
+    } else {
+      // keep current home; land is additional (assume financed or cash-equivalent monthly)
+      extraMonthly = (price * 0.8 / 100000) * interpolatePI(params.rate);  // rough mortgage on land only
+    }
+  }
+
   const downPct = params.down / 100;
-  const loan = price * (1 - downPct);
+  const loan = effectivePrice * (1 - downPct);
   const piPer100k = interpolatePI(params.rate);
   const monthlyPI = (loan / 100000) * piPer100k;
-  let piti = monthlyPI + monthlyTax + monthlyIns;
+  let piti = monthlyPI + monthlyTax + monthlyIns + extraMonthly;
   if (!landOnly && downPct < 0.20) piti += (loan * 0.005) / 12;
 
   let fin = 5;
@@ -122,10 +157,11 @@ function computeScores(l, params) {
   if (/creek|pond|river|water|well|spring|lake/.test(text)) res += params.wWater;
   if (state === 'IL' && dist <= 20) res += params.wProx;
   else if (state === 'IL' && dist <= 40) res += params.wProx * 0.5;
+  if (region === 'qc') res += 0.3;  // slight boost for QC mutual-aid / services access
   if (landOnly && acres >= 5) res += 0.5;
   res = Math.min(5, Math.max(1, Math.round(res * params.wAcres)));
 
-  return { piti: Math.round(piti), fin, res, change: Math.round(piti - params.baseline) };
+  return { piti: Math.round(piti), fin, res, change: Math.round(piti - params.baseline), region };
 }
 
 let listings = [];
@@ -138,17 +174,22 @@ function render() {
     taxIL: +document.getElementById('tax-il').value,
     taxMO: +document.getElementById('tax-mo').value,
     ins: +document.getElementById('ins').value,
+    buildCost: +document.getElementById('build').value,
+    landMode: document.getElementById('land-mode').value,
     wAcres: +document.getElementById('w-acres').value,
     wWater: +document.getElementById('w-water').value,
     wWoods: +document.getElementById('w-woods').value,
     wProx: +document.getElementById('w-prox').value,
   };
+  const regionFilter = document.querySelector('.chip.on')?.dataset.region || 'all';
+
   document.getElementById('rate-val').textContent = params.rate.toFixed(2) + '%';
   document.getElementById('down-val').textContent = params.down + '%';
   document.getElementById('baseline-val').textContent = '$' + params.baseline.toLocaleString();
   document.getElementById('tax-il-val').textContent = params.taxIL.toFixed(1) + '%';
   document.getElementById('tax-mo-val').textContent = params.taxMO.toFixed(2) + '%';
   document.getElementById('ins-val').textContent = '$' + params.ins;
+  document.getElementById('build-val').textContent = '$' + Math.round(params.buildCost/1000) + 'k';
   document.getElementById('w-acres-val').textContent = params.wAcres.toFixed(1);
   document.getElementById('w-water-val').textContent = params.wWater.toFixed(1);
   document.getElementById('w-woods-val').textContent = params.wWoods.toFixed(1);
@@ -156,22 +197,24 @@ function render() {
 
   const grid = document.getElementById('results');
   grid.innerHTML = '';
-  const scored = listings.map(l => ({ ...l, scores: computeScores(l, params) }))
-    .sort((a,b) => (b.scores.fin + b.scores.res) - (a.scores.fin + a.scores.res));
+  let scored = listings.map(l => ({ ...l, scores: computeScores(l, params) }));
+  if (regionFilter !== 'all') scored = scored.filter(l => l.scores.region === regionFilter);
+  scored.sort((a,b) => (b.scores.fin + b.scores.res) - (a.scores.fin + a.scores.res));
 
   scored.slice(0, 60).forEach(l => {
     const s = l.scores;
     const card = document.createElement('article');
     card.className = 'card';
+    const modeNote = l.land_only ? (params.landMode === 'sell-build' ? ' + build' : ' (land only, keep current)') : '';
     card.innerHTML = `
       <div><span class="badge fin${s.fin}">Fin ${s.fin}/5</span><span class="badge res${s.res}">Res ${s.res}/5</span></div>
       <h4><a href="${l.url||'#'}" target="_blank" rel="noopener">${l.address||'Listing'}</a></h4>
-      <div class="price">$${(l.price||0).toLocaleString()}</div>
-      <div class="facts">${l.acres||'?'} acres · ~${l.distance_mi||'?'} mi · ${l.state||''}<br>
+      <div class="price">$${(l.price||0).toLocaleString()}${modeNote}</div>
+      <div class="facts">${l.acres||'?'} acres · ~${l.distance_mi||'?'} mi · ${l.state||''} · ${s.region}<br>
       Est. PITI $${s.piti.toLocaleString()} (${s.change>=0?'+':''}${s.change} vs baseline)</div>`;
     grid.appendChild(card);
   });
-  document.getElementById('status').textContent = `Showing top 60 of ${listings.length} listings (sorted by combined score).`;
+  document.getElementById('status').textContent = `Showing top ${Math.min(60, scored.length)} of ${scored.length} matching listings (sorted by combined score). Land-only uses selected strategy.`;
 }
 
 async function unlock() {
@@ -198,8 +241,16 @@ async function unlock() {
 
     document.getElementById('gate').classList.add('hide');
     document.getElementById('app').classList.remove('hide');
-    ['rate','down','baseline','tax-il','tax-mo','ins','w-acres','w-water','w-woods','w-prox'].forEach(id => {
+    ['rate','down','baseline','tax-il','tax-mo','ins','build','w-acres','w-water','w-woods','w-prox'].forEach(id => {
       document.getElementById(id).addEventListener('input', render);
+    });
+    document.getElementById('land-mode').addEventListener('change', render);
+    document.querySelectorAll('.chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.chip').forEach(b => b.classList.remove('on'));
+        btn.classList.add('on');
+        render();
+      });
     });
     render();
   } catch (e) {
