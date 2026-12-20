@@ -1,12 +1,13 @@
 {
   "meta": {
-    "generated": "2026-12-19T00:24:46-06:00",
-    "last_updated": "2026-12-19",
+    "generated": "2026-12-20T07:19:10-06:00",
+    "last_updated": "2026-12-20",
     "changes": [
-      "Expanded Home Scout coverage to the Quad Cities metro (IA & IL) and surrounding eastern Iowa counties within ~40-55 miles.",
-      "Added 36 verified listings tagged QC area: 24 in Iowa (10 land-only, 14 with house/structures) and 12 on the Illinois QC side (4 land-only, 8 with house/structures).",
-      "Added an Iowa state toggle and a cross-state QC area filter chip; tagged 2 existing Zillow saved homes in the QC area (1836 W 43rd St, Davenport IA; 3 Chapel Ct, Andover IL).",
-      "All existing Galesburg/Peoria, Missouri, and Michigan listings and all 58 Zillow favorites remain intact."
+      "Added 12 matching listings: 4 in Missouri (2 land-only, 2 with a house or structures) and 8 in Michigan (4 land-only, 4 with a house or structures). Eight of these were verified on Dec 19 but were not published then.",
+      "Favorite changed: 4200 Wincliff Dr, Saint Charles, MO went off market, and the price shown is now $533,200 (was $539,900). The other 57 Zillow favorites are unchanged.",
+      "Price drop: 9.27 Acres Jerry Miller Ln, Silex, MO reduced from $171,495 to $165,000.",
+      "Status: 6231 11 Mile Rd NE, Rockford, MI is back on market (was pending). 7272 Blue Lake Rd, Twin Lake, MI went pending.",
+      "No new Illinois Knox-area or Quad Cities / Iowa matches today. LandSearch listings could not be rechecked (site blocked the check)."
     ],
     "notes": "Distances are rough driving miles (straight-line from town center x1.25, rounded to 5). Fields are null when the listing does not state them.",
     "criteria": {
@@ -1326,19 +1327,27 @@
       "county": "St. Charles",
       "url": "https://www.zillow.com/homedetails/2551515_zpid/",
       "source": "Zillow (saved home)",
-      "price": 539900,
+      "price": 533200,
       "price_history": [
         {
           "date": "2026-12-13",
           "price": 539900
+        },
+        {
+          "date": "2026-12-20",
+          "price": 533200
         }
       ],
       "price_note": null,
-      "status": "active",
+      "status": "off market",
       "status_history": [
         {
           "date": "2026-12-13",
           "status": "active"
+        },
+        {
+          "date": "2026-12-20",
+          "status": "off market"
         }
       ],
       "acres": 4,
@@ -1354,10 +1363,10 @@
       "distance_from": "Chesterfield",
       "is_favorite": true,
       "first_seen": "2026-12-13",
-      "last_checked": "2026-12-17",
-      "status_changed": null,
+      "last_checked": "2026-12-20",
+      "status_changed": "2026-12-20",
       "sold_date": null,
-      "removed_date": null,
+      "removed_date": "2026-12-20",
       "acres_source": "Zillow listing page, lot size"
     },
     {
@@ -7489,11 +7498,15 @@
         }
       ],
       "price_note": null,
-      "status": "active",
+      "status": "pending",
       "status_history": [
         {
           "date": "2026-12-16",
           "status": "active"
+        },
+        {
+          "date": "2026-12-20",
+          "status": "pending"
         }
       ],
       "acres": 8.57,
@@ -7511,8 +7524,8 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-16",
-      "last_checked": "2026-12-18",
-      "status_changed": null,
+      "last_checked": "2026-12-20",
+      "status_changed": "2026-12-20",
       "sold_date": null,
       "removed_date": null,
       "acres_source": "listing page (county GIS)",
@@ -8731,14 +8744,18 @@
       "county": "Lincoln",
       "url": "https://www.realtor.com/realestateandhomes-detail/237-Jerry-Miller-Ln_Silex_MO_63377_M77116-31298",
       "source": "Realtor.com",
-      "price": 171495,
+      "price": 165000,
       "price_history": [
         {
           "date": "2026-12-17",
           "price": 171495
+        },
+        {
+          "date": "2026-12-19",
+          "price": 165000
         }
       ],
-      "price_note": null,
+      "price_note": "Price reduced $6,495 to $165,000 (Realtor.com, last updated Dec 19, 2026).",
       "status": "active",
       "status_history": [
         {
@@ -8759,7 +8776,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-17",
-      "last_checked": "2026-12-18",
+      "last_checked": "2026-12-20",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -8915,7 +8932,7 @@
         }
       ],
       "price_note": null,
-      "status": "pending",
+      "status": "active",
       "status_history": [
         {
           "date": "2026-12-17",
@@ -8924,6 +8941,10 @@
         {
           "date": "2026-12-18",
           "status": "pending"
+        },
+        {
+          "date": "2026-12-19",
+          "status": "active"
         }
       ],
       "acres": 5.33,
@@ -8939,8 +8960,8 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-17",
-      "last_checked": "2026-12-18",
-      "status_changed": "2026-12-18",
+      "last_checked": "2026-12-20",
+      "status_changed": "2026-12-19",
       "sold_date": null,
       "removed_date": null,
       "acres_source": "listing page (lot 232,175 sqft)",
@@ -11874,6 +11895,563 @@
       "sold_date": null,
       "removed_date": null,
       "acres_source": "listing page"
+    },
+    {
+      "id": "realtor-9234673092",
+      "address": "Joachim Creek (no street address; access via cul-de-sac at north end of Rockshire Dr), Herculaneum, MO 63070",
+      "town": "Herculaneum",
+      "state": "MO",
+      "county": "Jefferson",
+      "url": "https://www.realtor.com/realestateandhomes-detail/Joachim-Crk_Herculaneum_MO_63070_M92346-73092",
+      "source": "Realtor.com",
+      "price": 62900,
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 62900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-19",
+          "status": "active"
+        }
+      ],
+      "acres": 11.85,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Joachim Creek frontage; lot description: bluff, bottomland, heavy woods, waterfront; apparent free-flowing spring and towering rock bluff near east edge",
+      "highlights": "Two adjacent parcels combined (~11.85 ac); no HOA; easy highway access; recreational (kayak, fish, hunt); mineral rights if owned; listed Dec 18, 2026 evening CT",
+      "distance_mi": 35,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page (lot 516,186 sqft)",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-8455017669",
+      "address": "199 S Ethlyn Rd, Moscow Mills, MO 63362",
+      "town": "Moscow Mills",
+      "state": "MO",
+      "county": "Lincoln",
+      "url": "https://www.realtor.com/realestateandhomes-detail/199-S-Ethlyn-Rd_Moscow-Mills_MO_63362_M84550-17669",
+      "source": "Realtor.com",
+      "price": 399900,
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 399900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-19",
+          "status": "active"
+        }
+      ],
+      "acres": 2.82,
+      "land_only": false,
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 2419,
+      "year_built": 1974,
+      "structures": [
+        "30x20 outbuilding with concrete floor",
+        "oversized side-entry 2-car garage",
+        "above-ground pool",
+        "shed"
+      ],
+      "woods_note": "Lot description: level, some trees; view: pasture, rural, trees/woods; no woods/timber stand described",
+      "highlights": "Brick ranch, 3bd/2.5ba, partially finished walkout lower level; geothermal heating/cooling; stone-coated steel roof; previously Coming Soon (Dec 16-18 leads), now Active; listed Dec 10, 2026",
+      "distance_mi": 35,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-7351152090",
+      "address": "70 Summers Dr, Hawk Point, MO 63349",
+      "town": "Hawk Point",
+      "state": "MO",
+      "county": "Lincoln",
+      "url": "https://www.realtor.com/realestateandhomes-detail/70-Summers-Dr_Hawk-Point_MO_63349_M73511-52090",
+      "source": "Realtor.com",
+      "price": 69000,
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 69000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-19",
+          "status": "active"
+        }
+      ],
+      "acres": 3,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "About 3/4 ac open in front, remainder wooded with mature hardwoods; lot description: wooded, many trees, adjoins wooded area, sloped down (walkout lot)",
+      "highlights": "Summers Crossing subdivision lot (sibling of tracked 60 Summers Dr); paved streets, underground utilities, shared subdivision well; minimum build 1,800 sqft; deed restrictions; subdivision fees $400/yr before construction; listed Dec 18, 2026",
+      "distance_mi": 45,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-4495126003",
+      "address": "4119 62nd St, Holland, MI 49423",
+      "town": "Holland",
+      "state": "MI",
+      "county": "Allegan",
+      "url": "https://www.realtor.com/realestateandhomes-detail/4119-62nd-St_Holland_MI_49423_M44951-26003",
+      "source": "Realtor.com",
+      "price": 445000,
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 445000
+        }
+      ],
+      "price_note": "Was Coming Soon at $499,900 on Dec 17-18; now Active at $445,000",
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-19",
+          "status": "active"
+        }
+      ],
+      "acres": 6.8,
+      "land_only": false,
+      "beds": 4,
+      "baths": 3.5,
+      "sqft": 2532,
+      "year_built": 1996,
+      "structures": [
+        "attached 2-car garage",
+        "finished basement",
+        "renovated apartment (in home)"
+      ],
+      "woods_note": "Creek and deep 20+ ft ponds; hunting mentioned; woods not explicitly stated",
+      "highlights": "Custom 2-story, 4bd/3.5ba; two kitchens, two living rooms, renovated apartment; multi-generational layout; sold as-is; Laketown Twp; previously Coming Soon, now Active (listed Dec 18, 2026)",
+      "distance_mi": 35,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page (lot 296,208 sqft)",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-3984711172",
+      "address": "3846 120th Ave, Holland, MI 49424",
+      "town": "Holland",
+      "state": "MI",
+      "county": "Ottawa",
+      "url": "https://www.realtor.com/realestateandhomes-detail/3846-120th-Ave_Holland_MI_49424_M39847-11172",
+      "source": "Realtor.com",
+      "price": 465000,
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 465000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-19",
+          "status": "active"
+        }
+      ],
+      "acres": 3.24,
+      "land_only": false,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 2032,
+      "year_built": 1969,
+      "structures": [
+        "barn",
+        "pole barn",
+        "attached 2-stall garage"
+      ],
+      "woods_note": "Lot description: level, wooded; 'over 3 acres of beautiful, wooded property'",
+      "highlights": "Traditional 2-story, 3bd/2 full ba, gas fireplace, full basement; well and septic; paved road; West Ottawa schools; listed Dec 18, 2026",
+      "distance_mi": 35,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-4313173190",
+      "address": "13296 Ferris St, Grand Haven, MI 49417",
+      "town": "Grand Haven",
+      "state": "MI",
+      "county": "Ottawa",
+      "url": "https://www.realtor.com/realestateandhomes-detail/13296-Ferris-St_Grand-Haven_MI_49417_M43131-73190",
+      "source": "Realtor.com",
+      "price": 429900,
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 429900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-19",
+          "status": "active"
+        }
+      ],
+      "acres": 7.81,
+      "land_only": false,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1864,
+      "year_built": 1992,
+      "structures": [
+        "oversized 24x28 attached 2-stall garage",
+        "new 24x10 deck"
+      ],
+      "woods_note": "Lot description: wooded; wooded views, paths through the property, abundant wildlife",
+      "highlights": "Manufactured/mobile ranch (one owner), 3bd/2 full ba, vaulted ceilings, partially finished walkout basement; well and septic; dirt road; Robinson Twp; open house Dec 19 11:30-1 pm; listed Dec 18, 2026",
+      "distance_mi": 30,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-4308577892",
+      "address": "11388 Cedar Lake Rd, Fenwick, MI 48834",
+      "town": "Fenwick",
+      "state": "MI",
+      "county": "Montcalm",
+      "url": "https://www.realtor.com/realestateandhomes-detail/11388-Cedar-Lake-Rd_Fenwick_MI_48834_M43085-77892",
+      "source": "Realtor.com",
+      "price": 109000,
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 109000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-19",
+          "status": "active"
+        }
+      ],
+      "acres": 4.18,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [
+        "Quonset hut outbuilding"
+      ],
+      "woods_note": "Wooded 4-acre property; pond and surrounds Prairie Creek",
+      "highlights": "Off quiet dirt road; artesian well; electric available/connected; buildable, residential zoning; sold as-is; Bushnell Twp; listed Dec 18, 2026",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page (lot 182,081 sqft)",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-9020768145",
+      "address": "114th (near 68th & 196), Fennville, MI 49408",
+      "town": "Fennville",
+      "state": "MI",
+      "county": "Allegan",
+      "url": "https://www.realtor.com/realestateandhomes-detail/114th_Fennville_MI_49408_M90207-68145",
+      "source": "Realtor.com",
+      "price": 249900,
+      "price_history": [
+        {
+          "date": "2026-12-19",
+          "price": 249900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-19",
+          "status": "active"
+        }
+      ],
+      "acres": 30.7,
+      "land_only": false,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [
+        "insulated cabin heated by wood stove, front porch overlooking pond",
+        "dog kennel"
+      ],
+      "woods_note": "Tree-lined trails; woods/timber not explicitly quantified; duck pond",
+      "highlights": "Recreational/hunting land in Ganges Twp; potential building sites with scenic views; electricity available; no HOA; listed Dec 18, 2026",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page (lot 1,337,292 sqft)",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-3562540718",
+      "address": "10874 E Carlton Center Rd, Woodland, MI 48897",
+      "town": "Woodland",
+      "state": "MI",
+      "county": "Barry",
+      "url": "https://www.realtor.com/realestateandhomes-detail/10874-E-Carlton-Center-Rd_Woodland_MI_48897_M35625-40718",
+      "source": "Realtor.com",
+      "price": 120000,
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 120000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-20",
+          "status": "active"
+        }
+      ],
+      "acres": 5.0,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Lot description: Wooded; waterfront on Saddlebag Lake (600 ft lake frontage)",
+      "highlights": "5 wooded acres with over 600 ft of frontage on Saddlebag Lake (54-acre lake, up to 43 ft deep); electricity available; residential use; Woodland Twp; near Ionia State Recreation Area; listed Dec 19, 2026",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page (lot 217,800 sqft)",
+      "listed_date": "2026-12-19",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-9299326730",
+      "address": "11009 Shaner Ave NE, Rockford, MI 49341",
+      "town": "Rockford",
+      "state": "MI",
+      "county": "Kent",
+      "url": "https://www.realtor.com/realestateandhomes-detail/11009-Shaner-Ave-NE_Rockford_MI_49341_M92993-26730",
+      "source": "Realtor.com",
+      "price": 330000,
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 330000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-20",
+          "status": "active"
+        }
+      ],
+      "acres": 11.33,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Cleared land plus wooded privacy; mature woods; lot description: buildable, rolling hills, wooded",
+      "highlights": "11+ acre buildable parcel with several potential building sites; rolling topography suited to walkout lower level; no HOA; paved road, ~100 ft frontage; natural gas, electric, cable available; Courtland Twp; adjacent to 11123 Shaner Ave NE (also new today); listed Dec 19, 2026",
+      "distance_mi": 20,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page (lot 493,535 sqft)",
+      "listed_date": "2026-12-19",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-9357592463",
+      "address": "11123 Shaner Ave NE, Rockford, MI 49341",
+      "town": "Rockford",
+      "state": "MI",
+      "county": "Kent",
+      "url": "https://www.realtor.com/realestateandhomes-detail/11123-Shaner-Ave-NE_Rockford_MI_49341_M93575-92463",
+      "source": "Realtor.com",
+      "price": 330000,
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 330000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-20",
+          "status": "active"
+        }
+      ],
+      "acres": 11.02,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Mostly cleared land with a little woods; lot description: buildable, rolling hills, wooded",
+      "highlights": "11+ acre buildable parcel with several potential building sites; rolling topography suited to walkout lower level; no HOA; paved road, ~100 ft frontage; natural gas, electric, cable available; Courtland Twp; adjacent to 11009 Shaner Ave NE (also new today); listed Dec 19, 2026",
+      "distance_mi": 20,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page (lot 480,031 sqft)",
+      "listed_date": "2026-12-19",
+      "qc_area": null,
+      "tags": null
+    },
+    {
+      "id": "realtor-7410777322",
+      "address": "545 Walker Rd, Troy, MO 63379",
+      "town": "Troy",
+      "state": "MO",
+      "county": "Lincoln",
+      "url": "https://www.realtor.com/realestateandhomes-detail/545-Walker-Rd_Troy_MO_63379_M74107-77322",
+      "source": "Realtor.com",
+      "price": 549900,
+      "price_history": [
+        {
+          "date": "2026-12-20",
+          "price": 549900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-20",
+          "status": "active"
+        }
+      ],
+      "acres": 4.0,
+      "land_only": false,
+      "beds": 4,
+      "baths": 4,
+      "sqft": 2424,
+      "year_built": 1979,
+      "structures": [
+        "23x25 detached garage with finished 582 sqft studio apartment/ADU above",
+        "30x23 second detached garage",
+        "in-ground pool (emptied, sold as-is)"
+      ],
+      "woods_note": "Partially wooded 4 acres; back two acres wooded; lot description: heavy woods, many trees, adjoins wooded area and government land; borders Cuivre River State Park on right side and rear",
+      "highlights": "Story-and-a-half log cabin, 4bd/4 full ba; studio apartment/ADU above garage; walk-out basement; no HOA or subdivision restrictions; new septic system; older listing (listed Jul 18, 2026) surfaced via Dec 19 Gmail Zillow recommendation email; not previously tracked",
+      "distance_mi": 40,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-20",
+      "last_checked": "2026-12-20",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page (lot 174,240 sqft)",
+      "listed_date": "2026-07-18",
+      "qc_area": null,
+      "tags": null
     }
   ]
 }
