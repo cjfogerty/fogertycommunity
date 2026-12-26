@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fogerty Family Feud — Question Editor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: Inter, system-ui, sans-serif; background: #1a0508; color: #f6efe6; margin: 0; padding: 12px; }
+    .wrap { max-width: 700px; margin: 0 auto; }
+    h1 { font-family: Outfit, sans-serif; color: #f0b429; font-size: 28px; margin-bottom: 8px; }
+    .q-block { background: rgba(28,14,18,0.85); border: 1px solid rgba(246,239,230,0.15); border-radius: 14px; padding: 14px; margin-bottom: 16px; }
+    label { display: block; font-size: 13px; color: #b9a8a4; margin: 8px 0 4px; }
+    input, textarea { width: 100%; background: rgba(0,0,0,0.3); border: 1px solid rgba(246,239,230,0.2); color: #f6efe6; border-radius: 8px; padding: 10px; font-size: 16px; box-sizing: border-box; }
+    textarea { min-height: 60px; resize: vertical; }
+    .ans-row { display: flex; gap: 8px; margin-bottom: 8px; align-items: center; }
+    .ans-row input:first-child { flex: 1; }
+    .ans-row input:last-child { width: 70px; }
+    button { background: #8a2a36; color: white; border: 0; border-radius: 999px; padding: 12px 16px; font-weight: 700; cursor: pointer; margin: 4px 4px 4px 0; }
+    button.gold { background: #f0b429; color: #1a0508; }
+    .actions { position: sticky; bottom: 0; background: #1a0508; padding: 12px 0; border-top: 1px solid rgba(246,239,230,0.1); }
+    .note { color: #b9a8a4; font-size: 14px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Question Editor</h1>
+    <p class="note">Edit anything below. When you're done, tap <strong>Download questions.json</strong>, then replace the file in the repo (or send it to me and I'll push it).</p>
+
+    <div id="editor"></div>
+
+    <div class="actions">
+      <button class="gold" onclick="download()">Download questions.json</button>
+      <button onclick="copyJson()">Copy JSON</button>
+      <button onclick="addQuestion()">+ Add Question</button>
+    </div>
+  </div>
+
+  <script>
+    let questions = [];
+
+    async function load() {
+      try {
+        const res = await fetch('questions.json');
+        questions = await res.json();
+      } catch (e) {
+        questions = [];
+      }
+      render();
+    }
+
+    function render() {
+      const editor = document.getElementById('editor');
+      editor.innerHTML = '';
+      questions.forEach((q, qi) => {
+        const block = document.createElement('div');
+        block.className = 'q-block';
+        block.innerHTML = `
+          <label>Question ${qi + 1}</label>
+          <textarea data-qi="${qi}" data-field="q">${escapeHtml(q.q)}</textarea>
+          <label>Answers (text + points)</label>
+          <div id="answers-${qi}"></div>
+          <button type="button" onclick="addAnswer(${qi})">+ Add Answer</button>
+          <button type="button" onclick="removeQuestion(${qi})" style="background:#5a1a22">Remove Question</button>
+        `;
+        editor.appendChild(block);
+
+        const ansDiv = block.querySelector(`#answers-${qi}`);
+        q.a.forEach((ans, ai) => {
+          const row = document.createElement('div');
+          row.className = 'ans-row';
+          row.innerHTML = `
+            <input data-qi="${qi}" data-ai="${ai}" data-field="text" value="${escapeHtml(ans.text)}" placeholder="Answer text">
+            <input data-qi="${qi}" data-ai="${ai}" data-field="pts" type="number" value="${ans.pts}" placeholder="Pts">
+          `;
+          ansDiv.appendChild(row);
+        });
+      });
+
+      // live update
+      editor.querySelectorAll('textarea, input').forEach(el => {
+        el.addEventListener('input', updateFromDom);
+      });
+    }
+
+    function updateFromDom() {
+      document.querySelectorAll('textarea[data-field="q"]').forEach(el => {
+        const qi = +el.dataset.qi;
+        questions[qi].q = el.value;
+      });
+      document.querySelectorAll('input[data-field="text"]').forEach(el => {
+        const qi = +el.dataset.qi;
+        const ai = +el.dataset.ai;
+        if (questions[qi] && questions[qi].a[ai]) questions[qi].a[ai].text = el.value;
+      });
+      document.querySelectorAll('input[data-field="pts"]').forEach(el => {
+        const qi = +el.dataset.qi;
+        const ai = +el.dataset.ai;
+        if (questions[qi] && questions[qi].a[ai]) questions[qi].a[ai].pts = +el.value || 0;
+      });
+    }
+
+    function addAnswer(qi) {
+      questions[qi].a.push({ text: "New answer", pts: 5 });
+      render();
+    }
+
+    function addQuestion() {
+      questions.push({
+        q: "New question",
+        a: [
+          { text: "Answer 1", pts: 30 },
+          { text: "Answer 2", pts: 20 },
+          { text: "Answer 3", pts: 15 }
+        ]
+      });
+      render();
+    }
+
+    function removeQuestion(qi) {
+      if (confirm('Remove this question?')) {
+        questions.splice(qi, 1);
+        render();
+      }
+    }
+
+    function download() {
+      updateFromDom();
+      const blob = new Blob([JSON.stringify(questions, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'questions.json';
+      a.click();
+    }
+
+    function copyJson() {
+      updateFromDom();
+      navigator.clipboard.writeText(JSON.stringify(questions, null, 2))
+        .then(() => alert('Copied! Paste it into questions.json on GitHub.'))
+        .catch(() => alert('Copy failed — use the Download button instead.'));
+    }
+
+    function escapeHtml(s) {
+      return (s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    load();
+  </script>
+</body>
+</html>
