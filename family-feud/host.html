@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fogerty Family Feud — MC / Host View</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: Inter, system-ui, sans-serif; background: #1a0508; color: #f6efe6; margin: 0; padding: 16px; }
+    .wrap { max-width: 800px; margin: 0 auto; }
+    h1 { font-family: Outfit, sans-serif; color: #f0b429; }
+    .q { font-size: 22px; font-weight: 700; margin: 16px 0 8px; background: rgba(138,42,54,0.4); padding: 12px; border-radius: 12px; }
+    .ans { display: flex; justify-content: space-between; padding: 8px 12px; border-bottom: 1px solid rgba(246,239,230,0.15); font-size: 18px; }
+    .pts { color: #f0b429; font-weight: 700; }
+    button { background: #8a2a36; color: white; border: 0; border-radius: 999px; padding: 10px 16px; margin: 4px; font-weight: 700; cursor: pointer; }
+    button.gold { background: #f0b429; color: #1a0508; }
+    .nav { margin: 16px 0; }
+    .note { color: #b9a8a4; font-size: 14px; margin-top: 24px; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>MC / Host View</h1>
+    <p>Open this on your phone or laptop. The big screen stays on the main board. You see every answer.</p>
+    <div class="nav">
+      <button onclick="prev()">← Previous</button>
+      <button onclick="next()">Next →</button>
+      <span id="count"></span>
+    </div>
+    <div id="content"></div>
+    <p class="note">
+      <strong>How to emcee:</strong><br>
+      1. Put the main board (index.html) on the TV.<br>
+      2. Keep this page on your phone.<br>
+      3. Read the question out loud.<br>
+      4. Teams shout answers. When you hear a match, tell the board operator (or switch tabs) which number to reveal (1–6).<br>
+      5. Three wrong answers = strike out. Other team gets one chance to steal by naming any remaining answer.<br>
+      6. Bank the points, then hit Next on both screens.<br><br>
+      Keyboard on the board: 1–8 reveal, X/Space strike, N next, B bank.
+    </p>
+  </div>
+  <script>
+    let questions = [];
+    let current = 0;
+    async function load() {
+      const res = await fetch('questions.json');
+      questions = await res.json();
+      render();
+    }
+    function render() {
+      const q = questions[current];
+      document.getElementById('count').textContent = `Question ${current + 1} of ${questions.length}`;
+      let html = `<div class="q">${q.q}</div>`;
+      q.a.forEach((ans, i) => {
+        html += `<div class="ans"><span>${i + 1}. ${ans.text}</span><span class="pts">${ans.pts}</span></div>`;
+      });
+      document.getElementById('content').innerHTML = html;
+    }
+    function next() { current = (current + 1) % questions.length; render(); }
+    function prev() { current = (current - 1 + questions.length) % questions.length; render(); }
+    load();
+  </script>
+</body>
+</html>

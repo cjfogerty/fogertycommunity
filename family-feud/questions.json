@@ -1,0 +1,158 @@
+[
+  {
+    "q": "Name something Grandma Roos is famous for (or loves to do).",
+    "a": [
+      { "text": "Couponing / bargain hunting", "pts": 36 },
+      { "text": "Making a mean casserole", "pts": 22 },
+      { "text": "Church involvement", "pts": 16 },
+      { "text": "Gardening hard", "pts": 12 },
+      { "text": "Neighborhood watchdog", "pts": 8 },
+      { "text": "Staying busy / not idle", "pts": 6 }
+    ]
+  },
+  {
+    "q": "Name a reason someone in the family never answers the group chat.",
+    "a": [
+      { "text": "Kristen", "pts": 42 },
+      { "text": "Too many kids", "pts": 18 },
+      { "text": "On the road with deliveries", "pts": 14 },
+      { "text": "Pastoral emergency", "pts": 10 },
+      { "text": "Watching the neighbors", "pts": 9 },
+      { "text": "Phone died researching deals", "pts": 7 }
+    ]
+  },
+  {
+    "q": "Name something Kenny Fogerty is likely to bring (or be known for).",
+    "a": [
+      { "text": "Drinks", "pts": 38 },
+      { "text": "Gummies (shared with Kenny D.)", "pts": 24 },
+      { "text": "Mean uncle energy", "pts": 16 },
+      { "text": "Blue collar humor", "pts": 12 },
+      { "text": "Stories from the road", "pts": 10 }
+    ]
+  },
+  {
+    "q": "Name something a Fogerty pastor might say that the uncles will never let them live down.",
+    "a": [
+      { "text": "Something that can be taken the wrong way", "pts": 28 },
+      { "text": "A political take on Illinois", "pts": 22 },
+      { "text": "End times wrestling theology", "pts": 18 },
+      { "text": "Classic dad joke energy", "pts": 14 },
+      { "text": "Justification for a second pop", "pts": 10 },
+      { "text": "Anything involving gummies", "pts": 8 }
+    ]
+  },
+  {
+    "q": "Name something that happens when Rick actually drinks.",
+    "a": [
+      { "text": "Everyone takes photos", "pts": 35 },
+      { "text": "He becomes the life of the party", "pts": 25 },
+      { "text": "Grandma Roos gives the nod", "pts": 15 },
+      { "text": "The uncles lose their minds", "pts": 12 },
+      { "text": "Someone launches a kid into pillows", "pts": 8 },
+      { "text": "Kristen still doesn't text back", "pts": 5 }
+    ]
+  },
+  {
+    "q": "Name a legendary Fogerty Christmas memory.",
+    "a": [
+      { "text": "Uncles launching Jackson into pillows by the tree", "pts": 32 },
+      { "text": "Homer (or Casey) as Santa", "pts": 26 },
+      { "text": "The 1994 kitchen fire", "pts": 16 },
+      { "text": "Grandma's casserole that saves the day", "pts": 12 },
+      { "text": "Kenny's Harry Potter scar origin story", "pts": 8 },
+      { "text": "Pritzker comes up at the table", "pts": 6 }
+    ]
+  },
+  {
+    "q": "Name something Norman (Dad) is known for.",
+    "a": [
+      { "text": "Falling asleep everywhere", "pts": 38 },
+      { "text": "Classic dad jokes", "pts": 22 },
+      { "text": "Slapstick energy", "pts": 16 },
+      { "text": "Watching the uncles drink", "pts": 12 },
+      { "text": "Hating JB Pritzker", "pts": 12 }
+    ]
+  },
+  {
+    "q": "Name something Cade is known for.",
+    "a": [
+      { "text": "Huge mustache", "pts": 40 },
+      { "text": "Beer truck driving", "pts": 22 },
+      { "text": "Backyard chickens (RIP Diddums)", "pts": 16 },
+      { "text": "Blue collar stories", "pts": 12 },
+      { "text": "Incoming baby girl", "pts": 10 }
+    ]
+  },
+  {
+    "q": "Name a reason the parents bring up JB Pritzker.",
+    "a": [
+      { "text": "Taxes / Illinois politics", "pts": 32 },
+      { "text": "General hatred", "pts": 26 },
+      { "text": "Something that happened this week", "pts": 18 },
+      { "text": "To start an argument with the pastors", "pts": 14 },
+      { "text": "Because Grandma needs a villain", "pts": 10 }
+    ]
+  },
+  {
+    "q": "Name something Carlie is known for at family events.",
+    "a": [
+      { "text": "Not holding her alcohol", "pts": 34 },
+      { "text": "Having daughters who can", "pts": 24 },
+      { "text": "Being the reasonable one (until she isn't)", "pts": 16 },
+      { "text": "Organizing something", "pts": 14 },
+      { "text": "Laughing at the uncles", "pts": 12 }
+    ]
+  },
+  {
+    "q": "Name something that butters up Grandma Roos.",
+    "a": [
+      { "text": "Complimenting her casserole", "pts": 30 },
+      { "text": "Asking about the garden", "pts": 22 },
+      { "text": "A good coupon story", "pts": 18 },
+      { "text": "Saying she's not idle", "pts": 12 },
+      { "text": "Church talk", "pts": 10 },
+      { "text": "Letting her contribute", "pts": 8 }
+    ]
+  },
+  {
+    "q": "Name a Fogerty family game night classic.",
+    "a": [
+      { "text": "Balderdash", "pts": 32 },
+      { "text": "Psych", "pts": 24 },
+      { "text": "This Family Feud", "pts": 18 },
+      { "text": "Launching kids into pillows", "pts": 14 },
+      { "text": "Roasting the pastors", "pts": 12 }
+    ]
+  },
+  {
+    "q": "Name something Teri (Mom) is known for.",
+    "a": [
+      { "text": "22 years of 3rd shift nursing", "pts": 32 },
+      { "text": "Forgetting things and joking about it", "pts": 26 },
+      { "text": "Raising the whole crew", "pts": 16 },
+      { "text": "Making Christmas happen", "pts": 14 },
+      { "text": "Being the one who keeps Norm awake", "pts": 12 }
+    ]
+  },
+  {
+    "q": "Name something Rick is known for.",
+    "a": [
+      { "text": "Jr high PE teacher dork energy", "pts": 30 },
+      { "text": "Drinks nothing but pop", "pts": 24 },
+      { "text": "Wrestling and end times theology", "pts": 18 },
+      { "text": "Turning 49 this year", "pts": 14 },
+      { "text": "Being awesome when he actually drinks", "pts": 14 }
+    ]
+  },
+  {
+    "q": "Name a reason the Fogerty family keeps getting bigger.",
+    "a": [
+      { "text": "Adoptions (Miles and Trulee)", "pts": 28 },
+      { "text": "New baby girl on the way", "pts": 24 },
+      { "text": "The uncles keep launching kids", "pts": 16 },
+      { "text": "Foster kids becoming family", "pts": 16 },
+      { "text": "Someone forgot protection", "pts": 16 }
+    ]
+  }
+]
