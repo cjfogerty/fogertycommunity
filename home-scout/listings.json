@@ -1,13 +1,14 @@
 {
   "meta": {
-    "generated": "2026-12-26T07:10:29-06:00",
-    "last_updated": "2026-12-26",
+    "generated": "2026-12-27T07:14:32-06:00",
+    "last_updated": "2026-12-27",
     "changes": [
-      "Added 1 matching listing: Michigan land, VL 44th Street, Pullman (47.7 acres, $429,000).",
-      "1440 Fero Ave NE, Lowell, MI went pending ($599,900, 5 acres).",
-      "44 Wilderness Ln, Defiance, MO went off market (listing removed Dec 26; last list price $575,000, 3.25 acres).",
-      "Zillow favorites: all 59 saved homes unchanged. No favorites were added or removed, and no favorite had a price or status change.",
-      "No new Illinois Knox-area, Quad Cities / Iowa, or Missouri matches today."
+      "Added 6 matching listings: Missouri land, 112 Hunters Hollow Ln, Foley (5.15 acres, $65,000); Michigan home, 8075 W Hickory Rd, Hickory Corners (3.94 acres, $469,900, 4 bd / 3 ba); Missouri homes, 5600 Forest Dr, Hillsboro (3.02 acres, $594,500), 6576 S Lakeshore Dr, Hillsboro (2.37 acres, $600,000), 41 Mar Pat Dr, Wentzville (3 acres, $595,000), and 196 Indian Prairie Ln, Union (3.02 acres, $569,500).",
+      "659 Quarry Rd, Silex, MO price cut from $624,900 to $599,900 (11.6 acres).",
+      "60 Summers Dr, Hawk Point, MO went pending (contingent; $75,000, 3 acres, land).",
+      "114th (near 68th & 196), Fennville, MI went pending ($249,900, 30.7 acres).",
+      "Zillow favorite 6811 Autumn Cv, House Springs, MO went pending ($565,000, 6 bd / 4 ba). No favorites were added or removed, and no favorite had a price change.",
+      "No new Illinois Knox-area or Quad Cities / Iowa matches today."
     ],
     "notes": "Distances are rough driving miles (straight-line from town center x1.25, rounded to 5). Fields are null when the listing does not state them.",
     "criteria": {
@@ -1305,11 +1306,15 @@
         }
       ],
       "price_note": null,
-      "status": "active",
+      "status": "pending",
       "status_history": [
         {
           "date": "2026-12-13",
           "status": "active"
+        },
+        {
+          "date": "2026-12-27",
+          "status": "pending"
         }
       ],
       "acres": 1,
@@ -1325,8 +1330,8 @@
       "distance_from": "Chesterfield",
       "is_favorite": true,
       "first_seen": "2026-12-13",
-      "last_checked": "2026-12-22",
-      "status_changed": null,
+      "last_checked": "2026-12-27",
+      "status_changed": "2026-12-27",
       "sold_date": null,
       "removed_date": null,
       "acres_source": "Zillow listing page, lot size"
@@ -6103,11 +6108,15 @@
       "county": "Lincoln",
       "url": "https://www.realtor.com/realestateandhomes-detail/659-Quarry-Rd_Silex_MO_63377_M80075-25755",
       "source": "Realtor.com",
-      "price": 624900,
+      "price": 599900,
       "price_history": [
         {
           "date": "2026-12-16",
           "price": 624900
+        },
+        {
+          "date": "2026-12-27",
+          "price": 599900
         }
       ],
       "price_note": null,
@@ -6134,7 +6143,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-16",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-27",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -6734,11 +6743,15 @@
         }
       ],
       "price_note": null,
-      "status": "active",
+      "status": "pending",
       "status_history": [
         {
           "date": "2026-12-16",
           "status": "active"
+        },
+        {
+          "date": "2026-12-27",
+          "status": "pending"
         }
       ],
       "acres": 3.0,
@@ -6754,8 +6767,8 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-16",
-      "last_checked": "2026-12-26",
-      "status_changed": null,
+      "last_checked": "2026-12-27",
+      "status_changed": "2026-12-27",
       "sold_date": null,
       "removed_date": null,
       "acres_source": "listing page",
@@ -12306,11 +12319,15 @@
         }
       ],
       "price_note": null,
-      "status": "active",
+      "status": "pending",
       "status_history": [
         {
           "date": "2026-12-19",
           "status": "active"
+        },
+        {
+          "date": "2026-12-27",
+          "status": "pending"
         }
       ],
       "acres": 30.7,
@@ -12329,8 +12346,8 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-19",
-      "last_checked": "2026-12-26",
-      "status_changed": null,
+      "last_checked": "2026-12-27",
+      "status_changed": "2026-12-27",
       "sold_date": null,
       "removed_date": null,
       "acres_source": "listing page (lot 1,337,292 sqft)",
@@ -13295,6 +13312,283 @@
       "removed_date": null,
       "acres_source": "Land and Farm listing page (Size: 47.7 Acres)",
       "listed_date": "2026-11-05",
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "realtor-9753751978",
+      "address": "112 Hunters Hollow Ln, Foley, MO 63347",
+      "town": "Foley",
+      "state": "MO",
+      "county": "Lincoln",
+      "url": "https://www.realtor.com/realestateandhomes-detail/112-Hunters-Hollow-Ln_Foley_MO_63347_M97537-51978",
+      "source": "Realtor.com",
+      "price": 65000,
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "price": 65000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-27",
+          "status": "active"
+        }
+      ],
+      "acres": 5.15,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Wooded hideaway; lot description: Heavy Woods, Irregular Lot, Sloped, Views",
+      "highlights": "5.15-acre wooded lot in Lincoln County overlooking the Mississippi River bottoms; secluded country setting. Hunters Hollow Lane runs along the east side of the property, so the buyer would install a private driveway; road frontage private road, gravel. Light deed restrictions. MLS #26061955 (MO Realty), listed Sep 26, 2026 (91 days on Realtor.com). Not new this week, but surfaced in today's Redfin results and was not in listings.json or seen-listings.tsv. Realtor.com page shows Land for sale at $65,000 (updated 12/13); CENTURY 21 page shows Active, updated Dec 26, 2026.",
+      "distance_mi": 35,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Realtor.com listing page (Lot Size Acres: 5.15)",
+      "listed_date": "2026-09-26",
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "zpid-122658142",
+      "address": "8075 W Hickory Rd, Hickory Corners, MI 49060",
+      "town": "Hickory Corners",
+      "state": "MI",
+      "county": "Barry",
+      "url": "https://www.zillow.com/homedetails/8075-W-Hickory-Rd-Hickory-Corners-MI-49060/122658142_zpid/",
+      "source": "Zillow",
+      "price": 469900,
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "price": 469900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-27",
+          "status": "active"
+        }
+      ],
+      "acres": 3.94,
+      "land_only": false,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2925,
+      "year_built": 2014,
+      "structures": [],
+      "woods_note": "Not stated; listing describes country views across open land",
+      "highlights": "Rustic log home ranch on 3.94 acres, 4bd/3 full ba, large bonus room and fully equipped walkout lower level, built 2014. MLS #26064736 (MichRIC, Five Star Real Estate). 0 days on Zillow on Dec 27 (search card: \"20 hours ago\"); marked New on Realtor.com Barry County and Hickory Corners results, House for sale at $469,900. Zillow listing page shows Active, $469,900.",
+      "distance_mi": 50,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (3.94 Acres Lot)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "zpid-49723255",
+      "address": "5600 Forest Dr, Hillsboro, MO 63050",
+      "town": "Hillsboro",
+      "state": "MO",
+      "county": "Jefferson",
+      "url": "https://www.zillow.com/homedetails/5600-Forest-Dr-Hillsboro-MO-63050/49723255_zpid/",
+      "source": "Zillow",
+      "price": 594500,
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "price": 594500
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-27",
+          "status": "active"
+        }
+      ],
+      "acres": 3.02,
+      "land_only": false,
+      "beds": 5,
+      "baths": 4,
+      "sqft": 4050,
+      "year_built": 1988,
+      "structures": [],
+      "woods_note": "Surrounded by mature trees and picturesque views",
+      "highlights": "Two-story 5bd home on 3.02 acres in the gated golf and lake community of Raintree Plantation; wood-burning fireplace, great room. Header lists 4 baths; description says 3.5 bath. HOA $57/mo. MLS #26066658 (Epique Realty); 68 days on Zillow; price cut $400 (10/29). Lead from Zillow saved-home email Dec 26, 2026 10:58 AM CT. Zillow page shows Active, $594,500.",
+      "distance_mi": 30,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (3.02 Acres Lot)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "zpid-305383250",
+      "address": "6576 S Lakeshore Dr, Hillsboro, MO 63050",
+      "town": "Hillsboro",
+      "state": "MO",
+      "county": "Jefferson",
+      "url": "https://www.zillow.com/homedetails/6576-S-Lakeshore-Dr-Hillsboro-MO-63050/305383250_zpid/",
+      "source": "Zillow",
+      "price": 600000,
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "price": 600000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-27",
+          "status": "active"
+        }
+      ],
+      "acres": 2.37,
+      "land_only": false,
+      "beds": 3,
+      "baths": 3,
+      "sqft": 2716,
+      "year_built": 2018,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Nearly new (2018) 3bd/3ba home on over 2.3 acres in a lake community in the Hillsboro area; quiet private setting. Woods not described. HOA $163/mo. MLS #26064595 (Exit Elite Realty); 67 days on Zillow; price cut $25K (11/30). Lead from Zillow saved-home email Dec 26, 2026 10:58 AM CT. Zillow page shows Active, $600,000.",
+      "distance_mi": 30,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (2.37 Acres Lot)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "zpid-2566271",
+      "address": "41 Mar Pat Dr, Wentzville, MO 63385",
+      "town": "Wentzville",
+      "state": "MO",
+      "county": "St. Charles",
+      "url": "https://www.zillow.com/homedetails/41-Mar-Pat-Dr-Wentzville-MO-63385/2566271_zpid/",
+      "source": "Zillow",
+      "price": 595000,
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "price": 595000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-27",
+          "status": "active"
+        }
+      ],
+      "acres": 3.0,
+      "land_only": false,
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1705,
+      "year_built": 2026,
+      "structures": [
+        "2 car attached garage",
+        "30x30 outbuilding wired for workshop or adaptable as horse shed"
+      ],
+      "woods_note": null,
+      "highlights": "Completely rebuilt ranch (new septic and well) on three unrestricted acres; walk-out design, full basement with rough-in plumbing; room for horses/chickens. Header lists 3 baths; description says 2.5 bath. 1,700+ sqft. MLS #26060935 (BHHS Select Properties); 85 days on Zillow; price cut $15K (12/9). Lead from Zillow recommendation email Dec 26, 2026 4:12 AM CT. Zillow page shows Active, $595,000.",
+      "distance_mi": 25,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (3 Acres Lot)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "zpid-67522629",
+      "address": "196 Indian Prairie Ln, Union, MO 63084",
+      "town": "Union",
+      "state": "MO",
+      "county": "Franklin",
+      "url": "https://www.zillow.com/homedetails/196-Indian-Prairie-Ln-Union-MO-63084/67522629_zpid/",
+      "source": "Zillow",
+      "price": 569500,
+      "price_history": [
+        {
+          "date": "2026-12-27",
+          "price": 569500
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-27",
+          "status": "active"
+        }
+      ],
+      "acres": 3.02,
+      "land_only": false,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2605,
+      "year_built": 1997,
+      "structures": [
+        "3-car attached garage",
+        "25x16 breezeway",
+        "56x30 garage"
+      ],
+      "woods_note": null,
+      "highlights": "4bd/3 full ba home on about 3 acres in Prairie Dell Estate Subdivision, Union; finished walk-out basement; large deck. Woods not described. HOA $25/mo. MLS #26057562 (Keller Williams Chesterfield); 112 days on Zillow; price cut $10K (10/9). Lead from Zillow saved-home email Dec 26, 2026 12:33 PM CT. Zillow page shows Active, $569,500.",
+      "distance_mi": 35,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (3.02 Acres Lot)",
+      "listed_date": null,
       "qc_area": false,
       "tags": null
     }
