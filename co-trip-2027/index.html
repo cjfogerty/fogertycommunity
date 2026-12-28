@@ -2,22 +2,31 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Fogerty Bros CO Ski Trip 2027</title>
-<!-- The planner lives on Netlify, where votes, gear and the checklist are shared through ClickUp. -->
-<meta http-equiv="refresh" content="0; url=https://fogerty-co-trip.netlify.app/">
-<link rel="canonical" href="https://fogerty-co-trip.netlify.app/">
-<style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0f1419; color: #e2e8f0; text-align: center; }
-  main { padding: 1.5rem; }
-  a { display: inline-block; padding: 0.9rem 1.25rem; border-radius: 8px; background: #1d4ed8; color: #fff; font-weight: 600; text-decoration: none; }
-</style>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="top">
+  <h1>Colorado 2027</h1>
+  <p>Feb 26 to Mar 1. Four brothers, four plans, one trip.</p>
+</header>
+<nav class="tabs" id="tabs" aria-label="Plans"></nav>
 <main>
-  <h1>Fogerty Bros Colorado Ski Trip 2027</h1>
-  <p>The trip planner has moved.</p>
-  <a href="https://fogerty-co-trip.netlify.app/">Open the trip planner</a>
+  <div class="bar">
+    <label for="who">I'm</label>
+    <select id="who"></select>
+    <span id="status" role="status"></span>
+    <button type="button" class="quiet" id="refresh" hidden>Refresh</button>
+  </div>
+  <div id="notice"></div>
+  <div id="view"></div>
 </main>
+<noscript><p class="noscript">This planner needs JavaScript.</p></noscript>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

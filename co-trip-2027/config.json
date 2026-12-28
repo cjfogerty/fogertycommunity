@@ -1,0 +1,4 @@
+{
+  "url": "https://fogerty-co-trip.netlify.app/api/plans",
+  "comment": "Where plans are saved. The code behind it is in the netlify folder. Never put the group code in this file."
+}
