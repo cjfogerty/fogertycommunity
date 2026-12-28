@@ -108,13 +108,14 @@
   const mapsUrl = (from, to) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${encodeURIComponent(to)}&travelmode=driving`;
 
   // ---------- Saved state ----------
-  const state = { me: '', code: '', plans: {}, dirty: {}, view: 'summary', url: '', mapDay: 'all', status: '', bad: false, askCode: false, loaded: false };
+  const state = { me: '', code: '', plans: {}, dirty: {}, view: 'summary', url: '', mapDay: 'all', status: '', bad: false, askCode: false, loaded: false, toured: {} };
 
   function readLocal() {
     try {
       const s = JSON.parse(localStorage.getItem(STORE)) || {};
       if (T.people.includes(s.me)) state.me = s.me;
       state.code = text(s.code, 80);
+      for (const p of T.people) if (s.toured && s.toured[p]) state.toured[p] = true;
       for (const p of T.people) {
         const plan = clean(s.plans && s.plans[p]);
         if (plan) state.plans[p] = plan;
@@ -125,7 +126,7 @@
 
   function writeLocal() {
     try {
-      localStorage.setItem(STORE, JSON.stringify({ me: state.me, code: state.code, plans: state.plans, dirty: state.dirty }));
+      localStorage.setItem(STORE, JSON.stringify({ me: state.me, code: state.code, plans: state.plans, dirty: state.dirty, toured: state.toured }));
       return true;
     } catch { return false; }
   }
@@ -183,6 +184,7 @@
     } finally {
       saving = false;
     }
+    offerTour();
     if (!state.bad && !state.askCode && T.people.some((p) => state.dirty[p])) queueSync();
   }
 
@@ -248,6 +250,7 @@
   }
   const link = (label, href) => h('a', { href, target: '_blank', rel: 'noopener' }, label);
   const links = (list) => h('div', { class: 'links' }, list.map(([label, href]) => link(label, href)));
+  const spot = (name, node) => { node.dataset.tour = name; return node; }; // Lets the tour find this part of the page.
   const card = (title, ...kids) => h('section', { class: 'card' }, h('h2', {}, title), ...kids);
 
   function select(id, label, value, options, onpick, opts = {}) {
@@ -271,8 +274,9 @@
   }
 
   function planView(person) {
-    const plan = state.plans[person];
     const mine = person === state.me;
+    // The tour needs choices to point at, so it shows the starting plan to someone who hasn't begun. Nothing is saved.
+    const plan = state.plans[person] || (mine && tour.open ? newPlan() : null);
     if (!plan) {
       return [card(mine ? 'Start my plan' : `${person} hasn't started a plan`,
         mine ? h('p', {}, 'It begins with Keystone, Vail, then Copper. Change anything you like.') : h('p', { class: 'muted' }, state.me ? `It shows up here once ${person} fills it in.` : 'Pick your name above to start your own.'),
@@ -293,7 +297,7 @@
     return [
       h('section', { class: 'card' },
         h('div', { class: 'head' }, h('h2', {}, mine ? 'My plan' : `${person}'s plan`), h('span', { class: 'muted' }, mine ? 'Changes save as you go' : 'View only')),
-        h('div', { class: 'total' }, h('strong', {}, money(sum.total)), h('span', { class: 'muted' }, 'per person, estimated, before flights and food')),
+        spot('total', h('div', { class: 'total' }, h('strong', {}, money(sum.total)), h('span', { class: 'muted' }, 'per person, estimated, before flights and food'))),
         h('ul', { class: 'lines' }, sum.lines.map(([label, v]) => h('li', {}, h('span', {}, label), h('span', { class: v === null ? 'differs' : '' }, v === null ? 'Not counted yet' : money(v))))),
         h('div', { class: 'row noprint' },
           mine && !state.url && h('button', { type: 'button', class: 'btn', onclick: (e) => copy(location.href.split('#')[0] + '#plan=' + encode({ person, plan }), e.target) }, 'Copy my plan link'),
@@ -304,25 +308,25 @@
             change(() => {});
           }))),
       differences(plan, person),
-      card('Where to ski',
+      spot('ski', card('Where to ski',
         h('div', { class: 'grid' }, T.days.filter((d) => d.ski).map((d) => select(`f-${d.id}`, d.label, plan[d.id], hills, set(d.id), { disabled: ro })),
           select('f-ticket', 'Lift tickets', plan.ticket, labels(T.tickets), set('ticket'), { disabled: ro })),
         h('p', { class: 'muted' }, 'Epic Day Passes and Ikon Session Passes are off sale for this season.'),
-        used.length > 0 && links(used.map((m) => [`${T.mountains[m].label} tickets`, T.mountains[m].link]))),
-      card('Lodging',
+        used.length > 0 && links(used.map((m) => [`${T.mountains[m].label} tickets`, T.mountains[m].link])))),
+      spot('lodging', card('Lodging',
         select('f-lodging', 'Where to stay', plan.lodging, Object.fromEntries(Object.entries(T.lodging).map(([k, o]) => [k, `${o.label}, about ${money(o.cost)} each`])), set('lodging'), { empty: 'Not decided', disabled: ro }),
-        h('details', {}, h('summary', {}, 'Search places for our dates'), links([...T.lodgingLinks, ['Copper lodging', 'https://www.coppercolorado.com/lodging-amenities/lodging-overview/']]))),
-      card('Gear',
+        h('details', {}, h('summary', {}, 'Search places for our dates'), links([...T.lodgingLinks, ['Copper lodging', 'https://www.coppercolorado.com/lodging-amenities/lodging-overview/']])))),
+      spot('gear', card('Gear',
         select('f-gear', 'Rent from', plan.gear, Object.fromEntries(Object.entries(T.gear).map(([k, o]) => [k, o.perDay ? `${o.label}, about ${money(o.perDay)} a day` : o.label])), set('gear'), { empty: 'Not decided', disabled: ro }),
         gearLinks.length > 0 && links(gearLinks),
         h('div', { class: 'grid' }, Object.entries(T.items).map(([k, label]) => select(`f-item-${k}`, label, plan.items[k] || '', Object.fromEntries(T.itemChoices.map((c) => [c, c])),
-          (v) => change((p) => { if (v) p.items[k] = v; else delete p.items[k]; }), { empty: 'Not decided', disabled: ro })))),
+          (v) => change((p) => { if (v) p.items[k] = v; else delete p.items[k]; }), { empty: 'Not decided', disabled: ro }))))),
       card('Getting around',
         h('div', { class: 'grid' }, select('f-transport', 'How', plan.transport, labels(T.transport), set('transport'), { empty: 'Not decided', disabled: ro }),
           h('div', {}, h('label', { for: 'f-tcost' }, 'My share, if you have a price ($)'), h('input', { id: 'f-tcost', type: 'number', min: 0, max: 5000, inputmode: 'numeric', disabled: ro, value: plan.transportCost ?? '', onchange: (e) => change((p) => { p.transportCost = dollars(e.target.value); }) }))),
         links(T.transportLinks)),
-      drivesCard(plan),
-      stopsCard(plan, ro),
+      spot('drives', drivesCard(plan)),
+      spot('stops', stopsCard(plan, ro)),
       card('Notes', ro ? h('p', { class: 'note' }, plan.notes || 'None.') : [h('label', { for: 'f-notes' }, 'Anything else the group should know'),
         h('textarea', { id: 'f-notes', rows: 3, maxlength: 600, value: plan.notes, oninput: (e) => change((p) => { p.notes = e.target.value; }, false) })]),
     ];
@@ -560,7 +564,7 @@
   // ---------- Frame ----------
   function renderTabs() {
     document.getElementById('tabs').replaceChildren(...[...T.people, 'compare', 'summary'].map((v) => h('button', {
-      type: 'button', class: T.people.includes(v) ? '' : 'wide', 'aria-current': state.view === v ? 'page' : null,
+      type: 'button', class: T.people.includes(v) ? '' : 'wide', 'aria-current': state.view === v ? 'page' : null, 'data-view': v,
       onclick: () => { state.view = v; history.replaceState(null, '', '#' + v); render(); scrollTo(0, 0); },
     }, T.people.includes(v) ? v : v === 'compare' ? 'Compare' : 'Summary')));
   }
@@ -596,12 +600,39 @@
     renderTabs();
     renderNotice();
     document.getElementById('refresh').hidden = !state.url;
+    document.getElementById('tour').hidden = !state.me;
     const view = state.view === 'compare' ? compareView() : state.view === 'summary' ? summaryView() : planView(state.view);
     if (map) { map.remove(); map = null; }
     document.getElementById('view').replaceChildren(...view.flat(3).filter(Boolean));
     // Redrawing replaces the control that was just used, so put the focus back on it.
     const again = keep && document.getElementById(keep);
     if (again && again !== document.activeElement) again.focus({ preventScroll: true });
+    tour.place();
+  }
+
+  // ---------- Tour ----------
+  const tour = window.TRIP_TOUR;
+
+  function startTour(offer) {
+    const fresh = !state.plans[state.me];
+    tour.start({
+      offer, name: state.me, finish: fresh ? 'Start my plan' : 'Done',
+      show: (view) => { state.view = view === 'me' ? state.me : view; render(); },
+      closed: (finished) => {
+        state.toured[state.me] = true;
+        state.view = state.me;
+        writeLocal();
+        if (finished && fresh && !state.plans[state.me]) change(() => {}); else render();
+        scrollTo(0, 0);
+      },
+    });
+  }
+
+  // Offered once to each person, after the page has settled and never while they are filling something in.
+  function offerTour() {
+    const ready = state.configRead && !state.askCode && !incoming && (!state.url || state.loaded);
+    const busy = document.getElementById('view').contains(document.activeElement);
+    if (state.me && !state.toured[state.me] && ready && !busy && !tour.open) startTour(true);
   }
 
   async function start() {
@@ -611,7 +642,8 @@
     const who = document.getElementById('who');
     who.replaceChildren(h('option', { value: '' }, 'Pick a name'), ...T.people.map((p) => h('option', { value: p }, p)));
     who.value = state.me;
-    who.addEventListener('change', () => { state.me = who.value; if (state.me) state.view = state.me; writeLocal(); render(); });
+    who.addEventListener('change', () => { state.me = who.value; if (state.me) state.view = state.me; writeLocal(); render(); offerTour(); });
+    document.getElementById('tour').addEventListener('click', () => startTour(false));
     document.getElementById('refresh').addEventListener('click', () => { state.bad = false; sync(); });
     addEventListener('hashchange', () => { readHash(); render(); if (state.url) sync(); });
     document.addEventListener('visibilitychange', () => { if (!document.hidden) { state.bad = false; sync(); } });
@@ -624,6 +656,7 @@
       state.configRead = true;
     } catch { setStatus("Couldn't check for the group's plans. Reload to try again.", true); }
     render();
+    if (!state.url) offerTour();
     sync();
   }
   start();
