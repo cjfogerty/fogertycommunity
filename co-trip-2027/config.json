@@ -1,4 +1,4 @@
 {
-  "url": "",
-  "comment": "Paste the Google Apps Script web app URL (it ends in /exec) between the quotes after url. While it is empty, plans save on each phone only. Never put the group code in this file."
+  "url": "https://fogerty-co-trip.netlify.app/api/plans",
+  "comment": "Where plans are saved. The code behind it is in the netlify folder. Never put the group code in this file."
 }

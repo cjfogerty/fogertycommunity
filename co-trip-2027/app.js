@@ -18,7 +18,7 @@
     return { fri: 'keystone', sat: 'vail', sun: 'copper', ticket: 'advance', gear: '', lodging: '', transport: '', transportCost: null, items: {}, stops: [], notes: '', updated: 0 };
   }
 
-  // Everything read from a link, this phone or the script passes through here, so a bad value can't break the page.
+  // Everything read from a link, this phone or the shared store passes through here, so a bad value can't break the page.
   function clean(raw) {
     if (!raw || typeof raw !== 'object') return null;
     const p = newPlan();
@@ -136,10 +136,10 @@
     node.textContent = message; node.className = bad ? 'bad' : '';
   }
 
-  const ERRORS = { setup: 'The Google script has no GROUP_CODE yet.', size: 'Your plan is too long to save. Shorten the notes.', person: 'The script does not know that name.' };
+  const ERRORS = { setup: 'Shared saving has no group code set yet.', size: 'Your plan is too long to save. Shorten the notes.', person: "That name isn't on the list." };
 
   async function call(body) {
-    // Sent as plain text because Apps Script can't answer the extra check browsers make for JSON.
+    // Sent as plain text so the browser doesn't make an extra check request before each save.
     const res = await fetch(state.url, { method: 'POST', body: JSON.stringify({ ...body, code: state.code }), signal: AbortSignal.timeout(20000) });
     const data = await res.json();
     if (!data.ok) throw Object.assign(new Error(data.error), { code: data.error });
