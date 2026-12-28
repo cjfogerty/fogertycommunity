@@ -585,7 +585,7 @@
     }
     if (state.url && state.askCode) {
       const input = h('input', { id: 'code', autocomplete: 'off', autocapitalize: 'none', maxlength: 80 });
-      out.push(h('form', { class: 'notice', onsubmit: (e) => { e.preventDefault(); if (!input.value.trim()) return; state.code = input.value.trim(); state.bad = false; writeLocal(); sync(); } },
+      out.push(h('form', { class: 'notice ph-no-capture', onsubmit: (e) => { e.preventDefault(); if (!input.value.trim()) return; state.code = input.value.trim(); state.bad = false; writeLocal(); sync(); } },
         h('label', { for: 'code' }, 'Group code'), h('p', { class: 'muted' }, "Ask Casey for it. You only enter it once on each phone, and it opens everyone's plans."), input, h('button', { type: 'submit', class: 'btn' }, 'Open plans')));
     }
     if (!state.url && state.configRead) {
@@ -644,6 +644,16 @@
     return value;
   }
 
+  // Visits are listed under the name picked on the page. Changing the name starts a new visit, so two people on one phone stay apart.
+  let stats = null;
+  function nameVisitor() {
+    if (!stats || !state.me) return;
+    const id = `trip-${state.me.toLowerCase()}`;
+    if (stats.get_distinct_id() === id) return;
+    if (stats.get_distinct_id().startsWith('trip-')) stats.reset();
+    stats.identify(id, { name: state.me });
+  }
+
   async function startStats({ key, host } = {}) {
     if (!/^phc_\w+$/.test(key) || !/^https:\/\/(us|eu)\.i\.posthog\.com$/.test(host)) return;
     try {
@@ -651,8 +661,14 @@
       posthog.init(key, {
         api_host: host, defaults: '2026-08-30', person_profiles: 'identified_only',
         disable_capture_url_hashes: true, before_send: withoutSecrets,
-        disable_session_recording: true, disable_surveys: true, // Recordings would include notes and plans.
+        disable_surveys: true, enable_recording_console_log: false,
+        // Recordings leave out what people type, their notes, and every request, because requests to save a plan contain the group code.
+        session_recording: { maskAllInputs: true, selectMaskingFn: () => 'unmasked', maskTextSelector: '.note', maskCapturedNetworkRequestFn: () => null, recordBody: false, recordHeaders: false,
+          compress_events: false }, // Uncompressed so withoutSecrets can check recordings too. Requests are still compressed.
       });
+      stats = posthog;
+      nameVisitor();
+      document.getElementById('recorded').hidden = false;
     } catch { /* The planner works the same without stats. */ }
   }
 
@@ -663,7 +679,7 @@
     const who = document.getElementById('who');
     who.replaceChildren(h('option', { value: '' }, 'Pick a name'), ...T.people.map((p) => h('option', { value: p }, p)));
     who.value = state.me;
-    who.addEventListener('change', () => { state.me = who.value; if (state.me) state.view = state.me; writeLocal(); render(); offerTour(); });
+    who.addEventListener('change', () => { state.me = who.value; if (state.me) state.view = state.me; writeLocal(); nameVisitor(); render(); offerTour(); });
     document.getElementById('tour').addEventListener('click', () => startTour(false));
     document.getElementById('refresh').addEventListener('click', () => { state.bad = false; sync(); });
     addEventListener('hashchange', () => { readHash(); render(); if (state.url) sync(); });
