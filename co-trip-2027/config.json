@@ -1,4 +1,9 @@
 {
   "url": "https://fogerty-co-trip.netlify.app/api/plans",
-  "comment": "Where plans are saved. The code behind it is in the netlify folder. Never put the group code in this file."
+  "comment": "Where plans are saved. The code behind it is in the netlify folder. Never put the group code in this file.",
+  "posthog": {
+    "key": "phc_rUKkogpx2kYpRuRvDcL2QFUi5Maov3mSLGLxVb8oSisc",
+    "host": "https://us.i.posthog.com"
+  },
+  "posthogComment": "Visit stats and recordings. This is PostHog's public project key (it starts with phc_). Never put a personal key (phx_) here. An empty key turns it all off."
 }
