@@ -292,7 +292,7 @@
 
     return [
       h('section', { class: 'card' },
-        h('div', { class: 'head' }, h('h2', {}, mine ? 'My plan' : `${person}'s plan`), h('span', { class: 'muted' }, mine ? 'Changes save as you go' : 'Only they can change it')),
+        h('div', { class: 'head' }, h('h2', {}, mine ? 'My plan' : `${person}'s plan`), h('span', { class: 'muted' }, mine ? 'Changes save as you go' : 'View only')),
         h('div', { class: 'total' }, h('strong', {}, money(sum.total)), h('span', { class: 'muted' }, 'per person, estimated, before flights and food')),
         h('ul', { class: 'lines' }, sum.lines.map(([label, v]) => h('li', {}, h('span', {}, label), h('span', { class: v === null ? 'differs' : '' }, v === null ? 'Not counted yet' : money(v))))),
         h('div', { class: 'row noprint' },
