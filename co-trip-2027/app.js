@@ -635,6 +635,27 @@
     if (state.me && !state.toured[state.me] && ready && !busy && !tour.open) startTour(true);
   }
 
+  // ---------- Usage stats (PostHog 1.467.13) ----------
+  // Links to this page can carry the group code or a whole plan after the #, so that part never leaves the phone.
+  function withoutSecrets(value) {
+    if (typeof value === 'string') return value.replace(/#(code|plan)=[^\s"']*/gi, '');
+    if (Array.isArray(value)) return value.map(withoutSecrets);
+    if (value && Object.getPrototypeOf(value) === Object.prototype) return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, withoutSecrets(v)]));
+    return value;
+  }
+
+  async function startStats({ key, host } = {}) {
+    if (!/^phc_\w+$/.test(key) || !/^https:\/\/(us|eu)\.i\.posthog\.com$/.test(host)) return;
+    try {
+      const { posthog } = await import('./vendor/posthog/posthog.js');
+      posthog.init(key, {
+        api_host: host, defaults: '2026-08-30', person_profiles: 'identified_only',
+        disable_capture_url_hashes: true, before_send: withoutSecrets,
+        disable_session_recording: true, disable_surveys: true, // Recordings would include notes and plans.
+      });
+    } catch { /* The planner works the same without stats. */ }
+  }
+
   async function start() {
     readLocal();
     if (state.me) state.view = state.me;
@@ -651,9 +672,10 @@
     try {
       const res = await fetch('config.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error('config');
-      const { url } = await res.json();
+      const { url, posthog } = await res.json();
       if (typeof url === 'string' && url.startsWith('https://')) state.url = url;
       state.configRead = true;
+      startStats(posthog);
     } catch { setStatus("Couldn't check for the group's plans. Reload to try again.", true); }
     render();
     if (!state.url) offerTour();
