@@ -373,6 +373,7 @@
         h('div', { class: 'grid' }, T.days.filter((d) => d.ski).map((d) => groupSelect(g, d.id, d.label, hills(d.id))),
           groupSelect(g, 'ticket', 'Lift tickets for all of us', names(T.tickets)),
           costInput('g-ticketCost', 'Real price each for all days, once you have it ($)', g.ticketCost, (v) => setGroup('ticketCost', v), ro)),
+        h('p', { class: 'muted' }, "Ticket prices are high-end estimates, not prices for our dates. Vail runs about $209 to $259 online, but up to $374 at the window, so buy ahead. Copper lists $279, plus $5 for a new card, and its online price needs at least a day's notice."),
         h('p', { class: 'muted' }, 'Epic Day Passes and Ikon Session Passes are off sale for this season.'),
         g.fri === 'night' && h('p', { class: 'muted' }, 'Night skiing is listed for Fridays from January through March, 4 to 7 PM from River Run, with the last gondola down at 6:30. Tickets were about $155 on Dec 28 and can sell out. Check with Keystone before you buy.'),
         used.length > 0 && links(used.map((m) => [m === 'night' ? 'Keystone night skiing' : `${T.mountains[m].label} tickets`, T.mountains[m].link])))),

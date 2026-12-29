@@ -13,10 +13,13 @@ window.TRIP = {
     { id: 'mon', short: 'Mon', label: 'Mon Mar 1', ski: false },
   ],
 
+  // Ticket prices per person, checked 2026-12-29 and rounded up. None is for our exact dates, so they use the high end.
+  // Vail: vail.com prices via vailvacay.com, $209 (Tue Feb 23) to $259 (Sat Feb 13) online. Keystone's day price is assumed to match.
+  // Copper: $279 on onthesnow.com, which doesn't say if that is the online or window price.
   mountains: {
-    keystone: { label: 'Keystone', advance: 210, link: 'https://www.keystoneresort.com/plan-your-trip/lift-access/tickets.aspx' },
-    vail: { label: 'Vail', advance: 210, link: 'https://www.vail.com/plan-your-trip/lift-access/tickets.aspx' },
-    copper: { label: 'Copper', advance: 180, link: 'https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/' },
+    keystone: { label: 'Keystone', advance: 260, link: 'https://www.keystoneresort.com/plan-your-trip/lift-access/tickets.aspx' },
+    vail: { label: 'Vail', advance: 260, link: 'https://www.vail.com/plan-your-trip/lift-access/tickets.aspx' },
+    copper: { label: 'Copper', advance: 280, link: 'https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/' },
     // Friday only. The price is one seen for a night ticket on 2026-12-28, rounded. It changes by date.
     night: { label: 'Keystone at night, if there\'s time', place: 'keystone', advance: 155, friday: true, link: 'https://www.keystoneresort.com/the-mountain/about-the-mountain/night-skiing-and-riding.aspx' },
     none: { label: 'Not skiing' },
@@ -24,7 +27,8 @@ window.TRIP = {
 
   tickets: {
     advance: { label: 'Day tickets bought online early' },
-    window: { label: 'Day tickets at the window', perDay: 300 },
+    // About halfway between Vail's highest window price ($374) and Copper's $279.
+    window: { label: 'Day tickets at the window', perDay: 330 },
     pass: { label: 'We already have passes', perDay: 0 },
   },
 
