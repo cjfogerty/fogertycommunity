@@ -21,7 +21,7 @@ window.TRIP = {
     vail: { label: 'Vail', advance: 260, link: 'https://www.vail.com/plan-your-trip/lift-access/tickets.aspx' },
     copper: { label: 'Copper', advance: 280, link: 'https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/' },
     // Friday only. The price is one seen for a night ticket on 2026-12-28, rounded. It changes by date.
-    night: { label: 'Keystone at night, if there\'s time', place: 'keystone', advance: 155, friday: true, link: 'https://www.keystoneresort.com/the-mountain/about-the-mountain/night-skiing-and-riding.aspx' },
+    night: { label: 'Keystone at night, if there\'s time', place: 'keystone', advance: 155, friday: true, opens: 16 * 60, closes: 19 * 60, link: 'https://www.keystoneresort.com/the-mountain/about-the-mountain/night-skiing-and-riding.aspx' },
     none: { label: 'Not skiing' },
   },
 
@@ -32,17 +32,44 @@ window.TRIP = {
     pass: { label: 'We already have passes', perDay: 0 },
   },
 
+  // Board and boots together, per day for a 3-day rental booked online, from each shop's site on 2026-12-29.
+  // Charter lists West Vail with its Avon prices. The Mountain Sports and resort prices are guesses.
   gear: {
-    bluevalley: { label: 'Blue Valley Ski, Silverthorne', perDay: 25, links: [['Blue Valley Ski', 'https://www.bluevalleyski.com/']] },
-    christy: { label: 'Christy / Charter Sports', perDay: 28, links: [['Christy Sports, Frisco', 'https://christysports.com/store-locations/frisco.html'], ['Charter Sports', 'https://chartersports.com/']] },
-    amr: { label: 'Mountain Sports / Epic Mountain Rentals', perDay: 30, links: [['Mountain Sports Outlet, Silverthorne', 'https://www.mountainsportsoutlet.com/collections/winter-rentals'], ['Epic Mountain Rentals', 'https://www.epicmountainrentals.com/']] },
+    bluevalley: { label: 'Blue Valley Ski, Silverthorne', perDay: 27, links: [['Blue Valley Ski', 'https://www.bluevalleyski.com/keystone-snowboard-rentals/']] },
+    christy: { label: 'Christy Sports, Frisco', perDay: 35, links: [['Christy Sports, Frisco', 'https://christysports.com/store-locations/frisco.html']] },
+    amr: { label: 'Mountain Sports / Epic Mountain, Silverthorne', perDay: 30, links: [['Mountain Sports Outlet, Silverthorne', 'https://www.mountainsportsoutlet.com/collections/winter-rentals'], ['Epic Mountain Rentals', 'https://www.epicmountainrentals.com/']] },
+    charter: { label: 'Charter Sports, at our resort', perDay: 56, links: [['Charter Sports', 'https://chartersports.com/']] },
     resort: { label: 'Resort base shop', perDay: 60, links: [['Copper rentals', 'https://www.coppercolorado.com/lessons-rentals/rentals/']] },
     fly: { label: 'Fly with my own gear', flat: 90, links: [['United ski and snowboard bags', 'https://www.united.com/en/us/fly/travel/baggage/sports-equipment.html']] },
     own: { label: 'My own gear, no rental', perDay: 0 },
   },
 
-  items: { board: 'Snowboard', boots: 'Boots', bag: 'Snowboard bag', helmet: 'Helmet', goggles: 'Goggles', accessories: 'Winter accessories' },
+  // Typical prices that fill in each item until someone types their own. rent is per day, from Blue Valley (helmet, jacket, pants, boots).
+  // buy is about the middle of the ranges in two beginner gear guides (wildhornoutfitters.com, allmountainsport.com). The bag is a guess.
+  items: {
+    board: { label: 'Snowboard and bindings', rent: 27, buy: 550 },
+    boots: { label: 'Boots', rent: 15, buy: 225 },
+    helmet: { label: 'Helmet', rent: 8, buy: 100 },
+    goggles: { label: 'Goggles', buy: 90 },
+    clothes: { label: 'Jacket and pants', rent: 30, buy: 300 },
+    accessories: { label: 'Gloves, base layers, socks', buy: 140 },
+    bag: { label: 'Snowboard bag', buy: 75 },
+  },
   itemChoices: ['Own', 'Rent', 'Buy'],
+
+  // Where the group can pick up rentals on Friday. at = a place below, so the drive is timed.
+  pickups: {
+    none: { label: 'No pickup on Friday' },
+    bluevalley: { label: 'Blue Valley, Silverthorne', at: 'silverthorne', address: '246 Rainbow Dr, Silverthorne, CO 80498', hours: 'Open 8 AM to 6 PM. For a Saturday start, you can pick up from about 1 PM on Friday.' },
+    amr: { label: 'Mountain Sports, Silverthorne', at: 'silverthorne', address: '167 Meraly Way, Silverthorne, CO 80498', hours: 'Check the hours with the shop.' },
+    christy: { label: 'Christy Sports, Frisco', at: 'frisco', address: '805 N Summit Blvd, Frisco, CO 80443', hours: 'Open 8 AM to 6 PM. For a Saturday start, you can pick up from 3 PM on Friday.' },
+    charter: { label: 'Charter Sports, at our resort', at: 'base', address: '2284 South Frontage Road West, Vail, CO 81657', hours: 'Usually open 8 AM to 6 PM. For a Saturday start, you can pick up from 3 PM on Friday.' },
+    resort: { label: 'A shop at the mountain' },
+    other: { label: 'Somewhere else on the way', detour: 15 },
+  },
+
+  // Friday's timing, in minutes. Landing is Casey's flight. The rest are allowances we chose.
+  friday: { landing: 10 * 60 + 25, airport: 80, lunch: 45, pickup: 45, snow: 30 },
 
   // Booked for everyone. Casey chose to show the name and address here. Never add a confirmation or room number: this page is public.
   lodging: {
@@ -93,6 +120,9 @@ window.TRIP = {
     'base>vail': [3.58, 5.8], 'vail>base': [3.18, 4.8],
     'base>copper': [23.81, 30.4], 'copper>base': [23.46, 28.5],
     'base>den': [122.91, 151.4],
+    // The shop stops are estimates, worked out from the routes above.
+    'den>silverthorne': [87, 113], 'silverthorne>keystone': [12, 17], 'silverthorne>vail': [34, 37], 'silverthorne>copper': [15, 18], 'silverthorne>base': [36, 38],
+    'den>frisco': [92, 118], 'frisco>keystone': [10, 20], 'frisco>vail': [29, 32], 'frisco>copper': [10, 13], 'frisco>base': [31, 34],
   },
 
   // Monday stops on the way to the airport. drive = minutes from West Vail to the stop, then the stop to the airport.
@@ -113,6 +143,8 @@ window.TRIP = {
     keystone: { label: 'Keystone', query: 'Keystone River Run Village, Keystone, CO', at: [39.6051, -105.9414] },
     vail: { label: 'Vail', query: 'Vail Village Parking Garage, Vail, CO', at: [39.6419, -106.3722] },
     copper: { label: 'Copper', query: 'Copper Mountain Resort, CO', at: [39.5014, -106.1561] },
+    silverthorne: { label: 'Silverthorne', query: 'Silverthorne, CO', at: [39.6305, -106.0713] },
+    frisco: { label: 'Frisco', query: 'Frisco, CO', at: [39.5866, -106.0936] },
   },
 
   // Points along the highways, only to give the map lines a sensible shape.
@@ -122,6 +154,8 @@ window.TRIP = {
     const overThePass = [[39.503, -106.15], [39.53, -106.217], [39.61, -106.28]];
     const westward = [...overThePass, [39.6419, -106.3722]];
     return {
+      'den>silverthorne': toFrisco.slice(0, -1), 'den>frisco': toFrisco, 'silverthorne>base': [[39.5744, -106.0975], [39.54, -106.14], ...westward], 'frisco>base': [[39.5744, -106.0975], [39.54, -106.14], ...westward],
+      'silverthorne>vail': [[39.5744, -106.0975], [39.54, -106.14], ...overThePass], 'frisco>vail': [[39.5744, -106.0975], [39.54, -106.14], ...overThePass],
       'den>keystone': [...toFrisco, [39.627, -106.04]], 'den>copper': toCopper, 'den>vail': [...toCopper, ...overThePass], 'den>base': [...toCopper, ...westward],
       'keystone>base': [[39.627, -106.04], [39.6, -106.08], [39.5744, -106.0975], [39.54, -106.14], ...westward],
       'copper>base': westward, 'vail>base': [],
