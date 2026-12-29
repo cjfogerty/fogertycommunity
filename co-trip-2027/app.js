@@ -21,6 +21,7 @@
   // Everything read from a link, this phone or the shared store passes through here, so a bad value can't break the page.
   function clean(raw) {
     if (!raw || typeof raw !== 'object') return null;
+    if (raw.prep && !raw.updated) return null; // Only body prep progress so far, so there is no trip plan yet.
     const p = newPlan();
     for (const day of ['fri', 'sat', 'sun']) if (has(T.mountains, raw[day])) p[day] = raw[day];
     if (has(T.tickets, raw.ticket)) p.ticket = raw.ticket;
@@ -108,7 +109,7 @@
   const mapsUrl = (from, to) => `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${encodeURIComponent(to)}&travelmode=driving`;
 
   // ---------- Saved state ----------
-  const state = { me: '', code: '', plans: {}, dirty: {}, view: 'summary', url: '', mapDay: 'all', status: '', bad: false, askCode: false, loaded: false, toured: {} };
+  const state = { me: '', code: '', plans: {}, prep: {}, dirty: {}, view: 'summary', url: '', mapDay: 'all', status: '', bad: false, askCode: false, loaded: false, toured: {} };
 
   function readLocal() {
     try {
@@ -149,6 +150,7 @@
 
   function takeShared(plans) {
     for (const p of T.people) {
+      state.prep[p] = plans[p] && plans[p].prep; // The body prep page keeps its progress here. It goes back untouched with each save.
       if (state.dirty[p]) continue; // Changes that haven't reached the group yet are kept.
       const plan = clean(plans[p]);
       if (plan) state.plans[p] = plan; else delete state.plans[p];
@@ -173,7 +175,9 @@
     try {
       setStatus(mine ? 'Saving…' : 'Loading…');
       const sent = mine && mine.updated;
-      const data = await call(mine ? { action: 'save', person, plan: mine } : { action: 'load' });
+      // Load once before the first save, so body prep progress is known and doesn't get dropped.
+      if (mine && !state.loaded) takeShared((await call({ action: 'load' })).plans);
+      const data = await call(mine ? { action: 'save', person, plan: { ...mine, prep: state.prep[person] || undefined } } : { action: 'load' });
       if (mine && state.plans[person].updated === sent) delete state.dirty[person];
       takeShared(data.plans);
       setStatus(mine ? 'Saved for the group.' : 'Up to date.');
