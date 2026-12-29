@@ -320,8 +320,7 @@
         plan.fri === 'night' && h('p', { class: 'muted' }, 'In past seasons, Keystone ran night skiing until 8 PM on many Fridays, with night tickets valid from 4 PM. Check that it is open on Feb 26 before you buy.'),
         used.length > 0 && links(used.map((m) => [m === 'night' ? 'Keystone night skiing' : `${T.mountains[m].label} tickets`, T.mountains[m].link])))),
       spot('lodging', card('Lodging',
-        h('p', {}, h('strong', {}, `Booked: ${T.lodging.place}. `), `${T.nights} nights, Fri Feb 26 to Mon Mar 1, at ${money(T.lodging.cost)} each.`),
-        h('p', { class: 'muted' }, `Check-out is ${T.lodging.checkout} on Monday.`))),
+        lodgingDetails())),
       spot('gear', card('Gear',
         select('f-gear', 'Rent or bring my own', plan.gear, Object.fromEntries(Object.entries(T.gear).map(([k, o]) => [k, o.perDay ? `${o.label}, about ${money(o.perDay)} a day` : o.flat ? `${o.label}, about ${money(o.flat)} round trip` : o.label])), set('gear'), { empty: 'Not decided', disabled: ro }),
         gearLinks.length > 0 && links(gearLinks),
@@ -339,6 +338,14 @@
       card('Notes', ro ? h('p', { class: 'note' }, plan.notes || 'None.') : [h('label', { for: 'f-notes' }, 'Anything else the group should know'),
         h('textarea', { id: 'f-notes', rows: 3, maxlength: 600, value: plan.notes, oninput: (e) => change((p) => { p.notes = e.target.value; }, false) })]),
     ];
+  }
+
+  function lodgingDetails() {
+    const l = T.lodging;
+    return [h('p', {}, h('strong', {}, `Booked: ${l.name}. `), `${l.place}. ${T.nights} nights, Fri Feb 26 to Mon Mar 1, at ${money(l.cost)} each.`),
+      h('p', {}, l.address),
+      h('p', { class: 'muted' }, `Check-in is ${l.checkin} on Friday. Check-out is ${l.checkout} on Monday. The resort says it runs a free shuttle to Vail Mountain.`),
+      links([['Map', `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${l.name}, ${l.address}`)}`], ['Resort website', l.link]])];
   }
 
   // Asks in place before replacing or removing something.
@@ -530,7 +537,7 @@
   function summaryText(plan) {
     const lines = ['Fogerty Bros Colorado trip, Feb 26 to Mar 1, 2027', '', 'Where the group is leaning:'];
     for (const [f, label] of FIELDS) { const v = verdict(f); lines.push(`- ${label}: ${v.pick || 'open'} (${v.text.toLowerCase()})`); }
-    lines.push(`- Lodging: ${T.lodging.place} (booked, ${money(T.lodging.cost)}, check-out ${T.lodging.checkout} Monday)`);
+    lines.push(`- Lodging: ${T.lodging.name}, ${T.lodging.address} (booked, ${money(T.lodging.cost)}, check-in ${T.lodging.checkin} Friday, check-out ${T.lodging.checkout} Monday)`);
     lines.push('', 'Cost per person so far, before flights and food:');
     for (const p of T.people) {
       const c = state.plans[p] && costs(state.plans[p]);
@@ -556,7 +563,7 @@
         n > 0 && h('ul', { class: 'lines' }, FIELDS.map(([f, label]) => { const v = verdict(f); return h('li', {}, h('span', {}, label), h('span', {}, v.pick || 'Open', h('br'), h('span', { class: v.cls }, v.text))); })),
         n > 0 && h('div', { class: 'row noprint' }, h('button', { type: 'button', class: 'btn', onclick: (e) => copy(summaryText(plan), e.target) }, 'Copy for the group chat'), h('button', { type: 'button', class: 'quiet', onclick: () => print() }, 'Print or save as PDF'))),
       card('Flights', h('p', {}, 'Out: Fri Feb 26, UA 2167, St. Louis 8:53 AM to Denver 10:25 AM.'), h('p', {}, 'Home: Mon Mar 1, UA 1422, Denver 5:50 PM to St. Louis 8:54 PM.'), h('p', { class: 'muted' }, "These are Casey's. The other three are booked separately, at about the same times.")),
-      card('Lodging', h('p', {}, `Booked: ${T.lodging.place}, ${money(T.lodging.cost)} each. Check-out is ${T.lodging.checkout} on Monday.`)),
+      card('Lodging', lodgingDetails()),
       n > 0 && card('Day by day', ['fri', 'sat', 'sun'].some((d) => !verdict(d).pick) && h('p', { class: 'differs' }, 'Days that are tied show the original plan for now.'),
         T.days.map((d) => h('div', { class: 'day' }, h('h3', {}, d.ski ? `${d.label}: ${T.mountains[plan[d.id]].label}` : `${d.label}: fly home`), dayLines(plan, d.id), TRAFFIC[d.id] && h('p', { class: 'muted' }, TRAFFIC[d.id]))),
         h('p', { class: 'muted' }, 'Stops appear here once more than half of the plans include them.')),

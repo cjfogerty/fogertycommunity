@@ -40,8 +40,11 @@ window.TRIP = {
   items: { board: 'Snowboard', boots: 'Boots', bag: 'Snowboard bag', helmet: 'Helmet', goggles: 'Goggles', accessories: 'Winter accessories' },
   itemChoices: ['Own', 'Rent', 'Buy'],
 
-  // Booked for everyone. This page is public, so keep the name and address of the place out of it.
-  lodging: { place: 'West Vail, right off I-70', cost: 0, checkout: '10 AM' },
+  // Booked for everyone. Casey chose to show the name and address here. Never add a confirmation or room number: this page is public.
+  lodging: {
+    name: "Marriott's StreamSide – Birch", place: 'West Vail, right off I-70', address: '2284 South Frontage Road West, Vail, CO 81657', cost: 0, checkin: '4 PM', checkout: '10 AM',
+    link: 'https://www.marriottvacationclubs.com/experiences/resorts/marriotts-streamside-birch.html',
+  },
 
   transport: {
     rental: { label: 'Share a rental car' },
