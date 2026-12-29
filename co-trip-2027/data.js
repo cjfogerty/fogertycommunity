@@ -46,15 +46,17 @@ window.TRIP = {
     link: 'https://www.marriottvacationclubs.com/experiences/resorts/marriotts-streamside-birch.html',
   },
 
-  // Average advertised rates at Denver airport, looked up on Kayak and Priceline 2026-12-29 and rounded up. Not quotes.
+  // Typical rates at Denver airport with taxes and fees, from van-suv-rental.com 2026-12-29 (dates around New Year), rounded. The minivan is that site's lowest price. Not quotes.
   // Friday late morning to Monday afternoon is just over 3 days, which is usually billed as 4.
   rentalDays: 4,
   cars: {
-    midsuv: { label: 'Midsize SUV', perDay: 55, note: 'Cheapest, but tight for four adults with boards and bags. Ask about a roof rack.' },
-    bigsuv: { label: 'Full-size SUV', perDay: 60, note: 'More room for four adults with boards. Ask for AWD or 4WD.' },
-    van: { label: 'Minivan', perDay: 110, note: 'The most room inside, but many are front-wheel drive, so ask about AWD and tires.' },
+    midsuv: { label: 'Midsize SUV', perDay: 115, note: 'Cheapest, but tight for four adults with boards and bags. Ask about a roof rack.' },
+    bigsuv: { label: 'Full-size SUV', perDay: 180, note: 'More room for four adults with boards. Ask for AWD or 4WD.' },
+    van: { label: 'Minivan', perDay: 155, note: 'This is the lowest price seen, so expect more. It has the most room inside, but many are front-wheel drive, so ask about AWD and tires.' },
     shuttle: { label: 'No car: airport shuttle and free buses', note: 'Add a real quote for the shuttle. It also makes Keystone, Copper and a Monday brewery stop harder to reach.' },
   },
+  // For the whole group. Gas is about 320 miles at 20 mpg and $3.10 a gallon. Parking is 3 nights at $15 (vailvacay.com).
+  carExtras: { gas: 50, parking: 45 },
   carLinks: [
     ['Kayak, Denver airport', 'https://www.kayak.com/Denver-Intl-Airport-Car-Rentals.DEN.cap.ksp'],
     ['Priceline, Denver airport', 'https://www.priceline.com/rental-car-deals/en-us/DEN/denver-international-airport-car-rentals.ssp'],
@@ -64,6 +66,7 @@ window.TRIP = {
   ],
 
   // Meals to plan, and rough guesses per person for each way of covering them.
+  // Eating out starts from the Vail menu prices on vailvacay.com (December 2026), plus 9.4% tax and a tip.
   meals: [
     { id: 'fri-l', label: 'Fri lunch', kind: 'lunch' }, { id: 'fri-d', label: 'Fri dinner', kind: 'dinner' },
     { id: 'sat-b', label: 'Sat breakfast', kind: 'breakfast' }, { id: 'sat-l', label: 'Sat lunch', kind: 'lunch' }, { id: 'sat-d', label: 'Sat dinner', kind: 'dinner' },
@@ -72,8 +75,8 @@ window.TRIP = {
   ],
   mealChoices: {
     groceries: { label: 'Groceries', breakfast: 5, lunch: 7, dinner: 12 },
-    out: { label: 'Eat out', breakfast: 18, lunch: 22, dinner: 35 },
-    mountain: { label: 'On the mountain', lunch: 25 },
+    out: { label: 'Eat out', breakfast: 18, lunch: 30, dinner: 45 },
+    mountain: { label: 'On the mountain', lunch: 30 },
     skip: { label: 'On our own', breakfast: 0, lunch: 0, dinner: 0 },
   },
   groceryStores: ['City Market', 'Safeway'],
