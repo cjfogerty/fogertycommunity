@@ -3,17 +3,17 @@
 window.TRIP_TOUR = (function () {
   'use strict';
   const STEPS = [
-    { id: 'welcome', title: 'Welcome', text: "Welcome to the Colorado trip planner. In about a minute and a half, you'll know how to build your own plan and see how it stacks up against everyone else's." },
-    { id: 'name', title: 'Your name', at: '.bar', view: 'me', text: "First, make sure your name is picked here. That tells the page whose plan you're changing." },
-    { id: 'total', title: 'Your cost', at: '[data-tour="total"]', view: 'me', text: "This is your plan. The big number is a rough cost per person. It updates as you make choices, and it doesn't include flights or food." },
-    { id: 'ski', title: 'Where to ski', at: '[data-tour="ski"]', view: 'me', text: "Pick a mountain for each day, or choose not skiing. Then pick how you'll get lift tickets. The links below open each mountain's ticket page." },
-    { id: 'gear', title: 'Gear', at: '[data-tour="gear"]', view: 'me', text: "For gear, pick a rental shop. Then mark what you already own, what you'll rent, and what you need to buy." },
-    { id: 'drives', title: 'Drives', at: '[data-tour="drives"]', view: 'me', text: "The map shows each day's drives. Below it, you'll find drive times, live traffic links, and when to leave for the airport on Monday." },
-    { id: 'stops', title: 'Extra stops', at: '[data-tour="stops"]', view: 'me', text: 'Want to add something, like a brewery stop? Add an idea from this list, or make up your own. Your brothers can add it to their plans too.' },
-    { id: 'people', title: "Everyone's plans", at: '#tabs', view: 'me', text: "Tap a brother's name to look at their plan. If you like it, you can copy it into yours and change it from there." },
-    { id: 'compare', title: 'Compare', at: '#tabs [data-view="compare"]', view: 'compare', text: "Compare puts all four plans side by side, so you can see where everyone agrees and what's still different." },
+    { id: 'welcome', title: 'Welcome', text: 'Welcome to the Colorado trip planner.' },
+    { id: 'name', title: 'Your name', at: '.bar', view: 'trip', text: 'First, make sure your name is picked here.' },
+    { id: 'total', title: 'Our cost', at: '[data-tour="total"]', view: 'trip', text: 'The big number is a rough cost per person.' },
+    { id: 'ski', title: 'Mountains', at: '[data-tour="ski"]', view: 'trip', text: "Pick a mountain for each day, or choose not skiing. Then pick how you'll get lift tickets. The links below open each mountain's ticket page." },
+    { id: 'car', title: 'Rental car', at: '[data-tour="car"]', view: 'trip', text: 'Choose a rental car for the group. When someone gets a real quote, type it in and the page splits it four ways.' },
+    { id: 'meals', title: 'Food', at: '[data-tour="meals"]', view: 'trip', text: 'Plan each meal here: groceries, eating out, or on the mountain. The grocery list is shared, so anyone can add to it.' },
+    { id: 'stops', title: 'Monday stop', at: '[data-tour="stops"]', view: 'trip', text: 'Want to add something, like a brewery stop? Add an idea from this list, or make up your own.' },
+    { id: 'drives', title: 'Drives', at: '[data-tour="drives"]', view: 'trip', text: "The map shows each day's drives. Below it, you'll find drive times, live traffic links, and when to leave for the airport on Monday." },
+    { id: 'gear', title: 'Your gear', at: '[data-tour="gear"]', view: 'gear', text: "For gear, pick a rental shop. Then mark what you already own, what you'll rent, and what you need to buy." },
     { id: 'summary', title: 'Summary', at: '#tabs [data-view="summary"]', view: 'summary', text: 'Summary shows where the group is leaning, who still needs to buy what, and the links for booking. You can copy it for the group chat.' },
-    { id: 'done', title: "That's it", view: 'me', text: "That's it. Your changes save on their own. To hear this again, tap Take the tour at the top of the page." },
+    { id: 'done', title: "That's it", view: 'trip', text: "That's it. Your changes save on their own. To hear this again, tap Take the tour at the top of the page." },
   ];
   const SPEEDS = [1, 1.25, 1.5, 2];
   const SPEED_KEY = 'cotrip2027-tour-speed';

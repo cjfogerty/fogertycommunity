@@ -17,23 +17,23 @@ window.TRIP = {
     keystone: { label: 'Keystone', advance: 210, link: 'https://www.keystoneresort.com/plan-your-trip/lift-access/tickets.aspx' },
     vail: { label: 'Vail', advance: 210, link: 'https://www.vail.com/plan-your-trip/lift-access/tickets.aspx' },
     copper: { label: 'Copper', advance: 180, link: 'https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/' },
-    // Friday only. Its ticket price isn't known yet, so it is listed as not counted.
-    night: { label: 'Keystone at night, if there\'s time', place: 'keystone', advance: null, friday: true, link: 'https://www.keystoneresort.com/the-mountain/about-the-mountain/night-skiing-and-riding.aspx' },
+    // Friday only. The price is one seen for a night ticket on 2026-12-28, rounded. It changes by date.
+    night: { label: 'Keystone at night, if there\'s time', place: 'keystone', advance: 155, friday: true, link: 'https://www.keystoneresort.com/the-mountain/about-the-mountain/night-skiing-and-riding.aspx' },
     none: { label: 'Not skiing' },
   },
 
   tickets: {
     advance: { label: 'Day tickets bought online early' },
     window: { label: 'Day tickets at the window', perDay: 300 },
-    pass: { label: 'I already have a pass', perDay: 0 },
+    pass: { label: 'We already have passes', perDay: 0 },
   },
 
   gear: {
-    bluevalley: { label: 'Blue Valley Ski, Silverthorne', perDay: 25, link: 'https://www.bluevalleyski.com/' },
-    christy: { label: 'Christy / Charter Sports', perDay: 28, link: 'https://christysports.com/store-locations/frisco.html' },
-    amr: { label: 'Mountain Sports / Epic Mountain Rentals', perDay: 30, link: 'https://www.mountainsportsoutlet.com/collections/winter-rentals' },
-    resort: { label: 'Resort base shop', perDay: 60, link: 'https://www.coppercolorado.com/lessons-rentals/rentals/' },
-    fly: { label: 'Fly with my own gear', flat: 90, link: 'https://www.united.com/en/us/fly/travel/baggage/sports-equipment.html' },
+    bluevalley: { label: 'Blue Valley Ski, Silverthorne', perDay: 25, links: [['Blue Valley Ski', 'https://www.bluevalleyski.com/']] },
+    christy: { label: 'Christy / Charter Sports', perDay: 28, links: [['Christy Sports, Frisco', 'https://christysports.com/store-locations/frisco.html'], ['Charter Sports', 'https://chartersports.com/']] },
+    amr: { label: 'Mountain Sports / Epic Mountain Rentals', perDay: 30, links: [['Mountain Sports Outlet, Silverthorne', 'https://www.mountainsportsoutlet.com/collections/winter-rentals'], ['Epic Mountain Rentals', 'https://www.epicmountainrentals.com/']] },
+    resort: { label: 'Resort base shop', perDay: 60, links: [['Copper rentals', 'https://www.coppercolorado.com/lessons-rentals/rentals/']] },
+    fly: { label: 'Fly with my own gear', flat: 90, links: [['United ski and snowboard bags', 'https://www.united.com/en/us/fly/travel/baggage/sports-equipment.html']] },
     own: { label: 'My own gear, no rental', perDay: 0 },
   },
 
@@ -46,10 +46,38 @@ window.TRIP = {
     link: 'https://www.marriottvacationclubs.com/experiences/resorts/marriotts-streamside-birch.html',
   },
 
-  transport: {
-    rental: { label: 'Share a rental car' },
-    shuttle: { label: 'Airport shuttle, then the free bus' },
+  // Average advertised rates at Denver airport, looked up on Kayak and Priceline 2026-12-29 and rounded up. Not quotes.
+  // Friday late morning to Monday afternoon is just over 3 days, which is usually billed as 4.
+  rentalDays: 4,
+  cars: {
+    midsuv: { label: 'Midsize SUV', perDay: 55, note: 'Cheapest, but tight for four adults with boards and bags. Ask about a roof rack.' },
+    bigsuv: { label: 'Full-size SUV', perDay: 60, note: 'More room for four adults with boards. Ask for AWD or 4WD.' },
+    van: { label: 'Minivan', perDay: 110, note: 'The most room inside, but many are front-wheel drive, so ask about AWD and tires.' },
+    shuttle: { label: 'No car: airport shuttle and free buses', note: 'Add a real quote for the shuttle. It also makes Keystone, Copper and a Monday brewery stop harder to reach.' },
   },
+  carLinks: [
+    ['Kayak, Denver airport', 'https://www.kayak.com/Denver-Intl-Airport-Car-Rentals.DEN.cap.ksp'],
+    ['Priceline, Denver airport', 'https://www.priceline.com/rental-car-deals/en-us/DEN/denver-international-airport-car-rentals.ssp'],
+    ['Airport shuttle', 'https://www.epicmountainexpress.com/'],
+    ['Free Vail town bus', 'https://www.vail.gov/government/departments/transportation-services/bus-information'],
+    ['Road conditions', 'https://www.cotrip.org'],
+  ],
+
+  // Meals to plan, and rough guesses per person for each way of covering them.
+  meals: [
+    { id: 'fri-l', label: 'Fri lunch', kind: 'lunch' }, { id: 'fri-d', label: 'Fri dinner', kind: 'dinner' },
+    { id: 'sat-b', label: 'Sat breakfast', kind: 'breakfast' }, { id: 'sat-l', label: 'Sat lunch', kind: 'lunch' }, { id: 'sat-d', label: 'Sat dinner', kind: 'dinner' },
+    { id: 'sun-b', label: 'Sun breakfast', kind: 'breakfast' }, { id: 'sun-l', label: 'Sun lunch', kind: 'lunch' }, { id: 'sun-d', label: 'Sun dinner', kind: 'dinner' },
+    { id: 'mon-b', label: 'Mon breakfast', kind: 'breakfast' }, { id: 'mon-l', label: 'Mon lunch', kind: 'lunch' },
+  ],
+  mealChoices: {
+    groceries: { label: 'Groceries', breakfast: 5, lunch: 7, dinner: 12 },
+    out: { label: 'Eat out', breakfast: 18, lunch: 22, dinner: 35 },
+    mountain: { label: 'On the mountain', lunch: 25 },
+    skip: { label: 'On our own', breakfast: 0, lunch: 0, dinner: 0 },
+  },
+  groceryStores: ['City Market', 'Safeway'],
+  restaurants: ['Westside Cafe', 'Joy Sushi', 'May Palace'],
 
   // Routing results from OSRM (OpenStreetMap roads), 2026-12-29: [miles, minutes] on clear roads. base = West Vail.
   drives: {
@@ -60,12 +88,17 @@ window.TRIP = {
     'base>den': [122.91, 151.4],
   },
 
-  // Suggested stops. drive = minutes from West Vail to the stop, then the stop to the airport.
-  stops: [
-    { id: 'odell-sloans', title: "Odell Brewing, Sloan's Lake", day: 'mon', place: "1625 Perry St, Denver, CO 80204", at: [39.7424, -105.0397], drive: [119.6, 38.0], monday: 'Opens at 11 AM on Mondays.', link: 'https://www.odellbrewing.com/locations/sloans-lake-brewhouse/' },
-    { id: 'odell-fivepoints', title: 'Odell Brewing, Five Points', day: 'any', place: '2945 Larimer St, Denver, CO 80205', at: [39.7604, -104.9836], drive: [126.0, 33.4], monday: 'Opens at 2 PM on Mondays, too late before the flight.', link: 'https://www.odellbrewing.com/locations/fivepoints/' },
-    { id: 'odell-fortcollins', title: 'Odell Brewing, Fort Collins', day: 'mon', place: '800 E Lincoln Ave, Fort Collins, CO 80524', at: [40.5895, -105.0633], drive: [186.3, 76.6], monday: 'Opens at noon on Mondays. Adds nearly 2 hours of driving.', link: 'https://www.odellbrewing.com/locations/fort-collins' },
-  ],
+  // Monday stops on the way to the airport. drive = minutes from West Vail to the stop, then the stop to the airport.
+  breweries: {
+    'odell-sloans': { label: "Odell, Sloan's Lake in Denver", place: '1625 Perry St, Denver, CO 80204', at: [39.7424, -105.0397], drive: [119.6, 38.0], monday: 'Opens at 11 AM on Mondays. It is close to the direct route.', link: 'https://www.odellbrewing.com/locations/sloans-lake-brewhouse/' },
+    'odell-fortcollins': { label: 'Odell, Fort Collins', place: '800 E Lincoln Ave, Fort Collins, CO 80524', at: [40.5895, -105.0633], drive: [186.3, 76.6], monday: 'Opens at noon on Mondays. Adds nearly 2 hours of driving.', link: 'https://www.odellbrewing.com/locations/fort-collins' },
+    none: { label: 'Straight to the airport' },
+  },
+  oldStops: ['odell-sloans', 'odell-fivepoints', 'odell-fortcollins'],
+  sadPanda: {
+    why: 'Sad Panda is a coffee stout from Horse & Dragon Brewing in Fort Collins. Their taproom opens at 2 PM on Mondays, which is too late for a 5:50 PM flight. On Fridays it opens at noon, but going there from the airport adds nearly 2 hours of driving on the way to Vail.',
+    link: 'https://www.horseanddragonbrewing.com/',
+  },
 
   places: {
     den: { label: 'Denver airport', query: 'Denver International Airport', at: [39.8494, -104.6738] },
@@ -88,11 +121,6 @@ window.TRIP = {
     };
   })(),
 
-  transportLinks: [
-    ['Airport shuttle', 'https://www.epicmountainexpress.com/'],
-    ['Free Vail town bus', 'https://www.vail.gov/government/departments/transportation-services/bus-information'],
-    ['Road conditions', 'https://www.cotrip.org'],
-  ],
   // Tasks in the group's ClickUp list. Only members of the workspace can open them.
   tasks: [
     ['Lodging', 'https://app.clickup.com/t/1k5e7v6verm'],
