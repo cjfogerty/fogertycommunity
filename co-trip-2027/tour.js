@@ -1,5 +1,4 @@
 // The guided tour. Each step points at one part of the page, plays one saved recording, and shows the same words on screen.
-// A silent step has no recording yet, so it moves on after enough time to read it.
 // The recordings in tour/ were made once, so playing them costs nothing. Change a line here and its recording no longer matches.
 window.TRIP_TOUR = (function () {
   'use strict';
@@ -8,8 +7,8 @@ window.TRIP_TOUR = (function () {
     { id: 'name', title: 'Your name', at: '.bar', view: 'trip', text: 'First, make sure your name is picked here.' },
     { id: 'total', title: 'Our cost', at: '[data-tour="total"]', view: 'trip', text: 'The big number is a rough cost per person.' },
     { id: 'ski', title: 'Mountains', at: '[data-tour="ski"]', view: 'trip', text: "Pick a mountain for each day, or choose not skiing. Then pick how you'll get lift tickets. The links below open each mountain's ticket page." },
-    { id: 'car', silent: true, title: 'Rental car', at: '[data-tour="car"]', view: 'trip', text: 'Choose a rental car for the group. When someone gets a real quote, type it in and the page splits it four ways.' },
-    { id: 'meals', silent: true, title: 'Food', at: '[data-tour="meals"]', view: 'trip', text: 'Plan each meal here: groceries, eating out, or on the mountain. The grocery list is shared, so anyone can add to it.' },
+    { id: 'car', title: 'Rental car', at: '[data-tour="car"]', view: 'trip', text: 'Choose a rental car for the group. When someone gets a real quote, type it in and the page splits it four ways.' },
+    { id: 'meals', title: 'Food', at: '[data-tour="meals"]', view: 'trip', text: 'Plan each meal here: groceries, eating out, or on the mountain. The grocery list is shared, so anyone can add to it.' },
     { id: 'stops', title: 'Monday stop', at: '[data-tour="stops"]', view: 'trip', text: 'Want to add something, like a brewery stop? Add an idea from this list, or make up your own.' },
     { id: 'drives', title: 'Drives', at: '[data-tour="drives"]', view: 'trip', text: "The map shows each day's drives. Below it, you'll find drive times, live traffic links, and when to leave for the airport on Monday." },
     { id: 'gear', title: 'Your gear', at: '[data-tour="gear"]', view: 'gear', text: "For gear, pick a rental shop. Then mark what you already own, what you'll rent, and what you need to buy." },
@@ -78,7 +77,7 @@ window.TRIP_TOUR = (function () {
   // The first screen waits for a tap, because browsers block sound until then.
   function offer() {
     ui.title.textContent = `Hi ${open.name}, want a quick tour?`;
-    ui.words.textContent = 'It takes about a minute, with sound. You can pause it, speed it up or skip it.';
+    ui.words.textContent = 'It takes about a minute and a half, with sound. You can pause it, speed it up or skip it.';
     ui.count.textContent = '';
     ui.speedBox.hidden = ui.back.hidden = ui.play.hidden = true;
     ui.skip.textContent = 'No thanks';
@@ -115,13 +114,12 @@ window.TRIP_TOUR = (function () {
     scrollToTarget();
     ui.title.focus({ preventScroll: true });
     audio.pause();
-    if (!s.silent) audio.src = `tour/${s.id}.mp3`;
+    audio.src = `tour/${s.id}.mp3`;
     if (playing) sound();
   }
 
   function sound() {
     const at = step;
-    if (STEPS[step].silent) { nextTimer = setTimeout(() => go(at + 1), (STEPS[step].text.length * 65) / speed); return; }
     audio.playbackRate = speed;
     audio.play().catch((err) => {
       if (!open || at !== step || err.name === 'AbortError') return; // Moving on or pausing cuts a clip off. That isn't a problem.
