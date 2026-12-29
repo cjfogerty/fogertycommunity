@@ -8,3 +8,5 @@ The planner is on GitHub Pages, which can't save anything. This folder is the sm
   the Netlify project, or every merge would trigger a paid deploy.
 - **Group code:** set as the `GROUP_CODE` variable on the Netlify project. Never put it in this repository.
 - **Old address:** `public/index.html` sends visitors from fogerty-co-trip.netlify.app to the planner.
+- **Body prep:** the page in [`../prep`](../prep) saves weekly progress inside each person's plan, under `prep`.
+  Both pages read the latest copy and send the other's part back unchanged, so the function needed no change.
