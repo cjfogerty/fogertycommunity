@@ -185,16 +185,22 @@
   const btn = (label, onclick, props = {}) => h('button', { type: 'button', class: 'btn', onclick, ...props }, label);
   const clip = (id, label) => { const on = sound.playing === id; return h('button', { type: 'button', class: 'play', id: `clip-${id}`, 'data-clip': id, 'data-label': label, 'aria-label': on ? 'Stop' : label, onclick: () => sound.toggle(id) }, icon(on ? 'stop' : 'play')); };
 
+  // A move as it looks with the equipment picked: gym and dumbbell versions can replace any part of it.
+  function move(id) {
+    const m = P.moves[id], k = m.kit[state.kit];
+    return { ...m, fig: id, clip: id, ...(typeof k === 'string' ? { note: k } : k) };
+  }
+  const picture = (m) => window.PREP_FIGURE.make(m.fig, state.kit);
   const setsOf = (m, w) => (m.rounds ? m.rounds[level(w).level] : Math.min(level(w).sets, m.maxSets || 9));
   function dose(id, w) {
-    const m = P.moves[id], L = level(w), n = m.amount[L.level], sets = setsOf(m, w);
+    const m = move(id), L = level(w), n = m.amount[L.level], sets = setsOf(m, w);
     if (m.rounds) return `${sets} rounds: ${n} sec hard, ${m.easy} sec easy`;
     return `${sets} ${sets === 1 ? 'set' : 'sets'} of ${n}${m.timed ? ' sec' : ''}${m.each ? ' each side' : ''}`;
   }
   function steps(i, w) {
     const L = level(w), list = [{ t: 'warm' }];
     P.sessions[i].moves.forEach((id, n) => {
-      const m = P.moves[id], amount = m.amount[L.level], sets = setsOf(m, w);
+      const m = move(id), amount = m.amount[L.level], sets = setsOf(m, w);
       for (let s = 1; s <= sets; s++) {
         for (const side of m.each && m.timed ? ['First side', 'Other side'] : [null]) list.push({ t: 'work', id, n, s, sets, side, amount, first: s === 1 && side !== 'Other side' });
         list.push({ t: 'rest', secs: m.rounds && s < sets ? m.easy : REST, easy: !!m.rounds && s < sets, id });
@@ -206,7 +212,7 @@
   const minutes = (i, w) => Math.round((240 + steps(i, w).reduce((sum, x) => {
     if (x.t === 'rest') return sum + x.secs;
     if (x.t !== 'work') return sum;
-    const m = P.moves[x.id];
+    const m = move(x.id);
     return sum + (m.timed ? x.amount + 4 : x.amount * m.pace * (m.each ? 2 : 1));
   }, 0)) / 60);
 
@@ -241,7 +247,7 @@
           const did = !!(mine && mine.s[i]);
           return h('div', { class: `session${did ? ' did' : ''}` },
             h('div', {}, h('h3', {}, s.name), h('p', { class: 'muted' }, s.line)), h('span', { class: 'muted' }, `about ${minutes(i, w)} min`),
-            h('div', { class: 'strip' }, s.moves.map((id) => h('button', { type: 'button', 'aria-label': `See how to do: ${P.moves[id].name}`, onclick: () => openMove(id) }, h('span', {}, window.PREP_FIGURE.make(id, state.kit)), h('span', {}, P.moves[id].name)))),
+            h('div', { class: 'strip' }, s.moves.map((id) => { const m = move(id); return h('button', { type: 'button', 'aria-label': `See how to do: ${m.name}`, onclick: () => openMove(id) }, h('span', {}, picture(m)), h('span', {}, m.name)); })),
             h('div', { class: 'row' }, btn(did ? 'Do it again' : 'Start', () => run(i, w), { id: `start-${i}`, 'aria-label': `Start ${s.name}` }),
               state.me && w <= now && h('button', { type: 'button', class: 'quiet', id: `did-${i}`, 'aria-pressed': String(did), 'aria-label': `${s.name} done`, onclick: () => editWeek(w, (x) => { x.s[i] = did ? 0 : 1; }) }, did ? 'Done ✓' : 'Mark done')));
         }),
@@ -276,19 +282,20 @@
     document.getElementById(`move-${id}`).scrollIntoView();
   }
   function moveCard(id) {
-    const m = P.moves[id];
+    const m = move(id);
     return h('section', { class: 'card move', id: `move-${id}` },
-      h('div', { class: 'head' }, h('div', {}, h('h2', {}, m.name), h('p', { class: 'muted' }, m.works)), clip(id, `Hear the Sarge explain: ${m.name}`)),
-      h('div', { class: 'pic' }, window.PREP_FIGURE.make(id, state.kit)),
+      h('div', { class: 'head' }, h('div', {}, h('h2', {}, m.name), h('p', { class: 'muted' }, m.works)), clip(m.clip, `Hear the Sarge explain: ${m.name}`)),
+      h('div', { class: 'pic' }, picture(m)),
       h('p', { class: 'dose' }, `This week: ${dose(id, state.week)}`),
       h('dl', {},
         h('div', {}, h('dt', {}, 'Why it matters on a board'), h('dd', {}, m.why)),
         h('div', {}, h('dt', {}, 'How'), h('dd', {}, h('ol', { class: 'list' }, m.how.map((s) => h('li', {}, s))))),
-        h('div', {}, h('dt', {}, P.kits[state.kit].label), h('dd', {}, m.kit[state.kit])),
+        h('div', {}, h('dt', {}, P.kits[state.kit].label), h('dd', {}, m.note)),
+        m.alt && h('div', {}, h('dt', {}, 'Or do this instead'), h('dd', {}, m.alt)),
         h('div', {}, h('dt', {}, 'Easier version'), h('dd', {}, m.easier))));
   }
   const movesView = () => [
-    h('section', { class: 'card' }, h('h2', {}, '12 moves'), h('p', {}, 'Orange shows the muscles doing the work.'), kitPicker(),
+    h('section', { class: 'card' }, h('h2', {}, '15 moves'), h('p', {}, 'Orange shows the muscles doing the work.'), kitPicker(),
       h('div', { class: 'seg', role: 'group', 'aria-label': 'Session' }, P.sessions.map((s, i) => h('button', { type: 'button', id: `ses-${i}`, 'aria-pressed': String(state.session === i), onclick: () => { state.session = i; render(); } }, s.name)))),
     P.sessions[state.session].moves.map(moveCard)];
 
@@ -395,20 +402,20 @@
     if (s.t === 'warm') {
       body = [title('Warm up'), h('p', { class: 'muted' }, 'About 4 minutes. Cold muscles get cranky.'), h('div', { class: 'pic' }, window.PREP_FIGURE.make('engine')), h('ol', { class: 'list' }, P.warmup.map((x) => h('li', {}, x))), btn("I'm warm", next, { class: 'btn main' })];
     } else if (s.t === 'rest') {
-      const up = live.list[to + 1], m = P.moves[up.id], isNew = up.id !== s.id;
+      const up = live.list[to + 1], m = move(up.id), isNew = up.id !== s.id;
       const clock = h('p', { class: `big${s.easy ? ' easy' : ''}` }, String(s.secs));
       const over = () => { if (state.sarge && !s.easy && !isNew && up.s === 2 && up.n % 2 === 0) sound.say('rest'); next(); };
       body = [title(s.easy ? 'Go easy' : 'Rest'), h('div', { class: 'pic rest' }, clock), h('p', {}, s.easy ? 'Keep moving gently. ' : '', `Next: ${m.name}, ${m.rounds ? 'round' : 'set'} ${up.s} of ${up.sets}.`), btn(s.easy ? 'Go hard now' : 'Skip rest', next, { class: 'btn main' })];
       setTimeout(() => count_(s.secs, clock, over));
     } else {
-      const m = P.moves[s.id];
+      const m = move(s.id);
       const clock = m.timed && h('p', { class: 'big' }, String(s.amount));
       const start = () => { action.hidden = true; count_(s.amount, clock, next); };
       const action = m.timed ? btn('Start timer', start, { class: 'btn main' }) : btn('Set done', next, { class: 'btn main' });
       body = [title(m.name), h('p', { class: 'dose' }, `${m.rounds ? 'Round' : 'Set'} ${s.s} of ${s.sets}: ${s.amount}${m.timed ? ' seconds' : ''}${s.side ? `, ${s.side.toLowerCase()}` : m.each ? ' each side' : ' reps'}`.replace('seconds reps', 'seconds')),
-        h('div', { class: 'pic' }, window.PREP_FIGURE.make(s.id, state.kit)), clock,
-        h('ul', { class: 'list' }, m.how.map((x) => h('li', {}, x))), h('p', { class: 'muted' }, `${m.kit[state.kit]} Easier: ${m.easier}`), action];
-      if (s.first && state.sarge) sound.say(s.id); else if (sound.playing !== 'rest') sound.hush();
+        h('div', { class: 'pic' }, picture(m)), clock,
+        h('ul', { class: 'list' }, m.how.map((x) => h('li', {}, x))), h('p', { class: 'muted' }, `${m.note}${m.alt ? ` Or: ${m.alt}` : ''} Easier: ${m.easier}`), action];
+      if (s.first && state.sarge) sound.say(m.clip); else if (sound.playing !== 'rest') sound.hush();
       if (m.rounds && s.s > 1) setTimeout(start);
     }
     show(body, h('div', { class: 'pips', role: 'img', 'aria-label': `Move ${Math.max(1, n + 1)} of ${total}` }, P.sessions[live.i].moves.map((_, k) => { const cur = s.t === 'rest' ? P.sessions[live.i].moves.indexOf(s.id) : n; return h('i', { class: k <= cur ? 'on' : '' }); })), to);
@@ -479,7 +486,7 @@
 
   function countdown() {
     const n = daysTo(day(...P.firstChair));
-    document.getElementById('countdown').replaceChildren(...(n > 0 ? [h('strong', {}, `${n} ${n === 1 ? 'day' : 'days'}`), ' until the first chairlift. 3 sessions a week, 15 to 30 minutes each.'] : ['Go ride. You earned it.']));
+    document.getElementById('countdown').replaceChildren(...(n > 0 ? [h('strong', {}, `${n} ${n === 1 ? 'day' : 'days'}`), ' until the first chairlift. 3 sessions a week, 15 to 35 minutes each.'] : ['Go ride. You earned it.']));
   }
 
   // ---------- Usage stats ----------
