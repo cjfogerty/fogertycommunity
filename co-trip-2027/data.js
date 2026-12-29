@@ -17,6 +17,8 @@ window.TRIP = {
     keystone: { label: 'Keystone', advance: 210, link: 'https://www.keystoneresort.com/plan-your-trip/lift-access/tickets.aspx' },
     vail: { label: 'Vail', advance: 210, link: 'https://www.vail.com/plan-your-trip/lift-access/tickets.aspx' },
     copper: { label: 'Copper', advance: 180, link: 'https://www.coppercolorado.com/tickets-passes/lift-tickets/tickets/' },
+    // Friday only. Its ticket price isn't known yet, so it is listed as not counted.
+    night: { label: 'Keystone at night, if there\'s time', place: 'keystone', advance: null, friday: true, link: 'https://www.keystoneresort.com/the-mountain/about-the-mountain/night-skiing-and-riding.aspx' },
     none: { label: 'Not skiing' },
   },
 
@@ -31,63 +33,61 @@ window.TRIP = {
     christy: { label: 'Christy / Charter Sports', perDay: 28, link: 'https://christysports.com/store-locations/frisco.html' },
     amr: { label: 'Mountain Sports / Epic Mountain Rentals', perDay: 30, link: 'https://www.mountainsportsoutlet.com/collections/winter-rentals' },
     resort: { label: 'Resort base shop', perDay: 60, link: 'https://www.coppercolorado.com/lessons-rentals/rentals/' },
+    fly: { label: 'Fly with my own gear', flat: 90, link: 'https://www.united.com/en/us/fly/travel/baggage/sports-equipment.html' },
     own: { label: 'My own gear, no rental', perDay: 0 },
   },
 
-  items: { board: 'Snowboard', boots: 'Boots', helmet: 'Helmet', goggles: 'Goggles', accessories: 'Winter accessories' },
+  items: { board: 'Snowboard', boots: 'Boots', bag: 'Snowboard bag', helmet: 'Helmet', goggles: 'Goggles', accessories: 'Winter accessories' },
   itemChoices: ['Own', 'Rent', 'Buy'],
 
-  lodging: {
-    frisco: { label: 'Condo in Frisco or Dillon', cost: 600 },
-    silverthorne: { label: 'Place in Silverthorne', cost: 550 },
-    budget: { label: 'Budget shared rental', cost: 450 },
-    resort: { label: 'Resort village', cost: 900 },
-  },
+  // Booked for everyone. This page is public, so keep the name and address of the place out of it.
+  lodging: { place: 'West Vail, right off I-70', cost: 0, checkout: '10 AM' },
 
   transport: {
     rental: { label: 'Share a rental car' },
     shuttle: { label: 'Airport shuttle, then the free bus' },
   },
 
-  // Routing results from OSRM (OpenStreetMap roads), 2026-12-28: [miles, minutes] on clear roads.
+  // Routing results from OSRM (OpenStreetMap roads), 2026-12-29: [miles, minutes] on clear roads. base = West Vail.
   drives: {
-    'den>keystone': [98.07, 127.4], 'keystone>base': [12.51, 21.4],
-    'base>vail': [26.64, 33.5], 'vail>base': [27.93, 34.6],
-    'base>copper': [7.78, 13.5], 'copper>base': [9.22, 14.2],
-    'base>den': [95.08, 120.2],
+    'den>keystone': [99.18, 129.4], 'den>copper': [102.32, 129.9], 'den>vail': [120.98, 149.5], 'den>base': [122.84, 150.1],
+    'base>keystone': [41.11, 53.1], 'keystone>base': [40.66, 51.4],
+    'base>vail': [3.58, 5.8], 'vail>base': [3.18, 4.8],
+    'base>copper': [23.81, 30.4], 'copper>base': [23.46, 28.5],
+    'base>den': [122.91, 151.4],
   },
 
-  // Suggested stops. drive = minutes for Frisco to the stop, then the stop to the airport.
+  // Suggested stops. drive = minutes from West Vail to the stop, then the stop to the airport.
   stops: [
-    { id: 'odell-sloans', title: "Odell Brewing, Sloan's Lake", day: 'mon', place: "1625 Perry St, Denver, CO 80204", at: [39.7424, -105.0397], drive: [88.1, 38.3], monday: 'Opens at 11 AM on Mondays.', link: 'https://www.odellbrewing.com/locations/sloans-lake-brewhouse/' },
-    { id: 'odell-fivepoints', title: 'Odell Brewing, Five Points', day: 'any', place: '2945 Larimer St, Denver, CO 80205', at: [39.7604, -104.9836], drive: [94.4, 33.1], monday: 'Opens at 2 PM on Mondays, too late before the flight.', link: 'https://www.odellbrewing.com/locations/fivepoints/' },
-    { id: 'odell-fortcollins', title: 'Odell Brewing, Fort Collins', day: 'mon', place: '800 E Lincoln Ave, Fort Collins, CO 80524', at: [40.5895, -105.0633], drive: [156.2, 79.1], monday: 'Opens at noon on Mondays. Adds nearly 2 hours of driving.', link: 'https://www.odellbrewing.com/locations/fort-collins' },
+    { id: 'odell-sloans', title: "Odell Brewing, Sloan's Lake", day: 'mon', place: "1625 Perry St, Denver, CO 80204", at: [39.7424, -105.0397], drive: [119.6, 38.0], monday: 'Opens at 11 AM on Mondays.', link: 'https://www.odellbrewing.com/locations/sloans-lake-brewhouse/' },
+    { id: 'odell-fivepoints', title: 'Odell Brewing, Five Points', day: 'any', place: '2945 Larimer St, Denver, CO 80205', at: [39.7604, -104.9836], drive: [126.0, 33.4], monday: 'Opens at 2 PM on Mondays, too late before the flight.', link: 'https://www.odellbrewing.com/locations/fivepoints/' },
+    { id: 'odell-fortcollins', title: 'Odell Brewing, Fort Collins', day: 'mon', place: '800 E Lincoln Ave, Fort Collins, CO 80524', at: [40.5895, -105.0633], drive: [186.3, 76.6], monday: 'Opens at noon on Mondays. Adds nearly 2 hours of driving.', link: 'https://www.odellbrewing.com/locations/fort-collins' },
   ],
 
   places: {
     den: { label: 'Denver airport', query: 'Denver International Airport', at: [39.8494, -104.6738] },
-    base: { label: 'Frisco', query: 'Frisco, CO', at: [39.5744, -106.0975] },
+    base: { label: 'West Vail', query: 'West Vail, CO', at: [39.6295, -106.4185] },
     keystone: { label: 'Keystone', query: 'Keystone River Run Village, Keystone, CO', at: [39.6051, -105.9414] },
     vail: { label: 'Vail', query: 'Vail Village Parking Garage, Vail, CO', at: [39.6419, -106.3722] },
     copper: { label: 'Copper', query: 'Copper Mountain Resort, CO', at: [39.5014, -106.1561] },
   },
 
   // Points along the highways, only to give the map lines a sensible shape.
-  shapes: {
-    'den>base': [[39.774, -104.846], [39.78, -104.99], [39.784, -105.11], [39.706, -105.27], [39.742, -105.52], [39.706, -105.7], [39.679, -105.91], [39.63, -106.07]],
-    'den>keystone': [[39.774, -104.846], [39.78, -104.99], [39.784, -105.11], [39.706, -105.27], [39.742, -105.52], [39.706, -105.7], [39.679, -105.91], [39.63, -106.07], [39.627, -106.04]],
-    'base>keystone': [[39.6, -106.08], [39.627, -106.04]],
-    'base>vail': [[39.503, -106.15], [39.53, -106.217], [39.61, -106.28]],
-    'base>copper': [[39.54, -106.14]],
-  },
+  shapes: (() => {
+    const toFrisco = [[39.774, -104.846], [39.78, -104.99], [39.784, -105.11], [39.706, -105.27], [39.742, -105.52], [39.706, -105.7], [39.679, -105.91], [39.63, -106.07]];
+    const toCopper = [...toFrisco, [39.5744, -106.0975], [39.54, -106.14]];
+    const overThePass = [[39.503, -106.15], [39.53, -106.217], [39.61, -106.28]];
+    const westward = [...overThePass, [39.6419, -106.3722]];
+    return {
+      'den>keystone': [...toFrisco, [39.627, -106.04]], 'den>copper': toCopper, 'den>vail': [...toCopper, ...overThePass], 'den>base': [...toCopper, ...westward],
+      'keystone>base': [[39.627, -106.04], [39.6, -106.08], [39.5744, -106.0975], [39.54, -106.14], ...westward],
+      'copper>base': westward, 'vail>base': [],
+    };
+  })(),
 
-  lodgingLinks: ['Frisco', 'Dillon', 'Silverthorne'].flatMap((town) => [
-    [`Airbnb, ${town}`, `https://www.airbnb.com/s/${town}--CO--United-States/homes?checkin=2027-02-26&checkout=2027-03-01&adults=4`],
-    [`Vacasa, ${town}`, `https://www.vacasa.com/usa/Colorado/${town}?arrival=2027-02-26&departure=2027-03-01&adults=4`],
-  ]),
   transportLinks: [
     ['Airport shuttle', 'https://www.epicmountainexpress.com/'],
-    ['Free local bus', 'https://www.summitcountyco.gov/services/transit_summit_stage/index.php'],
+    ['Free Vail town bus', 'https://www.vail.gov/government/departments/transportation-services/bus-information'],
     ['Road conditions', 'https://www.cotrip.org'],
   ],
   // Tasks in the group's ClickUp list. Only members of the workspace can open them.
