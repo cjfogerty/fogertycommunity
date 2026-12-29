@@ -20,7 +20,7 @@
     sun: (v) => (v === 'night' ? undefined : pick(T.mountains)(v)),
     ticket: pick(T.tickets), ticketCost: amount,
     car: pick(T.cars), carCost: amount,
-    brewery: pick(T.breweries),
+    brewery: pick(T.breweries), pickup: pick(T.pickups), gearDeal: (v) => (v === null ? null : dollars(v) === null ? undefined : Math.min(60, dollars(v))),
     groceries: (v) => (typeof v === 'string' ? text(v, 600) : undefined),
     ...Object.fromEntries(T.meals.map((m) => [`meal-${m.id}`, (v) => (v === '' || (pick(T.mealChoices)(v) && T.mealChoices[v][m.kind] !== undefined) ? v : undefined)])),
   };
@@ -97,7 +97,7 @@
   // The one group plan, worked out from everyone's entries.
   function trip() {
     const g = { by: {} };
-    const start = { fri: 'night', sat: 'vail', sun: 'copper', ticket: 'advance', ticketCost: null, car: '', carCost: null, brewery: '', groceries: '' };
+    const start = { fri: 'night', sat: 'vail', sun: 'copper', ticket: 'advance', ticketCost: null, car: '', carCost: null, brewery: '', pickup: '', gearDeal: null, groceries: '' };
     for (const key of Object.keys(GROUP)) {
       const s = shared(key);
       if (s) { g[key] = s.v; g.by[key] = s.by; } else g[key] = start[key] ?? (key in start ? null : '');
@@ -105,6 +105,8 @@
     // The night session replaced the full Friday that every earlier plan started with.
     for (const key of ['fri', 'sat', 'sun', 'ticket']) if (!g.by[key]) g[key] = earlier((p) => (key === 'fri' && p.fri === 'keystone' ? 'night' : GROUP[key](p[key]))) || g[key];
     if (!g.by.brewery) g.brewery = earlier((p) => ((p.stops || []).find((s) => s.day === 'mon' && has(T.breweries, s.id)) || {}).id) || '';
+
+    if (!g.by.pickup) g.pickup = earlier((p) => (has(T.pickups, p.gear) ? p.gear : undefined)) || '';
 
     const stops = new Map();
     for (const p of people()) for (const s of state.plans[p].stops || []) if (!T.oldStops.includes(s.id)) stops.set(s.id, s);
@@ -127,11 +129,7 @@
   // ---------- Costs ----------
   // Each line is [label, dollars per person]. null means nobody has a number for it yet.
   function groupCosts(g) {
-    const ski = skiDays(g);
-    const ticket = T.tickets[g.ticket];
-    // The window price is for full days, so it doesn't apply to the night session.
-    const price = (d) => (ticket.perDay === undefined || (ticket.perDay && T.mountains[g[d]].friday) ? T.mountains[g[d]].advance : ticket.perDay);
-    const lines = [['Lift tickets', g.ticketCost ?? ski.reduce((sum, d) => sum + price(d), 0)], ['Lodging', T.lodging.cost]];
+    const lines = [['Lift tickets', g.ticketCost ?? ticketPrice(g)], ['Lodging', T.lodging.cost]];
     const car = carTotal(g);
     lines.push(['Car, split four ways', car === null ? null : car / T.people.length]);
     const extras = T.carExtras.gas + T.carExtras.parking;
@@ -144,19 +142,43 @@
     }
     return lines;
   }
-  function carTotal(g) {
-    if (g.carCost !== null) return g.carCost;
-    return g.car && T.cars[g.car].perDay ? T.cars[g.car].perDay * T.rentalDays : null;
+  function ticketPrice(g) {
+    const ticket = T.tickets[g.ticket];
+    // The window price is for full days, so it doesn't apply to the night session.
+    return skiDays(g).reduce((sum, d) => sum + (ticket.perDay === undefined || (ticket.perDay && T.mountains[g[d]].friday) ? T.mountains[g[d]].advance : ticket.perDay), 0);
   }
+  const carPrice = (g) => (g.car && T.cars[g.car].perDay ? T.cars[g.car].perDay * T.rentalDays : null);
+  const carTotal = (g) => g.carCost ?? carPrice(g);
   const mealCost = (g, m) => (g[`meal-${m.id}`] ? T.mealChoices[g[`meal-${m.id}`]][m.kind] : null);
 
   function gearCost(plan, g) {
     if (!plan) return null;
-    const shop = T.gear[plan.gear];
-    const base = plan.gearCost ?? (shop ? shop.flat ?? shop.perDay * skiDays(g).length : null);
-    const extras = Object.keys(T.items).filter((k) => has(plan.itemCosts, k) && ['Rent', 'Buy'].includes(plan.items[k])).map((k) => plan.itemCosts[k]);
+    const base = plan.gearCost ?? shopPrice(plan, g);
+    const extras = Object.keys(T.items).map((k) => itemCost(plan, g, k)).filter((c) => c !== null);
     return base === null && !extras.length ? null : (base || 0) + extras.reduce((sum, c) => sum + c, 0);
   }
+
+  // Typical rent for this many days, less any discount the group was given.
+  const rentFor = (perDay, g) => Math.round(perDay * skiDays(g).length * (1 - (g.gearDeal || 0) / 100));
+  const rents = (plan, k) => !['Own', 'Buy'].includes(plan.items[k]);
+  const isRental = (plan) => Boolean(T.gear[plan.gear] && T.gear[plan.gear].perDay);
+
+  // What the chosen shop usually costs. Its daily price covers a board and boots, so someone with their own board pays for boots alone.
+  function shopPrice(plan, g) {
+    const shop = T.gear[plan.gear];
+    if (!shop) return null;
+    if (!shop.perDay) return shop.flat ?? 0;
+    return rents(plan, 'board') ? rentFor(shop.perDay, g) : rents(plan, 'boots') ? rentFor(T.items.boots.rent, g) : 0;
+  }
+
+  // Boards and boots are rented as a set, so neither is counted twice.
+  const included = (plan, k) => plan.items[k] === 'Rent' && ((k === 'board' && isRental(plan)) || (k === 'boots' && (isRental(plan) || plan.items.board === 'Rent')));
+  function itemPrice(plan, g, k) {
+    if (included(plan, k)) return 0;
+    if (plan.items[k] === 'Buy') return T.items[k].buy;
+    return plan.items[k] === 'Rent' && T.items[k].rent ? rentFor(T.items[k].rent, g) : null;
+  }
+  const itemCost = (plan, g, k) => (!['Rent', 'Buy'].includes(plan.items[k]) ? null : has(plan.itemCosts, k) ? plan.itemCosts[k] : itemPrice(plan, g, k));
 
   function costs(person, g) {
     const lines = [...groupCosts(g), ['Gear', gearCost(state.plans[person], g)]];
@@ -172,7 +194,11 @@
   function drives(g, day) {
     if (day === 'mon') return [leg('base', 'den')];
     const hill = T.mountains[g[day]].place || g[day];
-    if (day === 'fri') return hill === 'none' ? [leg('den', 'base')] : [leg('den', hill), leg(hill, 'base')];
+    if (day === 'fri') {
+      const shop = g.pickup && T.pickups[g.pickup].at;
+      const route = ['den', ...(shop ? [shop] : []), ...(hill === 'none' ? [] : [hill]), 'base'];
+      return route.slice(1).map((to, i) => [route[i], to]).filter(([from, to]) => from !== to).map(([from, to]) => leg(from, to));
+    }
     if (hill === 'none') return [];
     return [leg('base', hill), leg(hill, 'base')];
   }
@@ -185,6 +211,36 @@
     const h = Math.floor(min / 60);
     return `${((h + 11) % 12) + 1}:${String(min % 60).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
   };
+
+  // Friday from landing to the first run: each step with its time, and how long is left to ride.
+  function friday(g) {
+    const f = T.friday;
+    const hill = T.mountains[g.fri];
+    const stop = T.pickups[g.pickup] || T.pickups.none;
+    const legs = drives(g, 'fri');
+    if (g.fri !== 'none') legs.pop(); // The drive back to the condo comes after riding.
+    const steps = [];
+    let now = f.landing;
+    const add = (minutes, label) => { now += minutes; steps.push([clock(Math.round(now / 5) * 5), label]); };
+    add(0, "Casey's flight lands");
+    add(f.airport, 'Leave the airport with bags and the car');
+    const lunch = g['meal-fri-l'] === 'out' ? f.lunch : 0;
+    let slack = lunch + f.snow;
+    legs.forEach((l) => {
+      const atShop = stop.at === l.to;
+      add(l.minutes + slack, `Reach ${T.places[l.to].label}`);
+      slack = 0;
+      if (atShop) add(f.pickup, `Leave ${stop.label.split(',')[0]} with the gear`);
+    });
+    if (g.pickup === 'other') { steps.pop(); add(stop.detour + f.pickup, `Reach ${T.places[legs[legs.length - 1].to].label}, after picking up gear on the way`); }
+    if (g.pickup === 'resort') add(f.pickup, 'Gear picked up');
+    const left = g.fri === 'none' ? null : Math.max(0, (hill.closes || 16 * 60) - Math.max(now, hill.opens || 9 * 60));
+    const allows = [`${f.airport} minutes for bags and the car`, ...(lunch ? [`${lunch} for lunch`] : []), ...(g.pickup && g.pickup !== 'none' ? [`${f.pickup} to get the gear`] : []), `${f.snow} for snow or traffic`];
+    return { steps, left, allows: `Allows ${allows.slice(0, -1).join(', ')} and ${allows[allows.length - 1]}.` };
+  }
+
+  // "3 hr of riding", or that there is none.
+  const riding = (left) => (left < 5 ? 'no time to ride' : `${duration(left)} of riding`);
 
   function leaveBy(plan) {
     const stops = plan.stops.filter((s) => s.day === 'mon');
@@ -352,8 +408,10 @@
   const names = (obj) => Object.fromEntries(Object.entries(obj).map(([k, o]) => [k, o.label]));
   const madeBy = (g, key) => g.by[key] && h('p', { class: 'by' }, `Picked by ${g.by[key]}`);
   const groupSelect = (g, key, label, options, opts = {}) => select(`g-${key}`, label, g[key], options, (v) => setGroup(key, v), { disabled: !state.me, after: madeBy(g, key), ...opts });
-  const costInput = (id, label, value, onchange, disabled) => h('div', {}, h('label', { for: id }, label),
-    h('input', { id, type: 'number', min: 0, max: 5000, inputmode: 'numeric', disabled, value: value ?? '', onchange: (e) => onchange(dollars(e.target.value)) }));
+  // Filled in with the typical price until someone types their own. An empty box goes back to the typical price.
+  const costInput = (id, label, value, typical, onchange, disabled) => h('div', {}, h('label', { for: id }, label),
+    h('input', { id, type: 'number', min: 0, max: 5000, inputmode: 'numeric', disabled, value: value ?? typical ?? '', onchange: (e) => { const v = dollars(e.target.value); onchange(v === typical ? null : v); } }),
+    (value !== null || typical !== null) && h('p', { class: 'by' }, value === null ? 'Typical price' : typical === null ? 'Your price' : `Your price. Clear it for the typical ${money(typical)}.`));
   const placeLink = (name) => [name, `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, West Vail, CO`)}`];
 
   // ---------- Our trip ----------
@@ -372,15 +430,18 @@
       spot('ski', card('Mountains and lift tickets',
         h('div', { class: 'grid' }, T.days.filter((d) => d.ski).map((d) => groupSelect(g, d.id, d.label, hills(d.id))),
           groupSelect(g, 'ticket', 'Lift tickets for all of us', names(T.tickets)),
-          costInput('g-ticketCost', 'Real price each for all days, once you have it ($)', g.ticketCost, (v) => setGroup('ticketCost', v), ro)),
+          costInput('g-ticketCost', 'Price each for all days ($)', g.ticketCost, ticketPrice(g), (v) => setGroup('ticketCost', v), ro)),
+        h('p', {}, h('strong', {}, 'Buy Vail and Keystone tickets by Jan 29. '), 'Vail Resorts takes up to 30% off the window price when you buy at least four weeks ahead.'),
+        h('p', { class: 'muted' }, "There's no posted group rate for four people: Copper's starts at 20 (smaller groups can call 970-968-2882). If someone riding with you has an Epic Pass, they can buy the rest of you tickets at half the window price for Vail and Keystone."),
         h('p', { class: 'muted' }, "Ticket prices are high-end estimates, not prices for our dates. Vail runs about $209 to $259 online, but up to $374 at the window, so buy ahead. Copper lists $279, plus $5 for a new card, and its online price needs at least a day's notice."),
         h('p', { class: 'muted' }, 'Epic Day Passes and Ikon Session Passes are off sale for this season.'),
         g.fri === 'night' && h('p', { class: 'muted' }, 'Night skiing is listed for Fridays from January through March, 4 to 7 PM from River Run, with the last gondola down at 6:30. Tickets were about $155 on Dec 28 and can sell out. Check with Keystone before you buy.'),
         used.length > 0 && links(used.map((m) => [m === 'night' ? 'Keystone night skiing' : `${T.mountains[m].label} tickets`, T.mountains[m].link])))),
+      fridayCard(g),
       spot('car', card('Rental car',
         h('div', { class: 'grid' },
           groupSelect(g, 'car', 'What to rent', Object.fromEntries(Object.entries(T.cars).map(([k, c]) => [k, c.perDay ? `${c.label}, about ${money(c.perDay * T.rentalDays)} total` : c.label])), { empty: 'Not decided' }),
-          costInput('g-carCost', 'Real quote for the whole group ($)', g.carCost, (v) => setGroup('carCost', v), ro)),
+          costInput('g-carCost', 'Price for the whole group ($)', g.carCost, carPrice(g), (v) => setGroup('carCost', v), ro)),
         g.car && T.cars[g.car].note && h('p', {}, T.cars[g.car].note),
         h('p', { class: 'muted' }, `Rough estimates for ${T.rentalDays} rental days from Denver airport, with taxes and fees. They come from dates around New Year, so get a real quote for Feb 26.`),
         h('p', { class: 'muted' }, `Gas (about ${money(T.carExtras.gas)}) and parking at the resort (about ${money(T.carExtras.parking)}) are counted separately. Parking may be free if the stay was booked by an owner. For Vail, take the free bus: the garages there can cost up to $50 a day.`),
@@ -390,6 +451,20 @@
       spot('stops', stopsCard(g, ro)),
       spot('drives', drivesCard(g)),
     ];
+  }
+  function fridayCard(g) {
+    const f = friday(g);
+    const stop = T.pickups[g.pickup];
+    const without = friday({ ...g, pickup: 'none' }).left;
+    const hill = g.fri === 'night' ? 'Keystone night riding' : T.mountains[g.fri].label;
+    const options = Object.fromEntries(Object.entries(T.pickups).map(([k, s]) => [k, g.fri === 'none' ? s.label : `${s.label} (${friday({ ...g, pickup: k }).left < 5 ? 'no time' : duration(friday({ ...g, pickup: k }).left)})`]));
+    return card('Friday: gear pickup and first runs',
+      groupSelect(g, 'pickup', g.fri === 'none' ? 'Where we pick up rental gear' : 'Where we pick up rental gear (and time left to ride)', options, { empty: 'Not decided', after: madeBy(g, 'pickup') || (g.pickup && h('p', { class: 'by' }, 'From the shops picked under Gear')) }),
+      g.fri !== 'none' && h('p', {}, h('strong', {}, `${hill}: ${f.left < 5 ? 'no time left to ride.' : `about ${riding(f.left)}.`}`), without - f.left >= 5 && ` The gear stop costs about ${duration(without - f.left)} of it.`),
+      h('ul', { class: 'lines' }, f.steps.map(([at, label]) => h('li', {}, h('span', {}, label), h('span', { class: 'time' }, at)))),
+      h('p', { class: 'muted' }, `${f.allows} Drive times to the shops are estimates.`),
+      stop && stop.address && [h('p', { class: 'muted' }, stop.hours), links([['Directions', mapsUrl(T.places.den.query, stop.address)]])],
+      stop && stop.address && stop.at !== 'base' && h('p', { class: 'muted' }, 'You pass this shop again on Monday. Ask if you can return the gear then without paying for another day.'));
   }
   const costLine = ([label, v]) => h('li', {}, h('span', {}, label), h('span', { class: v === null ? 'differs' : '' }, v === null ? 'Not counted yet' : money(v)));
 
@@ -440,6 +515,12 @@
       link('Live traffic', mapsUrl(T.places[l.from].query, T.places[l.to].query))));
     for (const s of plan.stops.filter((x) => x.day === day)) {
       out.push(h('p', {}, `Stop: ${s.title}. `, s.place && link('Directions', mapsUrl(T.places.base.query, s.place))));
+    }
+    if (day === 'fri') {
+      const stop = T.pickups[plan.pickup];
+      const left = friday(plan).left;
+      if (stop && plan.pickup !== 'none') out.push(h('p', {}, `Gear pickup: ${stop.label}. `, stop.address && link('Directions', mapsUrl(T.places.den.query, stop.address))));
+      if (left !== null) out.push(h('p', {}, h('strong', {}, `${left < 5 ? 'No time left to ride' : `About ${riding(left)}`} on Friday.`)));
     }
     if (day === 'mon') {
       const l = leaveBy(plan);
@@ -543,7 +624,7 @@
         const items = plan ? Object.keys(T.items).filter((k) => plan.items[k]) : [];
         return h('div', { class: 'day' }, h('div', { class: 'head' }, h('h3', {}, p), h('span', { class: cost === null ? 'muted' : '' }, cost === null ? 'No price yet' : money(cost))),
           plan && plan.gear && h('p', {}, T.gear[plan.gear].label),
-          items.length > 0 && h('p', { class: 'muted' }, items.map((k) => `${T.items[k]}: ${plan.items[k].toLowerCase()}${has(plan.itemCosts, k) && plan.items[k] !== 'Own' ? ` (${money(plan.itemCosts[k])})` : ''}`).join(', ')),
+          items.length > 0 && h('p', { class: 'muted' }, items.map((k) => `${T.items[k].label}: ${plan.items[k].toLowerCase()}${itemCost(plan, g, k) ? ` (${money(itemCost(plan, g, k))})` : ''}`).join(', ')),
           (!plan || (!plan.gear && !items.length)) && h('p', { class: 'muted' }, 'Nothing picked yet.'));
       }))];
   }
@@ -553,17 +634,37 @@
     const shop = T.gear[plan.gear];
     const cost = gearCost(plan, g);
     const days = skiDays(g).length;
+    const all = (choices, gear) => change((p) => { p.gear = gear; p.gearCost = null; p.items = { ...choices }; p.itemCosts = {}; });
+    const rentShop = isRental(plan) ? plan.gear : has(T.gear, g.pickup) ? g.pickup : 'bluevalley';
+    const elsewhere = isRental(plan) && g.pickup !== plan.gear;
     return [spot('gear', card('My gear',
       h('div', { class: 'total' }, h('strong', {}, cost === null ? 'No price yet' : money(cost)), h('span', { class: 'muted' }, `for ${days} ${days === 1 ? 'day' : 'days'} on the mountain`)),
+      h('p', { class: 'muted' }, 'Start with one of these, then change anything you like. Typical prices fill in for you.'),
+      h('div', { class: 'row' },
+        h('button', { type: 'button', class: 'quiet', onclick: () => all({ board: 'Rent', boots: 'Rent', helmet: 'Rent', goggles: 'Buy', clothes: 'Rent', accessories: 'Buy' }, rentShop) }, 'I need everything'),
+        h('button', { type: 'button', class: 'quiet', onclick: () => all({ board: 'Rent', boots: 'Rent', helmet: 'Rent', goggles: 'Own', clothes: 'Own', accessories: 'Own' }, rentShop) }, 'Just board, boots, helmet'),
+        h('button', { type: 'button', class: 'quiet', onclick: () => all(Object.fromEntries(Object.keys(T.items).map((k) => [k, 'Own'])), 'fly') }, 'I have it all')),
       h('div', { class: 'grid' },
-        select('f-gear', 'Rent or bring my own', plan.gear, Object.fromEntries(Object.entries(T.gear).map(([k, o]) => [k, o.perDay ? `${o.label}, about ${money(o.perDay)} a day` : o.flat ? `${o.label}, about ${money(o.flat)} round trip` : o.label])), (v) => change((p) => { p.gear = v; }), { empty: 'Not decided' }),
-        costInput('f-gearCost', 'Real price for that, once I have it ($)', plan.gearCost, (v) => change((p) => { p.gearCost = v; }))),
+        select('f-gear', 'Rent or bring my own', plan.gear, Object.fromEntries(Object.entries(T.gear).map(([k, o]) => [k, o.perDay ? `${o.label}, about ${money(o.perDay)} a day` : o.flat ? `${o.label}, about ${money(o.flat)} round trip` : o.label])), (v) => change((p) => { p.gear = v; p.gearCost = null; }), { empty: 'Not decided' }),
+        shop && costInput('f-gearCost', isRental(plan) ? 'Board and boots rental ($)' : 'Price ($)', plan.gearCost, shopPrice(plan, g), (v) => change((p) => { p.gearCost = v; }))),
       shop && shop.links && links(shop.links),
+      elsewhere && h('div', {}, h('p', {}, g.pickup && g.pickup !== 'none' ? `The group picks up gear at ${T.pickups[g.pickup].label} on Friday, not at your shop.` : "Your shop isn't in Friday's plan yet."),
+        h('button', { type: 'button', class: 'quiet', onclick: () => setGroup('pickup', plan.gear) }, "Make my shop Friday's stop")),
       plan.gear === 'fly' && h('p', { class: 'muted' }, "Based on United's $45 first checked bag each way, paid online ahead of time. A snowboard bag and a boot bag usually count as one. Check United's weight limits, and note that other airlines differ."),
-      h('p', { class: 'muted' }, 'Add a price below only for things the price above leaves out, such as goggles to buy.'),
-      Object.entries(T.items).map(([k, label]) => h('div', { class: 'item' },
-        select(`f-item-${k}`, label, plan.items[k] || '', Object.fromEntries(T.itemChoices.map((c) => [c, c])), (v) => change((p) => { if (v) p.items[k] = v; else delete p.items[k]; }), { empty: 'Not decided' }),
-        ['Rent', 'Buy'].includes(plan.items[k]) && costInput(`f-cost-${k}`, 'Price ($)', has(plan.itemCosts, k) ? plan.itemCosts[k] : null, (v) => change((p) => { if (v === null) delete p.itemCosts[k]; else p.itemCosts[k] = v; })))))),
+      Object.entries(T.items).map(([k, item]) => {
+        const mine = plan.items[k] || '';
+        const typical = itemPrice(plan, g, k);
+        return h('div', { class: 'item' },
+          select(`f-item-${k}`, item.label, mine, Object.fromEntries(T.itemChoices.filter((c) => c !== 'Rent' || item.rent || mine === 'Rent').map((c) => [c, c])), (v) => change((p) => { if (v) p.items[k] = v; else delete p.items[k]; delete p.itemCosts[k]; }), { empty: 'Not decided' }),
+          included(plan, k) && !has(plan.itemCosts, k) ? h('p', { class: 'muted' }, 'Included') : ['Rent', 'Buy'].includes(mine) && costInput(`f-cost-${k}`, 'Price ($)', has(plan.itemCosts, k) ? plan.itemCosts[k] : null, typical, (v) => change((p) => { if (v === null) delete p.itemCosts[k]; else p.itemCosts[k] = v; })));
+      }),
+      h('p', { class: 'muted' }, 'Typical prices are rough: Blue Valley online prices for helmets and clothes to rent, and mid-range beginner prices to buy. Shops here rarely rent goggles.'))),
+    card('Renting together',
+      h('p', {}, h('strong', {}, 'Book online ahead of time. '), 'That saves about 20 to 30% at these shops, and the typical prices already include it.'),
+      h('p', { class: 'muted' }, "There's no posted group rate for four people. Charter's 35% off needs 15. It can still help to call one shop, say you're booking four full setups, and ask."),
+      h('div', {}, h('label', { for: 'g-gearDeal' }, 'Extra group discount we got (%)'),
+        h('input', { id: 'g-gearDeal', type: 'number', min: 0, max: 60, inputmode: 'numeric', value: g.gearDeal ?? '', placeholder: '0', onchange: (e) => setGroup('gearDeal', dollars(e.target.value)) }),
+        h('p', { class: 'by' }, g.by.gearDeal ? `Set by ${g.by.gearDeal}. ` : '', "Lowers everyone's typical rental prices, but not prices you typed in."))),
     card('My notes', h('label', { for: 'f-notes' }, 'Anything the group should know'),
       h('textarea', { id: 'f-notes', rows: 3, maxlength: 600, value: plan.notes, oninput: (e) => change((p) => { p.notes = e.target.value; }, false) }))];
   }
@@ -576,6 +677,7 @@
     return [
       ...T.days.filter((d) => d.ski).map((d) => [d.label, T.mountains[g[d.id]].label]),
       ['Lift tickets', T.tickets[g.ticket].label],
+      ['Gear pickup', g.pickup ? T.pickups[g.pickup].label : null],
       ['Rental car', g.car ? T.cars[g.car].label : null],
       ['Meals', picked.length === T.meals.length ? how.join(', ') : null, picked.length ? `${T.meals.length - picked.length} still open` : undefined],
       ['Monday', g.brewery ? T.breweries[g.brewery].label : null],
@@ -598,7 +700,7 @@
     const g = trip();
     const list = decisions(g);
     const open = list.filter((d) => !d[1]).map((d) => d[0].toLowerCase());
-    const buy = people().map((p) => [p, Object.keys(T.items).filter((k) => state.plans[p].items[k] === 'Buy').map((k) => T.items[k].toLowerCase())]).filter((x) => x[1].length);
+    const buy = people().map((p) => [p, Object.keys(T.items).filter((k) => state.plans[p].items[k] === 'Buy').map((k) => T.items[k].label.toLowerCase())]).filter((x) => x[1].length);
     const notes = people().filter((p) => state.plans[p].notes.trim());
     return [
       h('section', { class: 'card' }, h('h2', {}, 'Trip summary'),
