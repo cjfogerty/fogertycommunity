@@ -64,9 +64,10 @@ window.PREP_FIGURE = (function () {
   const live = new Set();
   let running = false;
 
+  // ph-no-capture: recording every frame of these would slow phones down and use up their data.
   function make(name, kit = 'body') {
     const m = MOVES[name];
-    const svg = el('svg', { viewBox: name === 'ride' ? '30 8 150 156' : '4 -8 192 164', class: 'fig', 'aria-hidden': 'true' });
+    const svg = el('svg', { viewBox: name === 'ride' ? '30 8 150 156' : '4 -8 192 164', class: 'fig ph-no-capture', 'aria-hidden': 'true' });
     const world = name === 'ride' ? el('g', { transform: 'rotate(12 100 140)' }) : svg;
     if (world !== svg) svg.append(world);
     props(m.prop, world);
