@@ -134,6 +134,8 @@
     const lines = [['Lift tickets', g.ticketCost ?? ski.reduce((sum, d) => sum + price(d), 0)], ['Lodging', T.lodging.cost]];
     const car = carTotal(g);
     lines.push(['Car, split four ways', car === null ? null : car / T.people.length]);
+    const extras = T.carExtras.gas + T.carExtras.parking;
+    if (g.car && T.cars[g.car].perDay) lines.push(['Gas and parking, split four ways', extras / T.people.length]);
     const meals = T.meals.map((m) => mealCost(g, m));
     lines.push(['Food', meals.every((c) => c === null) ? null : meals.reduce((sum, c) => sum + (c || 0), 0)]);
     if (g.ideas.length) {
@@ -379,7 +381,8 @@
           groupSelect(g, 'car', 'What to rent', Object.fromEntries(Object.entries(T.cars).map(([k, c]) => [k, c.perDay ? `${c.label}, about ${money(c.perDay * T.rentalDays)} total` : c.label])), { empty: 'Not decided' }),
           costInput('g-carCost', 'Real quote for the whole group ($)', g.carCost, (v) => setGroup('carCost', v), ro)),
         g.car && T.cars[g.car].note && h('p', {}, T.cars[g.car].note),
-        h('p', { class: 'muted' }, `Estimates use average advertised rates at Denver airport for ${T.rentalDays} rental days, before taxes, fees, gas and parking. A ski weekend can cost more, so get a real quote.`),
+        h('p', { class: 'muted' }, `Rough estimates for ${T.rentalDays} rental days from Denver airport, with taxes and fees. They come from dates around New Year, so get a real quote for Feb 26.`),
+        h('p', { class: 'muted' }, `Gas (about ${money(T.carExtras.gas)}) and parking at the resort (about ${money(T.carExtras.parking)}) are counted separately. Parking may be free if the stay was booked by an owner. For Vail, take the free bus: the garages there can cost up to $50 a day.`),
         h('p', { class: 'muted' }, "On this stretch of I-70, Colorado requires winter, all-weather or M+S tires with 3/16 inch of tread, or chains, from September through May. Ask the rental company if the car meets the traction law."),
         links(T.carLinks))),
       mealsCard(g, ro),
@@ -404,7 +407,7 @@
         Object.fromEntries(Object.entries(T.mealChoices).filter(([, c]) => c[m.kind] !== undefined).map(([k, c]) => [k, c[m.kind] ? `${c.label}, ${money(c[m.kind])}` : c.label])),
         (v) => setGroup(`meal-${m.id}`, v), { empty: 'Not decided', disabled: ro }))),
       h('p', {}, open === T.meals.length ? 'Nothing picked yet.' : `About ${money(total)} each${open ? `, with ${open} ${open === 1 ? 'meal' : 'meals'} still open` : ''}.`),
-      h('p', { class: 'muted' }, "Rough guesses per person, without drinks. The resort's photos show kitchens in the villas, but check that yours has one before planning to cook."),
+      h('p', { class: 'muted' }, "Rough guesses per person, with tax and tip but without drinks. A Vail travel guide says every villa here has a full kitchen."),
       h('div', {}, h('label', { for: 'g-groceries' }, 'Shared grocery list'),
         h('textarea', { id: 'g-groceries', class: 'note', rows: 3, maxlength: 600, disabled: ro, value: g.groceries, placeholder: 'Eggs, coffee, sandwich stuff…', oninput: (e) => setGroup('groceries', e.target.value, false) }), g.by.groceries && h('p', { class: 'by' }, `Last changed by ${g.by.groceries}`)),
       h('h3', {}, 'Groceries in West Vail'), links(T.groceryStores.map(placeLink)),
