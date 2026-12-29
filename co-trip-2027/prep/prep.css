@@ -69,7 +69,8 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--acc
 .session.did h3 { color: var(--good); }
 .quiet[aria-pressed="true"] { background: var(--good); border-color: var(--good); color: var(--good-ink); }
 
-.fig { display: block; width: 100%; height: auto; }
+.private > * + * { margin-top: 0.75rem; }
+.fig { pointer-events: none; display: block; width: 100%; height: auto; }
 .fig-limb { fill: none; stroke: #cbd5e1; stroke-width: 8.5; stroke-linecap: round; stroke-linejoin: round; }
 .fig-limb.far { stroke: #64748b; }
 .fig-limb.hot { stroke: var(--hot); }

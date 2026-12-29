@@ -256,12 +256,13 @@
     const x = weekOf(state.me, w) || { s: [0, 0, 0] };
     return card('Weekly check-in',
       h('p', { class: 'muted' }, 'Once a week, about a minute. Everything here is optional, and your brothers can see it.'),
-      h('h3', {}, 'How do your legs feel?'),
+      // ph-no-capture keeps this part out of the visit stats and recordings. How someone's body feels is for the brothers only.
+      h('div', { class: 'private ph-no-capture' }, h('h3', {}, 'How do your legs feel?'),
       h('div', { class: 'seg', role: 'group', 'aria-label': 'How your legs feel' }, P.feels.map((f, i) => h('button', { type: 'button', id: `feel-${i}`, 'aria-pressed': String(x.f === i), onclick: () => editWeek(w, (e) => { if (e.f === i) delete e.f; else e.f = i; }) }, f))),
       x.f === 2 && h('p', {}, 'Take an extra rest day and stop a few reps early next time.'),
-      x.f === 3 && h('p', {}, 'Skip whatever causes it and use the easier version. Sharp pain, swelling, or pain that lasts more than a week is worth a doctor or physical therapist.'),
+      x.f === 3 && h('p', {}, 'Skip whatever causes it and use the easier version. Sharp pain, swelling, or pain that lasts more than a week is worth a doctor or physical therapist.')),
       h('h3', {}, 'Your best this week'),
-      h('div', { class: 'checks' }, Object.entries(P.tests).map(([k, t]) => h('div', { class: 'check' },
+      h('div', { class: 'checks ph-no-capture' }, Object.entries(P.tests).map(([k, t]) => h('div', { class: 'check' },
         h('label', { for: `t-${k}` }, t.name), h('input', { id: `t-${k}`, type: 'number', inputmode: 'numeric', min: 1, max: 999, placeholder: t.unit, value: x.t && x.t[k] ? String(x.t[k]) : '',
           onchange: (e) => { const n = Math.round(Number(e.target.value)); editWeek(w, (d) => { d.t = d.t || {}; if (n > 0 && n < 1000) d.t[k] = n; else delete d.t[k]; if (!Object.keys(d.t).length) delete d.t; }, false); } }),
         h('span', { class: 'muted' }, `Trip goal: ${t.marks[2]} ${t.unit}`)))),
@@ -306,14 +307,14 @@
       h('ul', { class: 'steps' }, P.people.map((p) => {
         const x = weekOf(p, now), ride = state.prep[p].ride;
         const bits = [`${count(p, now)} of ${need(now)} this week`, x && x.f !== undefined && P.feels[x.f].toLowerCase(), ride && ride.on && 'practice ride done'].filter(Boolean);
-        return h('li', {}, h('strong', {}, p), ` ${bits.join(', ')}`);
+        return h('li', { class: 'ph-no-capture' }, h('strong', {}, p), ` ${bits.join(', ')}`);
       }))),
       card('Are we ready?', h('p', {}, 'Four numbers that match what the mountain will ask for. The white line is where each person started.'),
         Object.entries(P.tests).map(([k, t]) => h('div', { class: 'target' }, h('h3', {}, t.name),
           h('p', { class: 'muted' }, `Fair start ${t.marks[0]}, halfway ${t.marks[1]}, trip ready ${t.marks[2]} ${t.unit}. Buys you: ${t.buys.toLowerCase()}.`),
           P.people.map((p) => {
             const list = nums(p, k), last = list[list.length - 1], goal = t.marks[2], pct = (n) => Math.min(100, Math.round(n / goal * 100));
-            return h('div', { class: 'meter' }, h('span', {}, p), h('span', { class: 'track' }, last && h('i', { class: last >= goal ? 'done' : '', style: `width:${pct(last)}%` }), list.length > 1 && h('b', { style: `left:min(${pct(list[0])}%, calc(100% - 2px))` })), h('span', { class: last ? '' : 'muted' }, last ? `${last} ${t.unit}` : 'Not yet'));
+            return h('div', { class: 'meter ph-no-capture' }, h('span', {}, p), h('span', { class: 'track' }, last && h('i', { class: last >= goal ? 'done' : '', style: `width:${pct(last)}%` }), list.length > 1 && h('b', { style: `left:min(${pct(list[0])}%, calc(100% - 2px))` })), h('span', { class: last ? '' : 'muted' }, last ? `${last} ${t.unit}` : 'Not yet'));
           }))),
         h('p', { class: 'muted' }, 'These goals are sensible coaching targets for this trip, not medical cutoffs. Beating your own start matters more than hitting them.')),
     ];
@@ -454,7 +455,7 @@
   }
 
   // ---------- Frame ----------
-  function setMe(name) { state.me = P.people.includes(name) ? name : ''; document.getElementById('who').value = state.me; writeLocal(); if (state.url) queue(); }
+  function setMe(name) { state.me = P.people.includes(name) ? name : ''; document.getElementById('who').value = state.me; writeLocal(); nameVisitor(); if (state.url) queue(); }
 
   function notice() {
     const box = document.getElementById('notice');
@@ -481,6 +482,39 @@
     document.getElementById('countdown').replaceChildren(...(n > 0 ? [h('strong', {}, `${n} ${n === 1 ? 'day' : 'days'}`), ' until the first chairlift. 3 sessions a week, 15 to 30 minutes each.'] : ['Go ride. You earned it.']));
   }
 
+  // ---------- Usage stats ----------
+  // Same PostHog setup as the trip planner, under the same visitor name. See ../app.js.
+  // A link to this page can carry the group code after the #, so that part never leaves the phone.
+  function withoutSecrets(value) {
+    if (typeof value === 'string') return value.replace(/#(code|plan)=[^\s"']*/gi, '');
+    if (Array.isArray(value)) return value.map(withoutSecrets);
+    if (value && Object.getPrototypeOf(value) === Object.prototype) return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, withoutSecrets(v)]));
+    return value;
+  }
+  let stats = null;
+  function nameVisitor() {
+    if (!stats || !state.me) return;
+    const id = `trip-${state.me.toLowerCase()}`;
+    if (stats.get_distinct_id() === id) return;
+    if (stats.get_distinct_id().startsWith('trip-')) stats.reset();
+    stats.identify(id, { name: state.me });
+  }
+  async function startStats({ key, host } = {}) {
+    if (!/^phc_\w+$/.test(key) || !/^https:\/\/(us|eu)\.i\.posthog\.com$/.test(host)) return;
+    try {
+      const { posthog } = await import('../vendor/posthog/posthog.js');
+      posthog.init(key, {
+        api_host: host, defaults: '2026-08-30', person_profiles: 'identified_only',
+        disable_capture_url_hashes: true, before_send: withoutSecrets,
+        disable_surveys: true, enable_recording_console_log: false,
+        session_recording: { maskAllInputs: true, selectMaskingFn: () => 'unmasked', maskCapturedNetworkRequestFn: () => null, recordBody: false, recordHeaders: false, compress_events: false },
+      });
+      stats = posthog;
+      nameVisitor();
+      document.getElementById('recorded').hidden = false;
+    } catch { /* The page works the same without stats. */ }
+  }
+
   async function start() {
     readLocal();
     const [key, ...rest] = location.hash.slice(1).split('=');
@@ -497,8 +531,9 @@
     render();
     try {
       const res = await fetch('../config.json', { cache: 'no-cache' });
-      const { url } = await res.json();
+      const { url, posthog } = await res.json();
       if (typeof url === 'string' && url.startsWith('https://')) state.url = url;
+      startStats(posthog);
     } catch { setStatus("Couldn't reach the group. Your progress is kept on this phone.", true); }
     sync();
   }
