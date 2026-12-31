@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0e2823"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Shrikhand&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>The Big Rewind 2026, with Duke Winderby</title>
+<style>
+html,body{height:100%;overflow:hidden}body{display:flex;flex-direction:column;font-size:1.5vw}
+header{display:flex;align-items:center;justify-content:space-between;gap:2vw;padding:1.4vh 2.5vw}
+header .show{font-size:2.5vw}#clock{font-weight:800;font-size:1.7vw;font-variant-numeric:tabular-nums}
+#stage{flex:1;min-height:0;padding:0 2.5vw;display:flex}
+#scores{display:flex;gap:1.2vw;padding:1.8vh 2.5vw 2.6vh}
+.team{flex:1;min-width:0;background:var(--c);color:var(--dark);border-radius:1vw;padding:1vh 1.4vw;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:1.7vw;transition:opacity .3s,transform .3s}
+.team span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.team b{font:400 2.7vw var(--show);font-variant-numeric:tabular-nums}
+.team.dim{opacity:.3}.team.on{transform:translateY(-1.2vh) scale(1.04)}
+.board{flex:1;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:auto repeat(5,1fr);gap:1.1vh calc(var(--u)*.9)}
+.cat{display:grid;place-items:center;text-align:center;font-weight:800;font-size:calc(var(--u)*1.75);line-height:1.15;padding:.6vh calc(var(--u)*.4) 1vh}
+.tape{background:var(--cream);color:var(--dark);border-radius:calc(var(--u)*.8);display:flex;flex-direction:column;justify-content:center;align-items:center;font:400 calc(var(--u)*3.5)/1 var(--show);position:relative;overflow:hidden}
+.tape::after{content:"";position:absolute;inset:auto 0 0;height:1.2vh;background:linear-gradient(var(--coral) 0 33%,var(--gold) 33% 66%,var(--mint) 66%)}
+.tape.used{background:none;border:calc(var(--u)*.18) solid var(--line)}.tape.used::after{display:none}
+.reels{display:flex;gap:calc(var(--u)*2)}.reels i{width:calc(var(--u)*2);height:calc(var(--u)*2);border-radius:50%;border:calc(var(--u)*.3) dashed var(--line)}
+.full{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:3vh;animation:pop .3s ease-out}
+.full .tag{font-weight:800;font-size:calc(var(--u)*2);color:var(--gold)}.full .q{font-size:calc(var(--u)*4.1);font-weight:700;line-height:1.2;max-width:calc(var(--u)*84);text-wrap:balance}
+.full .ans{font-family:var(--show);font-size:calc(var(--u)*6);line-height:1.08;color:var(--gold);max-width:calc(var(--u)*88)}.full .fact{font-size:calc(var(--u)*2.1);color:var(--soft);max-width:calc(var(--u)*68)}
+.full h1{font-size:calc(var(--u)*8.4)}.full .msg{font-weight:800;font-size:calc(var(--u)*2.6);padding:1.2vh calc(var(--u)*2.4);border-radius:calc(var(--u)*1)}
+.join{display:flex;align-items:center;gap:calc(var(--u)*5);text-align:left}.join svg{width:calc(var(--u)*25);height:calc(var(--u)*25);border-radius:calc(var(--u)*1.2);display:block}
+.join .code{font-family:var(--show);font-size:calc(var(--u)*7.5);line-height:1;letter-spacing:.06em;color:var(--gold)}.join p{font-size:calc(var(--u)*2)}
+.who{display:flex;gap:calc(var(--u)*1.2);width:calc(var(--u)*92)}.who div{flex:1;border:calc(var(--u)*.25) solid var(--c);border-radius:calc(var(--u)*1);padding:1.2vh calc(var(--u)*1);font-size:calc(var(--u)*1.5);min-height:10vh}.who b{color:var(--c);display:block}
+#bar{height:1.2vh;background:var(--deep)}#bar i{display:block;height:100%;width:0;background:var(--gold)}
+:root{--u:.715vw}#row{flex:1;min-height:0;display:flex;gap:2vw;padding:1.6vh 2.5vw 0}#duke{width:24vw;flex:none;border-radius:1.6vw;overflow:hidden;background:var(--panel)}#duke canvas{width:100%;height:100%;display:block}#stage{padding:0;min-width:0}.full{animation:none!important}.full .q{max-width:none}.full .ans{max-width:none;overflow-wrap:anywhere}.full .fact{max-width:none}.full h1{max-width:100%}.links{font-size:1vw;color:var(--soft)}#vid{position:fixed;inset:0;width:100%;height:100%;background:var(--ink);z-index:6}
+#over{position:fixed;inset:0;display:grid;place-items:center;background:var(--ink);font:400 38vh/1 var(--show);color:var(--gold);text-align:center;z-index:5}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+#gate{position:fixed;inset:0;background:var(--ink);z-index:8;display:grid;place-content:center;gap:20px;text-align:center;padding:24px;font-size:18px}#gate h1{font-size:clamp(40px,7vw,90px)}#gate form{display:grid;gap:14px;max-width:420px;margin:0 auto;width:100%}
+</style></head><body><div class="stripes"></div>
+<header><span class="show">The Big Rewind 2026</span><span id="net" hidden style="color:var(--coral);font-weight:800">Reconnecting…</span><span id="clock"></span></header>
+<div id="bar"><i></i></div><div id="row"><div id="duke"><canvas></canvas></div><div id="stage"></div></div><div id="scores"></div>
+<div id="over" hidden></div><canvas id="fx"></canvas>
+<video id="vid" src="duke/how-to-play.mp4" preload="metadata" playsinline hidden></video><div id="gate"><h1>The Big Rewind 2026</h1><p>Hosted by Duke Winderby. Put this page on your TV, turn the sound up, and press start.</p><form><button class="go" id="go">Start the TV</button><p id="load" style="color:var(--soft)">Loading Duke's voice…</p></form></div><script src="vendor/mqtt.min.js"></script><script src="vendor/peerjs.min.js"></script><script src="vendor/qrcode.js"></script><script src="net.js?v=5"></script><script src="questions.js?v=5"></script><script src="judge.js?v=5"></script><script src="duke/clips.js?v=5"></script><script src="duke/face.js?v=5"></script><script src="duke.js?v=5"></script></body></html>

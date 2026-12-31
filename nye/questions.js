@@ -59,7 +59,7 @@ window.SHOW = {
           { q: 'What did the crew name their Orion spacecraft?', a: 'Integrity', f: 'They also suggested it as a name for a crater on the Moon.' } ] },
         { name: 'Wedding of the Year', c: [
           { q: 'Taylor and Travis were married inside which New York arena?', a: 'Madison Square Garden', ok: 'MSG', f: 'Yes, the same place the Knicks play.' },
-          { q: "Who was the best man?", a: 'Jason Kelce', ok: "Travis's brother", f: "Taylor's brother Austin was the man of honor." },
+          { q: "At that same wedding, who was the best man?", a: 'Jason Kelce', ok: "Travis's brother", f: "Taylor's brother Austin was the man of honor." },
           { q: 'Which comedian officiated the ceremony?', a: 'Adam Sandler', f: 'More than a thousand guests were reportedly invited.' },
           { q: 'Which French fashion house designed what both of them wore?', a: 'Dior', ok: 'Christian Dior', f: 'The designer was Jonathan Anderson.' },
           { q: 'What was the wedding date? Month and day.', a: 'July 3', f: "One day before the country's 250th birthday.", mc: 'They need the exact day.' } ] },

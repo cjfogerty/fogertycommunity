@@ -9,6 +9,7 @@ h1{font-size:44px}.teams{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mid h2{font-size:36px}.mid p{color:var(--soft)}
 #buzz{flex:1;min-height:300px;width:100%;border-radius:32px;font-family:var(--show);font-weight:400;font-size:52px;line-height:1.1;background:var(--panel);color:var(--soft);user-select:none;-webkit-user-select:none;padding:20px}
 #buzz.open{background:var(--c);color:var(--dark);box-shadow:inset 0 -12px 0 #0003}#buzz.open:active{transform:translateY(4px)}#buzz.mine{background:var(--c);color:var(--dark)}#buzz small{display:block;font:600 18px var(--text);margin-top:10px}
+h2{margin:0}.pick{display:grid;gap:12px}.pick b{display:block;margin-bottom:5px}.pick span{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.pick button{padding:4px;min-height:50px;background:var(--cream);color:var(--dark);font-weight:800;font-size:18px}.pick button:disabled{background:none;border:2px solid var(--line);opacity:1}
 footer{padding:14px 20px 24px;text-align:center;font-size:15px;color:var(--soft)}#net{color:var(--gold);text-align:center;padding:8px;font-weight:700}
-</style></head><body><div class="stripes"></div><p id="net" hidden>Reconnecting…</p><main id="app"></main><footer id="foot">Running the show? <a href="mc.html">MC screen</a> or <a href="tv.html">TV screen</a></footer>
-<script src="vendor/mqtt.min.js"></script><script src="vendor/qrcode.js"></script><script src="net.js?v=3"></script><script src="player.js?v=3"></script></body></html>
+</style></head><body><div class="stripes"></div><p id="net" hidden>Reconnecting…</p><main id="app"></main><footer id="foot">Setting up the TV? <a href="duke.html">Open the Duke screen</a></footer>
+<script src="vendor/mqtt.min.js"></script><script src="vendor/peerjs.min.js"></script><script src="vendor/qrcode.js"></script><script src="net.js?v=5"></script><script src="player.js?v=5"></script></body></html>
