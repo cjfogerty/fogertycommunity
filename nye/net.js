@@ -1,0 +1,41 @@
+/* Shared by all three screens. Messages travel through two free public MQTT relays at once
+   (MQTT is a lightweight "post to a topic, everyone subscribed hears it" protocol),
+   so the game keeps going if one relay has a bad night. */
+(function () {
+  const local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && new URLSearchParams(location.search).get('relay');
+  const RELAYS = local ? [local] : ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt'];
+  const rid = n => Array.from(crypto.getRandomValues(new Uint8Array(n)), b => 'ABCDEFGHJKMNPQRSTUVWXYZ'[b % 23]).join('');
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  function connect(room, role, onMsg, onStatus) {
+    const base = 'bigrewind26-fogerty/' + room + '/', sub = base + (role === 'mc' ? 'up' : 'state'), pub = base + (role === 'mc' ? 'state' : 'up');
+    const seen = new Set(); let last = 0;
+    const status = () => onStatus && onStatus(clients.filter(c => c.connected).length);
+    const clients = RELAYS.map(url => {
+      const c = mqtt.connect(url, { protocolVersion: 5, clientId: 'rw' + rid(14), reconnectPeriod: 1500, connectTimeout: 8000, keepalive: 25 });
+      c.on('connect', () => { c.subscribe(sub, { qos: 1 }); status(); api.onup && api.onup(); });
+      c.on('close', status); c.on('error', () => {});
+      c.on('message', (_, buf) => {
+        let m; try { m = JSON.parse(buf.toString()); } catch (e) { return; }
+        if (role === 'mc') { if (!m.mid || seen.has(m.mid)) return; seen.add(m.mid); }
+        else { if (!(m.seq > last)) return; last = m.seq; }
+        onMsg(m);
+      });
+      return c;
+    });
+    const api = { send(m) {
+      const s = JSON.stringify(role === 'mc' ? m : { ...m, mid: rid(12) });
+      const o = role === 'mc' ? { qos: 1, retain: true, properties: { messageExpiryInterval: 43200 } } : { qos: 1 };
+      clients.forEach(c => { if (c.connected) c.publish(pub, s, o); });
+    } };
+    // Phones drop sockets when they sleep; reconnect the moment the screen is back.
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) clients.forEach(c => { if (!c.connected) c.reconnect(); }); });
+    return api;
+  }
+  let wl; async function awake() { try { if (!wl || wl.released) wl = await navigator.wakeLock.request('screen'); } catch (e) {} }
+  document.addEventListener('pointerdown', awake); document.addEventListener('visibilitychange', () => { if (!document.hidden && wl) awake(); });
+  const store = { get(k) { try { return JSON.parse(localStorage.getItem('rewind.' + k)); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem('rewind.' + k, JSON.stringify(v)); } catch (e) {} } };
+  const pts = n => (n < 0 ? '−' : '') + Math.abs(n).toLocaleString('en-US');
+  const qr = t => { const q = qrcode(0, 'M'); q.addData(t); q.make(); return q.createSvgTag({ cellSize: 4, margin: 8, scalable: true }); };
+  const page = f => new URL(f, location.href.split(/[?#]/)[0]).href;
+  window.RW = { connect, rid, esc, store, pts, qr, page };
+})();

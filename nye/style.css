@@ -1,0 +1,13 @@
+:root{--ink:#0e2823;--deep:#091c18;--panel:#173a32;--line:#2d5a4e;--cream:#f7edd8;--soft:#b9cdc1;--dark:#14231f;--coral:#ff7257;--gold:#ffbd3d;--mint:#62d6a8;--sky:#74c8f0;--show:'Shrikhand',Georgia,serif;--text:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;min-height:100%;background:var(--ink);color:var(--cream);font-family:var(--text);font-size:17px;line-height:1.45}
+h1,h2,.show{font-family:var(--show);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:12px;background:var(--panel);color:var(--cream);padding:13px 18px;font-weight:700;min-height:48px;touch-action:manipulation}
+button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.go{background:var(--gold);color:var(--dark)}.yes{background:var(--mint);color:var(--dark)}.no{background:var(--coral);color:var(--dark)}.quiet{background:none;border:2px solid var(--line)}
+input{width:100%;padding:13px 14px;border-radius:12px;border:2px solid var(--line);background:var(--deep);font-size:18px;min-height:50px}
+a{color:var(--gold)}label{font-weight:600;display:block;margin-bottom:6px}
+.stripes{height:15px;background:linear-gradient(var(--coral) 0 5px,var(--gold) 5px 10px,var(--mint) 10px)}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes pop{from{transform:scale(.9);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

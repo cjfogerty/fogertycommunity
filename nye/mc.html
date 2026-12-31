@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0e2823"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Shrikhand&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>The Big Rewind 2026: MC</title>
+<style>
+body{padding-bottom:120px}.wrap{max-width:760px;margin:0 auto;padding:16px;display:grid;gap:16px}.wrap>*{min-width:0}
+.top{display:flex;align-items:center;gap:10px;justify-content:space-between}.top .show{font-size:22px}.top button{min-height:44px;padding:8px 14px}
+.dot{font-size:15px;font-weight:700;color:var(--mint)}.dot.off{color:var(--coral)}
+.say{background:var(--cream);color:var(--dark);border-radius:16px;padding:16px 18px}.say small{display:block;font-size:14px;font-weight:700;color:#6b5f49;margin-bottom:4px}.say p{font-size:21px;font-weight:600;line-height:1.4}
+.ans{border:3px solid var(--gold);border-radius:16px;padding:14px 18px}.ans b{font:400 30px/1.1 var(--show);color:var(--gold);display:block}.ans p{color:var(--soft);margin-top:4px}
+.note{border-radius:12px;background:var(--coral);color:var(--dark);padding:10px 14px;font-weight:700}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1 1 130px}.big{min-height:72px;font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.grid span{font-size:12.5px;font-weight:700;text-align:center;align-self:end;line-height:1.15;overflow-wrap:anywhere}
+.grid button{padding:4px;background:var(--cream);color:var(--dark);font-weight:800}.grid button.used{background:none;border:2px solid var(--line);color:var(--soft);opacity:1}.grid button.drop{background:var(--gold)}
+.t{background:var(--c);color:var(--dark)}.pick{outline:4px solid var(--cream);outline-offset:-4px}
+.bar{position:fixed;inset:auto 0 0;background:var(--deep);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px;z-index:3}.bar button{flex:1;min-width:0;padding:6px;line-height:1.2;background:var(--c);color:var(--dark);overflow:hidden;font-size:15px}.bar b{display:block;font:400 21px var(--show)}
+details{border-top:2px solid var(--line);padding-top:12px}summary{font-weight:700;cursor:pointer;min-height:32px}details>*+*{margin-top:12px}
+.qr{width:180px;background:#fff;border-radius:12px;overflow:hidden}.qr svg{display:block;width:100%;height:auto}.code{font:400 54px/1 var(--show);color:var(--gold);letter-spacing:.08em}
+.inrow{display:grid;grid-template-columns:14px 1fr;gap:10px;align-items:center}.inrow i{height:50px;border-radius:6px;background:var(--c)}.soft{color:var(--soft)}#tm{font-weight:800;color:var(--gold);min-height:1.45em}
+.chk{display:flex;gap:12px;align-items:center;margin:0}.chk input{width:26px;min-height:26px;height:26px;flex:none}
+dialog{border:0;border-radius:18px;background:var(--panel);color:var(--cream);padding:20px;width:min(92vw,400px)}dialog::backdrop{background:#000a}dialog .row{margin-top:14px}dialog button{background:var(--ink)}
+</style></head><body><div class="stripes"></div><div class="wrap" style="padding-bottom:0"><div class="top"><span class="show">MC screen</span><span id="net" class="dot off">Connecting…</span><button class="quiet" data-a="undo" id="undo">Undo</button></div><p id="tm" hidden></p></div><div class="wrap" id="app"></div><div class="bar" id="bar"></div><dialog id="dlg"></dialog>
+<script src="vendor/mqtt.min.js"></script><script src="vendor/qrcode.js"></script><script src="net.js"></script><script src="questions.js"></script><script src="mc.js"></script></body></html>

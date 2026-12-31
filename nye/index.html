@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0e2823"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Shrikhand&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><title>The Big Rewind 2026</title>
+<style>
+body{display:flex;flex-direction:column;min-height:100dvh}
+main{flex:1;display:flex;flex-direction:column;gap:18px;width:100%;max-width:480px;margin:0 auto;padding:24px 20px}
+h1{font-size:44px}.teams{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.teams button{border:3px solid var(--c);background:none}.teams button[aria-pressed=true]{background:var(--c);color:var(--dark)}
+.me{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;border-radius:12px;background:var(--c);color:var(--dark);font-weight:800}
+.q{font-size:20px;font-weight:600}.mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px;text-align:center}
+.mid h2{font-size:36px}.mid p{color:var(--soft)}
+#buzz{flex:1;min-height:300px;width:100%;border-radius:32px;font-family:var(--show);font-weight:400;font-size:52px;line-height:1.1;background:var(--panel);color:var(--soft);user-select:none;-webkit-user-select:none;padding:20px}
+#buzz.open{background:var(--c);color:var(--dark);box-shadow:inset 0 -12px 0 #0003}#buzz.open:active{transform:translateY(4px)}#buzz.mine{background:var(--c);color:var(--dark)}#buzz small{display:block;font:600 18px var(--text);margin-top:10px}
+footer{padding:14px 20px 24px;text-align:center;font-size:15px;color:var(--soft)}#net{color:var(--gold);text-align:center;padding:8px;font-weight:700}
+</style></head><body><div class="stripes"></div><p id="net" hidden>Reconnecting…</p><main id="app"></main><footer id="foot">Running the show? <a href="mc.html">MC screen</a> or <a href="tv.html">TV screen</a></footer>
+<script src="vendor/mqtt.min.js"></script><script src="vendor/qrcode.js"></script><script src="net.js"></script><script src="player.js"></script></body></html>
