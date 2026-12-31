@@ -1,12 +1,13 @@
 const { esc, store, pts } = RW, $ = s => document.querySelector(s), Q = window.SHOW;
-const COLORS = ['#ff7257', '#ffbd3d', '#62d6a8', '#74c8f0'], NAMES = ['Coral Team', 'Gold Team', 'Mint Team', 'Sky Team'];
+const COLORS = ['#74c8f0', '#ff7257', '#ffbd3d', '#62d6a8'], NAMES = ['Boys', 'Girls', 'Gold Team', 'Mint Team'];
+const ROSTER = [['Ben', 'Micah', 'Casey', 'Peter'], ['Jess', 'Melissa', 'Alyssa', 'Maryglenn'], [], []];
 let G, hist = [], players = {}, pend = null, closeT, timerEnd = 0, seq = 0;
 const T = id => G.teams.find(t => t.id === id), R = () => Q.rounds[G.round], clue = () => R().cats[G.k].c[G.r], uid = () => Date.now() + Math.floor(Math.random() * 900);
-function fresh() { return { room: RW.rid(4), game: uid(), phase: 'lobby', round: 0, used: [], drops: [], teams: [0, 1, 2].map(i => ({ id: i, name: NAMES[i], color: COLORS[i], score: 0 })), picker: 0, buzz: null, timer: null, k: 0, r: 0, val: 0, drop: false, shown: false, minus: true, fw: {}, fa: {}, ri: -1, rs: {}, ball: 0, fx: null }; }
+function fresh() { return { v: 2, room: RW.rid(4), game: uid(), phase: 'lobby', round: 0, used: [], drops: [], teams: [0, 1].map(i => ({ id: i, name: NAMES[i], color: COLORS[i], score: 0 })), picker: 0, buzz: null, timer: null, k: 0, r: 0, val: 0, drop: false, shown: false, minus: true, fw: {}, fa: {}, ri: -1, rs: {}, ball: 0, fx: null }; }
 function hide(round) { const n = Q.rounds[round].drops, d = new Set(); while (d.size < n) { const k = Math.floor(Math.random() * 5); if (![...d].some(x => x[0] == k)) d.add(k + '-' + (1 + Math.floor(Math.random() * 4))); } return [...d]; }
 const order = () => [...G.teams].sort((a, b) => a.base - b.base);
 function pub() { // what the TV and phones may see: never an answer before it is revealed
-  const o = { seq: seq = Math.max(seq + 1, Date.now()), game: G.game, phase: G.phase, teams: G.teams.map(({ id, name, color, score }) => ({ id, name, color, score })), picker: G.picker, ball: G.ball, fx: G.fx, timer: G.timer, buzz: G.buzz || { id: 0, open: false, winner: null, out: [] }, players: Object.values(players).map(({ name, team }) => ({ name, team })) };
+  const o = { seq: seq = Math.max(seq + 1, Date.now()), game: G.game, phase: G.phase, teams: G.teams.map(({ id, name, color, score }) => ({ id, name, color, score, ...(G.phase === 'lobby' || G.phase === 'board' ? { roster: ROSTER[id] } : {}) })), picker: G.picker, ball: G.ball, fx: G.fx, timer: G.timer, buzz: G.buzz || { id: 0, open: false, winner: null, out: [] }, players: Object.values(players).map(({ name, team }) => ({ name, team })) };
   if (G.phase === 'board') o.board = { cats: R().cats.map(c => c.name), values: R().values, used: G.used };
   if (G.phase === 'drop') o.cur = { cat: R().cats[G.k].name, team: G.picker };
   if (G.phase === 'clue') o.cur = { cat: R().cats[G.k].name, val: G.val, q: clue().q, drop: G.drop, team: G.drop ? G.picker : null, ...(G.shown ? { answer: clue().a, fact: clue().f } : {}) };
@@ -99,5 +100,5 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-a]')
 document.addEventListener('change', e => { const i = e.target; if (i.id === 'minus') { G.minus = i.checked; sync(); } });
 let deb; document.addEventListener('input', e => { const d = e.target.dataset; if (d.n != null) T(+d.n).name = e.target.value.trim() || NAMES[d.n]; else if (d.fw != null) { if (e.target.value === '') delete G.fw[d.fw]; else G.fw[d.fw] = clampW(T(+d.fw), e.target.value); } else if (d.fa != null) G.fa[d.fa] = e.target.value; else return; clearTimeout(deb); deb = setTimeout(() => { store.set('mc', G); net.send(pub()); }, 400); });
 setInterval(() => { const l = Math.ceil((timerEnd - Date.now()) / 1000), e = $('#tm'); e.hidden = !(G.timer && l > -4); e.textContent = l > 0 ? l + ' seconds left' : "Time's up"; }, 250);
-G = store.get('mc') || fresh(); players = store.get('mcp') || {}; if (G.buzz && G.buzz.open) G.buzz.open = false; G.timer = null;
+G = store.get('mc') || fresh(); players = store.get('mcp') || {}; if (G.phase === 'lobby' && G.v !== 2) { G.teams = fresh().teams; G.picker = 0; G.v = 2; players = {}; } if (G.buzz && G.buzz.open) G.buzz.open = false; G.timer = null;
 let net = RW.connect(G.room, 'mc', on, (n, list) => { const e = $('#net'); e.className = 'dot' + (n ? '' : ' off'); e.textContent = location.hash === '#debug' ? list.join(', ') : n ? `Live, ${n} link${n > 1 ? 's' : ''}` : 'Reconnecting…'; }); net.onup = () => net.send(pub()); sync();

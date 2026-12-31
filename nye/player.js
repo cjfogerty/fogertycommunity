@@ -19,6 +19,8 @@ function view() {
   if (!room) return `<h1>The Big Rewind 2026</h1><p>Type the four letters on the TV.</p><div><label for="code">Room code</label><input id="code" maxlength="4" autocapitalize="characters" autocomplete="off" style="font-size:34px;letter-spacing:.2em;text-align:center"></div><button class="go" data-a="code">Join the game</button>`;
   if (!S) return `<div class="mid"><h2>Finding room ${esc(room)}</h2><p>If this takes more than a few seconds, check the code with your MC.</p><button class="quiet" data-a="leave">Try another code</button></div>`;
   const t = team();
+  const names = S.teams.flatMap(x => x.roster || []);
+  if ((!t || !me.ready) && names.length && !me.other) return `<h1>Tap your name</h1>${S.teams.map(x => `<div><label style="color:${x.color}">${esc(x.name)}</label><div class="teams">${(x.roster || []).map(n => `<button style="--c:${x.color}" data-a="iam" data-v="${x.id}" data-n="${esc(n)}">${esc(n)}${S.players.some(p => p.name === n && p.team === x.id) ? ' (in)' : ''}</button>`).join('')}</div></div>`).join('')}<button class="quiet" data-a="other">I'm not on the list</button>`;
   if (!t || !me.ready) return `<h1>Who's playing?</h1><div><label for="nm">Your name</label><input id="nm" maxlength="16" autocomplete="off" value="${esc(me.name)}"></div><div><label>Your team</label><div class="teams">${S.teams.map(x => `<button style="--c:${x.color}" data-a="team" data-v="${x.id}" aria-pressed="${x.id === me.team}">${esc(x.name)}</button>`).join('')}</div></div><button class="go" data-a="ready">I'm in</button>`;
   const head = `<div class="me" style="--c:${t.color}"><span>${esc(me.name)}, ${esc(t.name)}</span><span>${pts(t.score)}</span></div>`;
   const mid = (h, p) => head + `<div class="mid"><h2>${h}</h2><p>${p}</p></div>`, b = S.buzz, pick = S.teams.find(x => x.id === S.picker);
@@ -58,7 +60,9 @@ app.addEventListener('click', e => {
   if (a === 'leave') { const u = new URL(location.href); u.searchParams.delete('room'); location.href = u; }
   if (a === 'team') { me.name = $('#nm').value; me.team = +b.dataset.v; draw(); }
   if (a === 'ready') { const n = $('#nm').value.trim(); if (!n) return $('#nm').focus(); if (!team()) { b.textContent = 'Pick a team first'; return; } me.name = n; me.room = room; me.ready = true; store.set('me', me); hello(); draw(); }
-  if (a === 'edit') { me.ready = false; draw(); }
+  if (a === 'iam') { me.name = b.dataset.n; me.team = +b.dataset.v; me.room = room; me.ready = true; store.set('me', me); hello(); draw(); }
+  if (a === 'other') { me.other = true; draw(); }
+  if (a === 'edit') { me.ready = false; me.other = false; draw(); }
   if (a === 'fw') { const max = Math.max(team().score, 500), v = Math.round(+$('#fw').value); if ($('#fw').value === '' || !(v >= 0 && v <= max)) return $('#fw').focus(); mine.w = v; net.send({ t: 'fw', pid: me.pid, team: me.team, v }); draw(); }
   if (a === 'rew') { mine.w = null; draw(); } if (a === 'rea') { mine.a = null; draw(); } if (a === 'fa') submit();
 });
