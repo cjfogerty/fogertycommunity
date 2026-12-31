@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated": "2026-12-30T07:22:19-06:00",
-    "last_updated": "2026-12-30",
+    "generated": "2026-12-31T07:20:06-06:00",
+    "last_updated": "2026-12-31",
     "changes": [
-      "Added 14 matching listings: Illinois, 000 Sherwood Camp Rd, Dahinda (49 acres, $435,000, land), 1395 Knox Hwy 15, Dahinda (4 acres, $234,900, 4 bd / 1.5 ba), and 10836 W Timber Rd, Mapleton (6.37 acres, $90,000, land); Missouri, 59 Lakefront Ct, Defiance (5.16 acres, $516,000, land), 15 Timber Valley Ct, Pacific (5.04 acres, $24,900, land), and 198 Evans Ln, Elsberry (6 acres, $450,000, 3 bd / 4 ba); Michigan, 10835 Red Oak Ridge, Howard City (3.75 acres, $595,000, 4 bd / 3 ba), 12231 Jenks St NE, Belding (9.15 acres, $215,000, land), 9570 S Annie Ln, Newaygo (2.18 acres, $54,000, land), Youngman Rd Parcel B, Trufant (10.03 acres, $125,000, land), Youngman Rd Parcel C, Trufant (10.03 acres, $125,000, land), 2560 52nd St SW, Wyoming (2.24 acres, $374,900, 4 bd / 2 ba), 5534 W Clarksville Rd, Lake Odessa (7.13 acres, $615,000, 3 bd / 2.5 ba), and 4724 E Croton Dr, Newaygo (10 acres, $489,000, 5 bd / 2 ba).",
-      "505 Bridle Path Ln, O'Fallon, MO price dropped from $500,000 to $480,000 on Dec 29, 2026 (3.31 acres, 3 bd / 2.5 ba).",
-      "493 N Maple Island Rd, Muskegon, MI went pending ($350,000, 5 acres, 3 bd / 2 ba).",
-      "All 59 Zillow favorites were checked. None were added or removed, and none had a status change."
+      "Added 14 matching listings: Illinois, 16017 W Devils Washboard Rd, Glasford (57.43 acres, $595,000, 2 bd / 1 ba) and 27812 N Karrick St, Glasford (3 acres, $184,000, 2 bd / 2 ba); Iowa / QC area, 1247 32nd Ave E, Milan (52.84 acres, $489,000, land); Missouri, 8921 Allen Rd, Hillsboro (5.39 acres, $100,000, land), 0 Pike #244, Clarksville (15.6 acres, $250,000, land), 451 E Hwy N, Wentzville (4.23 acres, $550,000, 3 bd / 3 ba), and 5803 Forest Dr, Hillsboro (3.13 acres, $650,000, 5 bd / 4 ba); Michigan, Keller Rd, Delton (22.5 acres, $285,000, land), 12779 Wegal Ave NW, Kent City (8.29 acres, $159,900, land), 6226 Henry St, Muskegon (15.55 acres, $350,000, land), 299 N Brooks Rd, Muskegon (3.27 acres, $429,900, 4 bd / 2.5 ba), 1658 66th St, Fennville (4.1 acres, $499,000, 3 bd / 3 ba), 11700 W Barber Rd, Greenville (10.11 acres, $450,000, 5 bd / 2 ba), and 3741 112th Ave, Allegan (29 acres, $575,000, 3 bd / 2 ba).",
+      "8671 Timber Rd, Kewanee, IL went pending as of Dec 30, 2026 ($195,000, 12 acres, 3 bd / 1 ba).",
+      "600 Big Hollow Rd, Festus, MO is contingent as of Dec 31, 2026 ($440,000, 4.98 acres, 5 bd / 3.5 ba).",
+      "All 59 Zillow favorites were checked. None were added or removed, and none had a price or status change."
     ],
     "notes": "Distances are rough driving miles (straight-line from town center x1.25, rounded to 5). Fields are null when the listing does not state them.",
     "criteria": {
@@ -424,11 +424,15 @@
         }
       ],
       "price_note": "$5k drop (per LandSearch)",
-      "status": "active",
+      "status": "pending",
       "status_history": [
         {
           "date": "2026-12-13",
           "status": "active"
+        },
+        {
+          "date": "2026-12-30",
+          "status": "pending"
         }
       ],
       "acres": 12,
@@ -444,8 +448,8 @@
       "distance_from": "Galesburg",
       "is_favorite": false,
       "first_seen": "2026-12-13",
-      "last_checked": "2026-12-30",
-      "status_changed": null,
+      "last_checked": "2026-12-31",
+      "status_changed": "2026-12-30",
       "sold_date": null,
       "removed_date": null,
       "acres_source": "listing page"
@@ -5257,11 +5261,15 @@
         }
       ],
       "price_note": null,
-      "status": "active",
+      "status": "pending",
       "status_history": [
         {
           "date": "2026-12-14",
           "status": "active"
+        },
+        {
+          "date": "2026-12-31",
+          "status": "pending"
         }
       ],
       "acres": 4.98,
@@ -5274,13 +5282,13 @@
         "2-car garage"
       ],
       "woods_note": null,
-      "highlights": "Newer-build ranch with walkout partially finished basement, 5 beds (2 in basement); private rolling lot; Jefferson Co R-VII",
+      "highlights": "Newer-build ranch with walkout partially finished basement, 5 beds (2 in basement); private rolling lot; Jefferson Co R-VII Realtor.com shows Contingent as of Dec 31, 2026.",
       "distance_mi": 50,
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-30",
-      "status_changed": null,
+      "last_checked": "2026-12-31",
+      "status_changed": "2026-12-31",
       "sold_date": null,
       "removed_date": null,
       "acres_source": "listing page",
@@ -14458,7 +14466,7 @@
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
-      "acres_source": "LandGuys listing page (49\u00b1 acres); Redfin lot size 2,121,372 sqft = 48.70 acres",
+      "acres_source": "LandGuys listing page (49± acres); Redfin lot size 2,121,372 sqft = 48.70 acres",
       "listed_date": null,
       "qc_area": false,
       "tags": null
@@ -15069,6 +15077,672 @@
       "sold_date": null,
       "removed_date": null,
       "acres_source": "CENTURY 21 listing page (10 acres)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "landwatch-428285392",
+      "address": "16017 W Devils Washboard Rd, Glasford, IL 61533",
+      "town": "Glasford",
+      "state": "IL",
+      "county": "Peoria",
+      "url": "https://www.landwatch.com/peoria-county-illinois-farms-and-ranches-for-sale/pid/428285392",
+      "source": "LandWatch",
+      "price": 595000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 595000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 57.43,
+      "land_only": false,
+      "beds": 2,
+      "baths": 1.0,
+      "sqft": 960,
+      "year_built": null,
+      "structures": [
+        "Ranch home",
+        "Attached two-car garage",
+        "54 ft x 36 ft Morton building"
+      ],
+      "woods_note": "Balance of the tract is primarily timber, including marketable hardwoods such as walnut",
+      "highlights": "About 16.91 tillable acres and 5.8 acres in CRP; house originally built in the early 1950s. City water, natural gas and private septic. Subject to existing farm tenancy and CRP agreement. MLS PA1270358.",
+      "distance_mi": 50,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "LandWatch listing page (57.43 acres)",
+      "listed_date": "2026-09-22",
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "landwatch-427426880",
+      "address": "27812 N Karrick St, Glasford, IL 61533",
+      "town": "Glasford",
+      "state": "IL",
+      "county": "Fulton",
+      "url": "https://www.landwatch.com/fulton-county-illinois-homes-for-sale/pid/427426880",
+      "source": "LandWatch",
+      "price": 184000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 184000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 3,
+      "land_only": false,
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1920,
+      "year_built": null,
+      "structures": [
+        "Ranch home",
+        "Pole building",
+        "Outbuilding",
+        "Shed"
+      ],
+      "woods_note": "Secluded wooded land",
+      "highlights": "New roof in 2024; well and septic. Description mentions 2–3 bedrooms; the listing summary states 2. LandWatch lists the county as Fulton. MLS PA1268190.",
+      "distance_mi": 50,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "LandWatch listing page (3 acres)",
+      "listed_date": "2026-07-08",
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "landwatch-428442956",
+      "address": "1247 32nd Ave E, Milan, IL 61264",
+      "town": "Milan",
+      "state": "IL",
+      "county": "Rock Island",
+      "url": "https://www.landwatch.com/rock-island-county-illinois-farms-and-ranches-for-sale/pid/428442956",
+      "source": "LandWatch",
+      "price": 489000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 489000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 52.84,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Timbered draws and pockets of cover provide wildlife travel corridors and bedding habitat",
+      "highlights": "About 15.42 tillable acres; located at the dead end of 32nd Avenue south of Camden Park, with east access. Hunting and recreational land.",
+      "distance_mi": 5,
+      "distance_from": "Quad Cities",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "LandWatch listing page (52.84 acres)",
+      "listed_date": "2026-10-07",
+      "qc_area": true,
+      "tags": null
+    },
+    {
+      "id": "zpid-467340132",
+      "address": "8921 Allen Rd, Hillsboro, MO 63050",
+      "town": "Hillsboro",
+      "state": "MO",
+      "county": "Jefferson",
+      "url": "https://www.zillow.com/homedetails/8921-Allen-Rd-Hillsboro-MO-63050/467340132_zpid/",
+      "source": "Zillow",
+      "price": 100000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 100000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 5.39,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Wooded lot with hardwood ridges and mature hardwoods; surrounding land is also largely wooded",
+      "highlights": "Blacktop frontage on Allen Road and gravel lane access on the opposite side. Room for a possible pond; no HOA. MLS 26065457.",
+      "distance_mi": 35,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (5.39 acres)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "zpid-450907989",
+      "address": "0 Pike #244, Clarksville, MO 63336",
+      "town": "Clarksville",
+      "state": "MO",
+      "county": "Pike",
+      "url": "https://www.zillow.com/homedetails/0-Pike-244-Clarksville-MO-63336/450907989_zpid/",
+      "source": "Zillow",
+      "price": 250000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 250000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 15.6,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Predominantly wooded tract with mature tree cover",
+      "highlights": "Frontage along County Road 244; recreational, hunting or private retreat use. MLS 26066274.",
+      "distance_mi": 65,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (15.6 acres)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "zpid-451856869",
+      "address": "451 E Hwy N, Wentzville, MO 63385",
+      "town": "Wentzville",
+      "state": "MO",
+      "county": "St. Charles",
+      "url": "https://www.zillow.com/homedetails/451856869_zpid/",
+      "source": "Zillow",
+      "price": 550000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 550000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 4.23,
+      "land_only": false,
+      "beds": 3,
+      "baths": 3,
+      "sqft": 2260,
+      "year_built": 1968,
+      "structures": [
+        "Ranch home",
+        "Finished basement"
+      ],
+      "woods_note": null,
+      "highlights": "Unrestricted acreage suitable for horses, gardening or hobby farming; private well, with public water and public sewer available. Highway frontage also offers possible commercial or mixed use. Zillow lists 3 baths; description gives 1 full and 2 half baths. MLS 26052590.",
+      "distance_mi": 25,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (4.23 acres)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "mls-26070777",
+      "address": "5803 Forest Dr, Hillsboro, MO 63050",
+      "town": "Hillsboro",
+      "state": "MO",
+      "county": "Jefferson",
+      "url": "https://www.zillow.com/homes/5803-Forest-Dr,Hillsboro,MO-63050_rb/",
+      "source": "Zillow",
+      "price": 650000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 650000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 3.13,
+      "land_only": false,
+      "beds": 5,
+      "baths": 4,
+      "sqft": 3488,
+      "year_built": 2017,
+      "structures": [
+        "Ranch home",
+        "Oversized attached two-car garage",
+        "Storage shed"
+      ],
+      "woods_note": "Ranch home on 3.1 acres surrounded by woods; covered deck overlooks wooded surroundings",
+      "highlights": "Whole-house Generac generator and fenced backyard. Gated Raintree Forest community with required annual country club membership. MLS 26070777.",
+      "distance_mi": 35,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (3.13 acres)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "mls-26060795",
+      "address": "Keller Rd, Delton, MI 49046",
+      "town": "Delton",
+      "state": "MI",
+      "county": "Barry",
+      "url": "https://www.century21.com/homes/detail/mi/delton/keller-rd/lid-P00800000HKfOdLfLZiuOVCyYVN9elUxLE80I9J0",
+      "source": "CENTURY 21",
+      "price": 285000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 285000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 22.5,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Rolling wooded parcel with mature trees, including apple and walnut; wetland area",
+      "highlights": "337 ft of frontage on a spring-fed private lake; fiber internet available. Recently split from a larger parcel. MLS 26060795.",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "CENTURY 21 listing page (22.5 acres)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "zpid-72377186",
+      "address": "12779 Wegal Ave NW, Kent City, MI 49330",
+      "town": "Kent City",
+      "state": "MI",
+      "county": "Kent",
+      "url": "https://www.zillow.com/homedetails/12779-Wegal-Ave-Kent-City-MI-49330/72377186_zpid/",
+      "source": "Zillow",
+      "price": 159900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 159900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 8.29,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Secluded parcel with private pond frontage on a quiet paved cul-de-sac; currently used for agriculture. Zillow showed the listing as 21 hours old. MLS 26064982.",
+      "distance_mi": 25,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (8.29 acres)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "zpid-466851364",
+      "address": "6226 Henry St, Muskegon, MI 49441",
+      "town": "Muskegon",
+      "state": "MI",
+      "county": "Muskegon",
+      "url": "https://www.zillow.com/homedetails/6226-Henry-St-Muskegon-MI-49441/466851364_zpid/",
+      "source": "Zillow",
+      "price": 350000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 350000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 15.55,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Partially wooded parcel",
+      "highlights": "Located in Norton Shores, less than a mile from Lake Michigan; 262 ft of frontage with all utilities at the road. Listing also describes potential to divide the parcel. Redfin lists the location as Norton Shores. MLS 26062027.",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (15.55 acres)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "landwatch-428189892",
+      "address": "299 N Brooks Rd, Muskegon, MI 49442",
+      "town": "Muskegon",
+      "state": "MI",
+      "county": "Muskegon",
+      "url": "https://www.landwatch.com/muskegon-county-michigan-homes-for-sale/pid/428189892",
+      "source": "LandWatch",
+      "price": 429900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 429900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 3.27,
+      "land_only": false,
+      "beds": 4,
+      "baths": 2.5,
+      "sqft": 2168,
+      "year_built": null,
+      "structures": [
+        "Quad-level home",
+        "Two-stall attached garage",
+        "Oversized two-stall detached garage",
+        "Pool house"
+      ],
+      "woods_note": "Listing describes 3.25 wooded acres (listed lot size 3.27 acres)",
+      "highlights": "In-ground pool; new roof in 2023 and new heating system in 2024. MLS 26046189.",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "LandWatch listing page (3.27 acres)",
+      "listed_date": "2026-08-30",
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "landwatch-427924879",
+      "address": "1658 66th St, Fennville, MI 49408",
+      "town": "Fennville",
+      "state": "MI",
+      "county": "Allegan",
+      "url": "https://www.landwatch.com/allegan-county-michigan-homes-for-sale/pid/427924879",
+      "source": "LandWatch",
+      "price": 499000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 499000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 4.1,
+      "land_only": false,
+      "beds": 3,
+      "baths": 3.0,
+      "sqft": 1920,
+      "year_built": null,
+      "structures": [
+        "Renovated home",
+        "32x32 pole barn with electricity",
+        "Vintage barn"
+      ],
+      "woods_note": "Beautifully wooded 4.1-acre property",
+      "highlights": "Private renovated home; pole barn has electricity, concrete floors and two overhead doors. MLS 26043703.",
+      "distance_mi": 40,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "LandWatch listing page (4.1 acres)",
+      "listed_date": "2026-08-18",
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "mls-26059413",
+      "address": "11700 W Barber Rd, Greenville, MI 48838",
+      "town": "Greenville",
+      "state": "MI",
+      "county": "Montcalm",
+      "url": "https://www.zillow.com/homes/11700-W-Barber-Rd,Greenville,MI-48838_rb/",
+      "source": "Zillow",
+      "price": 450000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 450000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 10.11,
+      "land_only": false,
+      "beds": 5,
+      "baths": 2,
+      "sqft": 2562,
+      "year_built": 1973,
+      "structures": [
+        "Ranch home",
+        "Two-car attached garage",
+        "Two-car carport",
+        "24 ft x 30 ft pole barn with electric",
+        "Chicken coop",
+        "Sugar shack"
+      ],
+      "woods_note": "Ranch home on a wooded 10-acre parcel with hunting opportunities",
+      "highlights": "Two 5-acre parcels, large garden area, new septic and drainfield in 2020. MLS 26059413.",
+      "distance_mi": 30,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (10.11 acres)",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": null
+    },
+    {
+      "id": "mls-26056021",
+      "address": "3741 112th Ave, Allegan, MI 49010",
+      "town": "Allegan",
+      "state": "MI",
+      "county": "Allegan",
+      "url": "https://www.zillow.com/homes/3741-112th-Ave,Allegan,MI-49010_rb/",
+      "source": "Zillow",
+      "price": 575000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 575000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 29,
+      "land_only": false,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1176,
+      "year_built": 1992,
+      "structures": [
+        "Home",
+        "Detached extra-large two-stall garage with loft",
+        "24x40 pole barn"
+      ],
+      "woods_note": "29 wooded acres with potential for future timber harvesting",
+      "highlights": "Near Allegan State Game Area and its trails. MLS 26056021.",
+      "distance_mi": 40,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "Zillow listing page (29 acres)",
       "listed_date": null,
       "qc_area": false,
       "tags": null
