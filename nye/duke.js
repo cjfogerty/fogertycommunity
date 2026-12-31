@@ -1,6 +1,11 @@
 /* The Duke show: this page, on the TV, is the whole game. It reads questions, runs buzzers, judges typed answers and keeps score. */
 const { esc, store, pts } = RW, $ = s => document.querySelector(s), Q = window.SHOW, C = window.CLIPS, FAST = +(new URLSearchParams(location.search).get('fast') || 1);
-const ROSTER = [['Ben', 'Micah', 'Casey', 'Peter'], ['Jess', 'Melissa', 'Alyssa', 'Maryglenn']], uid = () => Date.now() + Math.floor(Math.random() * 900), any = (p, n) => p + (1 + Math.floor(Math.random() * n));
+/* Player names come from the link (after the #, so they never reach a server), then from this browser, then the house list. */
+const HOUSE = [['Ben', 'Micah', 'Casey', 'Peter'], ['Jess', 'Melissa', 'Alyssa', 'Mariglenn']];
+const clean = p => Array.isArray(p) ? [0, 1].map(i => (p[i] || []).map(n => String(n).trim().slice(0, 16)).filter(Boolean).slice(0, 12)) : null;
+const fromLink = () => { const m = location.hash.match(/players=([^&]+)/); if (!m) return null; try { return clean(JSON.parse(decodeURIComponent(m[1]))); } catch (e) { return null; } };
+let ROSTER = fromLink() || clean(store.get('roster')) || (location.hash === '#new' ? [[], []] : HOUSE);
+const uid = () => Date.now() + Math.floor(Math.random() * 900), any = (p, n) => p + (1 + Math.floor(Math.random() * n));
 let G, players = {}, net, ac, voice, src, an, gain, seq = 0, epoch = 0, html = {}, pend = null, end = 0, total = 1, counting = false, bits = [];
 const fresh = () => ({ room: RW.rid(4), game: uid(), phase: 'lobby', stage: '', round: 0, used: [], drops: [], teams: [['Boys', '#74c8f0'], ['Girls', '#ff7257']].map(([name, color], id) => ({ id, name, color, score: 0 })), picker: Math.random() < .5 ? 0 : 1, cur: null, buzz: null, typed: null, miss: [], ch: null, timer: null, paused: false, fw: {}, fa: {}, ri: -1, rs: {}, video: false });
 const R = () => Q.rounds[G.round], T = id => G.teams[id], clue = () => R().cats[G.cur.k].c[G.cur.r];
@@ -33,7 +38,7 @@ function run(f) { epoch++; hush(); pend = null; f().catch(e => { if (!(e instanc
 async function show() { G.video = false; G.phase = 'intro'; G.round = 0; G.used = []; G.drops = hide(0); sync(); music(0); await say('welcome'); await board(); }
 async function sideB() { G.round = 1; G.used = []; G.drops = hide(1); G.phase = 'intro'; G.stage = ''; G.cur = null; G.miss = []; G.picker = T(0).score <= T(1).score ? 0 : 1; timer(0); sync(); snd.big(); await say('sideb'); await board(); }
 async function settle() { // a team says the judge got it wrong; the other team decides
-  if (!G.ch) return; const c = G.ch; sync(); await say('chal' + c.other); await until(() => c.res != null, 20000);
+  if (!G.ch) return; const c = G.ch; sync(); await say('chal' + (c.other)); await until(() => c.res != null, 20000);
   if (c.res) { T(c.team).score += c.val * 2; if (!c.someoneGotIt) G.picker = c.team; } G.miss = G.miss.filter(m => m.id !== c.id); G.ch = null; sync(); if (c.res) snd.right(); await say(c.res ? 'allowed' : 'denied');
 }
 async function board() {
@@ -49,7 +54,7 @@ async function tile(id) {
   hush(); const [k, r] = id.split('-').map(Number), key = JUDGE.KEY[G.round][k][r], cid = `${G.round}${k}${r}`; G.used.push(id); G.miss = []; G.typed = null;
   G.cur = { k, r, val: R().values[r], drop: G.drops.includes(id) }; let got = false;
   if (G.cur.drop) {
-    G.phase = 'drop'; G.bet = null; sync(); snd.big(); confetti(260); await say('drop' + G.picker); timer(45000); sync(); await until(() => G.bet != null, 45000); G.cur.val = G.bet ?? R().values[0];
+    G.phase = 'drop'; G.bet = null; sync(); snd.big(); confetti(260); await say('drop' + (G.picker)); timer(45000); sync(); await until(() => G.bet != null, 45000); G.cur.val = G.bet ?? R().values[0];
     G.phase = 'clue'; G.stage = 'read'; timer(0); G.buzz = { id: uid(), open: false, winner: null, out: [] }; sync(); await say(cid + 'q');
     G.stage = 'type'; G.answer = null; timer(30000); sync(); await until(() => G.answer != null, 31000); got = await verdict(G.picker, '', key, false);
   } else {
@@ -73,9 +78,9 @@ async function final() {
   G.phase = 'fcat'; G.stage = ''; G.cur = null; G.miss = []; G.ch = null; G.buzz = null; G.typed = null; G.fw = {}; G.fa = {}; G.rs = {}; G.ri = -1; timer(0); sync(); snd.big(); await say('final'); timer(60000); sync(); music(.12); await until(() => G.fw[0] != null && G.fw[1] != null, 60000);
   for (const i of [0, 1]) G.fw[i] ??= 0; G.phase = 'fclue'; timer(0); sync(); music(0); await say('finalq'); if (!(G.fa[0] != null && G.fa[1] != null)) { timer(45000); sync(); music(.2); await until(() => G.fa[0] != null && G.fa[1] != null, 46000); }
   G.phase = 'freveal'; timer(0); music(0); sync(); await say('finala');
-  for (const i of T(0).score <= T(1).score ? [0, 1] : [1, 0]) { G.ri = i; sync(); await say('said' + i); await wait(900); const ok = JUDGE.judge(JUDGE.FINAL, G.fa[i]); G.rs[i] = ok; T(i).score += (ok ? 1 : -1) * G.fw[i]; if (!ok && G.fa[i] && G.fw[i]) G.miss.push({ id: uid(), team: i, val: G.fw[i], text: G.fa[i], a: Q.final.a }); sync(); ok ? snd.right() : snd.wrong(); await say(ok ? any('right', 6) : any('wrong', 5)); await wait(700); }
+  for (const i of T(0).score <= T(1).score ? [0, 1] : [1, 0]) { G.ri = i; sync(); await say('said' + (i)); await wait(900); const ok = JUDGE.judge(JUDGE.FINAL, G.fa[i]); G.rs[i] = ok; T(i).score += (ok ? 1 : -1) * G.fw[i]; if (!ok && G.fa[i] && G.fw[i]) G.miss.push({ id: uid(), team: i, val: G.fw[i], text: G.fa[i], a: Q.final.a }); sync(); ok ? snd.right() : snd.wrong(); await say(ok ? any('right', 6) : any('wrong', 5)); await wait(700); }
   while (G.miss.length && await until(() => G.ch, 7000)) await settle();
-  G.phase = 'done'; G.miss = []; sync(); snd.big(); confetti(420); const d = T(0).score - T(1).score; await say(d > 0 ? 'win0' : d < 0 ? 'win1' : 'tie'); music(.35); for (let i = 0; i < 6; i++) { await wait(1500); confetti(140); }
+  G.phase = 'done'; G.miss = []; sync(); snd.big(); confetti(420); const d = T(0).score - T(1).score; await say(d ? 'win' + (d > 0 ? 0 : 1) : 'tie'); music(.35); for (let i = 0; i < 6; i++) { await wait(1500); confetti(140); }
 }
 
 /* ---------- messages from phones ---------- */
@@ -122,7 +127,7 @@ function stage(S) {
     if (S.stage === 'reveal') return `<div class="full">${tag}<p class="fact">${esc(c.q)}</p><div class="ans">${esc(c.answer)}</div><p class="fact">${esc(c.fact)}</p></div>`;
     if (S.stage === 'judged') return `<div class="full">${tag}<p class="fact">${esc(c.q)}</p><div class="msg" style="background:${T(S.typed.team).color};color:var(--dark)">${esc(S.typed.name ? S.typed.name + ', ' : '')}${esc(T(S.typed.team).name)}</div><div class="ans" style="color:var(${S.typed.ok ? '--mint' : '--coral'})">${esc(S.typed.text || 'Out of time')}</div></div>`;
     const w = S.stage === 'type' ? T(c.drop ? c.team : b.winner) : null;
-    return `<div class="full">${tag}<div class="q">${esc(c.q)}</div><div class="msg" style="${w ? `background:${w.color};color:var(--dark)` : ''}">${w ? esc(c.drop ? w.name + ' are typing…' : (b.name || w.name) + ' is typing…') : S.stage === 'open' ? (b.out.length ? esc(T(1 - b.out[0]).name) + ', steal it!' : 'Buzz now!') : '&nbsp;'}</div></div>`;
+    return `<div class="full">${tag}<div class="q">${esc(c.q)}</div><div class="msg" style="${w ? `background:${w.color};color:var(--dark)` : ''}">${w ? esc(c.drop ? w.name + ': typing…' : (b.name || w.name) + ' is typing…') : S.stage === 'open' ? (b.out.length ? esc(T(1 - b.out[0]).name) + ', steal it!' : 'Buzz now!') : '&nbsp;'}</div></div>`;
   }
   if (S.phase === 'fcat') return `<div class="full"><div class="tag">The Midnight Question</div><h1>${esc(c.cat)}</h1><p class="q" style="font-size:calc(var(--u)*2.8)">Bet on your phones</p><p class="fact">${S.teams.map(t => esc(t.name) + (S.bets[t.id] ? ': locked in' : ': deciding')).join('. ')}</p></div>`;
   if (S.phase === 'fclue') return `<div class="full"><div class="tag">The Midnight Question: ${esc(c.cat)}</div><div class="q">${esc(c.q)}</div><p class="fact">${S.teams.map(t => esc(t.name) + (S.ans[t.id] ? ': answered' : ': thinking')).join('. ')}</p></div>`;
@@ -157,8 +162,13 @@ function frame(t) { let lv = 0; if (an) { an.getByteTimeDomainData(buf); let q =
 G = Object.assign(fresh(), store.get('duke') || {}); players = store.get('dukep') || {}; G.paused = false; G.video = false; G.ch = null; G.timer = null;
 const bytes = fetch('duke/voice.mp3').then(r => r.arrayBuffer()); bytes.then(() => { $('#load').textContent = 'Duke is ready.'; }, () => { $('#load').textContent = "Duke's voice didn't load. Reload the page."; });
 FACE.init($('#duke canvas'));
+for (const i of [0, 1]) $('#tp' + i).value = ROSTER[i].join(', ');
+if (G.phase !== 'lobby') $('#resume').hidden = false;
+const readForm = () => clean([0, 1].map(i => $('#tp' + i).value.split(/[,\n]/)));
+function adopt() { const n = readForm(); if (JSON.stringify(n) === JSON.stringify(ROSTER)) return; ROSTER = n; store.set('roster', n); if (G.phase === 'lobby') players = {}; }
+$('#copy').addEventListener('click', async () => { const l = RW.page('duke.html') + '#players=' + encodeURIComponent(JSON.stringify(readForm())); try { await navigator.clipboard.writeText(l); $('#copy').textContent = 'Link copied'; } catch (e) { prompt('Copy this link', l); } setTimeout(() => { $('#copy').textContent = 'Copy a link with these names'; }, 3000); });
 $('#gate form').addEventListener('submit', async e => {
-  e.preventDefault(); $('#go').disabled = true; $('#load').textContent = 'Warming up…'; try { ac = new AudioContext(); await ac.resume(); an = ac.createAnalyser(); an.fftSize = 512; gain = ac.createGain(); gain.gain.value = 1.15; an.connect(gain).connect(ac.destination); voice = await ac.decodeAudioData(await bytes); } catch (err) { console.error(err); }
+  e.preventDefault(); adopt(); $('#go').disabled = true; $('#load').textContent = 'Warming up…'; try { ac = new AudioContext(); await ac.resume(); an = ac.createAnalyser(); an.fftSize = 512; gain = ac.createGain(); gain.gain.value = 1.15; an.connect(gain).connect(ac.destination); voice = await ac.decodeAudioData(await bytes); } catch (err) { console.error(err); }
   document.documentElement.requestFullscreen && document.documentElement.requestFullscreen().catch(() => {}); navigator.wakeLock && navigator.wakeLock.request('screen').catch(() => {}); $('#gate').hidden = true;
   net = RW.connect(G.room, 'mc', on, (n, list) => { $('#net').hidden = n > 0; if (location.hash === '#debug') console.log(list.join(', ')); window.LINKS = list; }); net.onup = () => net.send(pub());
   setInterval(clock, 1000); clock(); requestAnimationFrame(frame);

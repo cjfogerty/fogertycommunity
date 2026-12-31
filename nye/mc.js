@@ -1,6 +1,6 @@
 const { esc, store, pts } = RW, $ = s => document.querySelector(s), Q = window.SHOW;
 const COLORS = ['#74c8f0', '#ff7257', '#ffbd3d', '#62d6a8'], NAMES = ['Boys', 'Girls', 'Gold Team', 'Mint Team'];
-const ROSTER = [['Ben', 'Micah', 'Casey', 'Peter'], ['Jess', 'Melissa', 'Alyssa', 'Maryglenn'], [], []];
+const ROSTER = [['Ben', 'Micah', 'Casey', 'Peter'], ['Jess', 'Melissa', 'Alyssa', 'Mariglenn'], [], []];
 let G, hist = [], players = {}, pend = null, closeT, timerEnd = 0, seq = 0;
 const T = id => G.teams.find(t => t.id === id), R = () => Q.rounds[G.round], clue = () => R().cats[G.k].c[G.r], uid = () => Date.now() + Math.floor(Math.random() * 900);
 function fresh() { return { v: 2, room: RW.rid(4), game: uid(), phase: 'lobby', round: 0, used: [], drops: [], teams: [0, 1].map(i => ({ id: i, name: NAMES[i], color: COLORS[i], score: 0 })), picker: 0, buzz: null, timer: null, k: 0, r: 0, val: 0, drop: false, shown: false, minus: true, fw: {}, fa: {}, ri: -1, rs: {}, ball: 0, fx: null }; }
