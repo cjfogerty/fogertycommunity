@@ -88,7 +88,7 @@ function on(m) {
   if (typeof m.pid !== 'string' || !T(m.team)) return; const name = String(m.name || (players[m.pid] || {}).name || '').slice(0, 16);
   if (m.t === 'hi') { const p = players[m.pid], chg = !p || p.name !== name || p.team !== m.team; players[m.pid] = { name, team: m.team }; if (chg) sync(); return; }
   if (m.t === 'start' && G.phase === 'lobby') return run(show);
-  if (m.t === 'howto' && G.phase === 'lobby') { G.video = !G.video; return sync(); }
+  if (m.t === 'howto' && G.phase === 'lobby') return film(!G.video);
   if (m.t === 'host') return host(m);
   if (G.paused) return;
   if (m.t === 'pick' && G.phase === 'board' && m.team === G.picker && !G.pick && !G.ch && /^[0-4]-[0-4]$/.test(m.v) && !G.used.includes(m.v)) G.pick = m.v;
@@ -104,8 +104,16 @@ function on(m) {
   if (m.t === 'fw' && G.phase === 'fcat' && G.fw[m.team] == null) { G.fw[m.team] = Math.min(Math.max(T(m.team).score, 500), Math.max(0, Math.round(+m.v) || 0)); sync(); }
   if (m.t === 'fa' && G.phase === 'fclue' && G.fa[m.team] == null) { G.fa[m.team] = String(m.v).slice(0, 80); sync(); }
 }
+function togglePause() { G.paused = !G.paused; if (ac) G.paused ? ac.suspend() : ac.resume(); if (!G.paused && G.timer) { G.timer = { id: uid(), ms: Math.max(1000, G.left || 1000) }; total = G.timer.ms; end = performance.now() + total; } else G.left = Math.max(0, end - performance.now()); sync(); }
+function film(on) { // play or stop the how-to video; a game in progress waits, then picks up where it was
+  if (on === G.video || (on && counting)) return; G.video = on;
+  if (on) { G.filmPause = G.phase !== 'lobby' && !G.paused; if (G.filmPause) return togglePause(); } else if (G.filmPause) { G.filmPause = false; if (G.paused) return togglePause(); }
+  sync();
+}
 function host(m) {
-  if (m.c === 'pause') { G.paused = !G.paused; if (ac) G.paused ? ac.suspend() : ac.resume(); if (!G.paused && G.timer) { G.timer = { id: uid(), ms: Math.max(1000, G.left || 1000) }; total = G.timer.ms; end = performance.now() + total; } else G.left = Math.max(0, end - performance.now()); sync(); return; }
+  if (m.c === 'video') return film(!G.video);
+  if (G.video && m.c !== 'score') { const waiting = G.filmPause; film(false); if (m.c === 'pause' && waiting) return; }
+  if (m.c === 'pause') return togglePause();
   if (m.c === 'score' && T(m.to) && Math.abs(m.d) === 100) { T(m.to).score += m.d; return sync(); }
   if (m.c === 'midnight') return ball();
   if (m.c === 'new') { store.set('duke', null); store.set('dukep', null); return location.reload(); }
@@ -139,9 +147,9 @@ function put(id, h) { if (html[id] !== h) { html[id] = h; $(id).innerHTML = h; }
 function draw(S) {
   put('#stage', stage(S)); const f = S.phase === 'clue' ? (S.stage === 'type' ? (S.cur.drop ? S.cur.team : S.buzz.winner) : null) : ['board', 'drop'].includes(S.phase) ? S.picker : null;
   put('#scores', S.phase === 'lobby' ? '' : S.teams.map(t => `<div class="team ${t.id === f ? 'on' : ''} ${S.phase === 'clue' && S.stage !== 'reveal' && S.buzz.out.includes(t.id) ? 'dim' : ''}" style="--c:${t.color}"><span>${esc(t.name)}</span><b>${pts(t.score)}</b></div>`).join(''));
-  const v = $('#vid'); if (S.video && v.hidden) { v.hidden = false; v.currentTime = 0; music(0); v.play().catch(() => { G.video = false; sync(); }); } else if (!S.video && !v.hidden) { v.hidden = true; v.pause(); if (S.phase === 'lobby') music(.16); }
+  const v = $('#vid'); if (S.video && v.hidden) { v.hidden = false; v.currentTime = 0; music(0); v.play().catch(() => film(false)); } else if (!S.video && !v.hidden) { v.hidden = true; v.pause(); if (S.phase === 'lobby') music(.16); }
 }
-$('#vid').onended = () => { G.video = false; sync(); };
+$('#vid').onended = () => film(false);
 function tone(f, at, len, type = 'triangle', vol = .16) { if (!ac) return; const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + at; o.type = type; o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .015); g.gain.exponentialRampToValueAtTime(.001, t + len); o.connect(g).connect(ac.destination); o.start(t); o.stop(t + len); }
 const snd = { pick() { tone(330, 0, .12); tone(494, .09, .2); }, open() { tone(880, 0, .14, 'sine', .25); }, buzz() { tone(196, 0, .18, 'square', .09); tone(392, .06, .25, 'square', .09); }, right() { [523, 659, 784, 1047].forEach((f, i) => tone(f, i * .08, .35)); }, wrong() { tone(185, 0, .3, 'sawtooth', .09); tone(139, .22, .5, 'sawtooth', .09); }, time() { [0, .2, .4].forEach(t => tone(247, t, .15, 'square', .08)); }, tick() { tone(660, 0, .09, 'sine'); }, big() { [392, 523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, i * .1, .9)); } };
 const mus = new Audio('duke/music.mp3'); mus.loop = true; let musT;
@@ -151,7 +159,7 @@ const cv = $('#fx'), cx = cv.getContext('2d');
 function confetti(n) { if (matchMedia('(prefers-reduced-motion:reduce)').matches) return; if (cv.width !== innerWidth) { cv.width = innerWidth; cv.height = innerHeight; } const c = ['#ff7257', '#ffbd3d', '#62d6a8', '#74c8f0', '#f7edd8'], idle = !bits.length; for (let i = 0; i < n; i++) bits.push({ x: Math.random() * cv.width, y: -Math.random() * cv.height * .7, v: 2 + Math.random() * 4, w: 6 + Math.random() * 9, r: Math.random() * 6, s: (Math.random() - .5) * .25, d: Math.random() * 6, c: c[i % 5] }); if (idle) fall(); }
 function fall() { cx.clearRect(0, 0, cv.width, cv.height); bits = bits.filter(b => b.y < cv.height + 20); for (const b of bits) { b.y += b.v; b.r += b.s; b.d += .04; cx.save(); cx.translate(b.x + Math.sin(b.d) * 26, b.y); cx.rotate(b.r); cx.fillStyle = b.c; cx.fillRect(-b.w / 2, -b.w / 4, b.w, b.w / 2); cx.restore(); } if (bits.length) requestAnimationFrame(fall); }
 function ball() { // ten-second countdown; the game waits
-  if (counting) return; counting = true; const was = G.paused; if (!was) host({ c: 'pause' }); ac && ac.resume(); hush(); if (G.video) { G.video = false; sync(); } const o = $('#over'); o.hidden = false; let n = 10;
+  if (counting) return; counting = true; const was = G.paused; if (!was) host({ c: 'pause' }); ac && ac.resume(); hush(); if (G.video) film(false); const o = $('#over'); o.hidden = false; let n = 10;
   (function step() { if (n > 0) { o.style.fontSize = ''; o.textContent = n--; snd.tick(); setTimeout(step, 1000); } else { o.style.fontSize = '15vw'; o.textContent = 'Happy New Year!'; speak('newyear'); snd.big(); music(.4); confetti(400); let k = 0; const iv = setInterval(() => { confetti(160); if (++k > 7) clearInterval(iv); }, 1200); setTimeout(() => { o.hidden = true; counting = false; music(G.phase === 'lobby' ? .16 : 0); if (!was && G.paused) host({ c: 'pause' }); }, 15000); } })();
 }
 function clock() { const n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1), s = Math.ceil((m - n) / 1000), z = x => String(x).padStart(2, '0'), eve = n.getMonth() === 11 && n.getDate() === 31; $('#clock').textContent = eve ? `${Math.floor(s / 3600)}:${z(Math.floor(s / 60) % 60)}:${z(s % 60)} until 2027` : ''; if (eve && s === 10) ball(); }
@@ -159,7 +167,7 @@ const buf = new Uint8Array(512);
 function frame(t) { let lv = 0; if (an) { an.getByteTimeDomainData(buf); let q = 0; for (const x of buf) q += (x - 128) ** 2; lv = Math.min(1, Math.max(0, Math.sqrt(q / 512) / 128 * 5 - .08)); } FACE.draw(t / 1000, lv); const i = $('#bar i'); if (end && !G.paused) i.style.width = Math.max(0, (end - performance.now()) / total * 100) + '%'; else if (!end) i.style.width = 0; requestAnimationFrame(frame); }
 
 /* ---------- start ---------- */
-G = Object.assign(fresh(), store.get('duke') || {}); players = store.get('dukep') || {}; G.paused = false; G.video = false; G.ch = null; G.timer = null;
+G = Object.assign(fresh(), store.get('duke') || {}); players = store.get('dukep') || {}; G.paused = false; G.video = false; G.filmPause = false; G.ch = null; G.timer = null;
 const bytes = fetch('duke/voice.mp3').then(r => r.arrayBuffer()); bytes.then(() => { $('#load').textContent = 'Duke is ready.'; }, () => { $('#load').textContent = "Duke's voice didn't load. Reload the page."; });
 FACE.init($('#duke canvas'));
 for (const i of [0, 1]) $('#tp' + i).value = ROSTER[i].join(', ');
