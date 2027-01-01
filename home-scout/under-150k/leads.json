@@ -1,0 +1,4159 @@
+{
+  "meta": {
+    "generated": "2026-12-31",
+    "last_updated": "2026-12-31",
+    "notes": [
+      "Extra under-$150k records that are not already in listings.json.",
+      "Tracked listings at or under $150,000 stay in listings.json. Their desktop screens are in meta.tracked_screens.",
+      "screen_result is pass only if all six checks are pass. Any unknown or flag, with no clear failure, is close-call.",
+      "Title was not searched in public records. Title is unknown unless noted, so no record is an overall pass.",
+      "Desktop screen only, not due diligence."
+    ],
+    "tracked_screens": {
+      "landandfarm-43170340": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing says the parcel has road frontage."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA point and 150 m radius are Zone X. A creek runs through the parcel; nearby riverine mapping is the creek, not a stated floodway."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $8,000/acre, in line with the only other tracked Stark County land listing and below nearby Knox County land medians."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "zpid-95192465": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "unknown",
+            "note": "House price is not comparable to land $/acre, and no same-day house comps were checked for this screen."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "zpid-91378356": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "unknown",
+            "note": "House price is not comparable to land $/acre, and no same-day house comps were checked for this screen."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "zpid-91381003": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "unknown",
+            "note": "House price is not comparable to land $/acre, and no same-day house comps were checked for this screen."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "zpid-91382802": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "FEMA point is Zone X, but Zone AE is within 150 m."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "unknown",
+            "note": "House price is not comparable to land $/acre, and no same-day house comps were checked for this screen."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "zpid-2055226054": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "flag",
+            "note": "About $19,500/acre, above the Knox County active-land median of about $8,900/acre. Other Shepherd Drive lots are similar small subdivision lots."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "zpid-91381216": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "unknown",
+            "note": "House price is not comparable to land $/acre, and no same-day house comps were checked for this screen."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "zpid-91377346": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "unknown",
+            "note": "House price is not comparable to land $/acre, and no same-day house comps were checked for this screen."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "landsearch-5723484": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing says electric and water are on West Four Ridge Road."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $8,800/acre, below the Jefferson County active-land median of about $12,500/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9766512212": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states a paved road."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Listing says downward sloping with a view."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $30,700/acre, near the St. Louis County active-land median of about $28,600/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9306527090": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states blacktop county road frontage."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $33,800/acre, above the Lincoln County median of about $20,000/acre but within the county range up to about $33,800. Not obviously out of line for a surveyed 4-acre homesite."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-7525690541": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Summers Crossing subdivision with paved streets."
+          },
+          "zoning": {
+            "result": "flag",
+            "note": "Deed restrictions include no mobile or modular homes."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $25,000/acre, near the Lincoln County land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9579769908": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing says the lot has its own access off Windy Hill Road and a gravel driveway."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $20,000/acre, at the Lincoln County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9462033464": {
+        "screen": {
+          "access": {
+            "result": "flag",
+            "note": "Angel Woods is reached by a private road."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "pass",
+            "note": "Lot description includes level and rolling hills."
+          },
+          "pricing": {
+            "result": "flag",
+            "note": "About $55,500/acre, above the Kent County active-land median of about $29,900/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-4608290351": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $44,100/acre, above the Kent County land median of about $29,900/acre but inside the county range."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9659716386": {
+        "screen": {
+          "access": {
+            "result": "flag",
+            "note": "Listing access is a private road."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "pass",
+            "note": "Listing describes rolling open hills and wooded land, not extreme slopes."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $5,400/acre, below the Newaygo County land median of about $8,000/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-3960982521": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $14,200/acre, below the Muskegon County land median. Status is pending."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9329633233": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Listing describes scenic ravines and says the parcel must be walked with an agent."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $12,500/acre, at the Montcalm County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9353276568": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $15,000/acre, at the Peoria County active-land median. Tillable portion is cash rented."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-8263933721": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $22,600/acre, below the St. Louis County land median of about $28,600/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9648552913": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "flag",
+            "note": "Listing says deed restrictions apply, without stating how strict they are."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $33,300/acre, above the Lincoln County median but at the top of the county range for small homesites."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-7592359036": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Corner lot fronting Saint Albans Forest Drive and Ossenfort Road."
+          },
+          "zoning": {
+            "result": "flag",
+            "note": "Subdivision indentures set minimum home size (2,800 sq ft ranch / 3,200 sq ft other), plus a $5,000 road buy-in and HOA about $1,100/year."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Listing describes a sloped, heavily wooded walk-out site."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $18,700/acre, below the St. Louis County land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9112156405": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $26,600/acre, at the Ralls County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9343619032": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing says a gravel driveway is already in place."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "FEMA point is Zone X, but riverine wetland is mapped within 100 m, and the address is on West River Drive."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $13,200/acre. Only one Scott County active-land comp is tracked, and this is that listing; price is below many nearby wooded homesites."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-8333235810": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "pass",
+            "note": "Listing describes a flat building site."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $28,700/acre, near the Muscatine County active-land median of about $24,000/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9850584290": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing says the parcel is directly on Hwy 30, with highway frontage and a public maintained road."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "Listing describes the land as low. No FEMA point was checked for this parcel."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Listing topography is 'Level, Low Land'. Low ground can be wet; not described as unbuildable."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $3,500/acre, the low end of Clinton County land and described as under $4,000/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9946376658": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states public road frontage of about 310 feet."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA point and 150 m radius are Zone X. A scenic creek is mentioned; not described as a flood problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $12,500/acre, at the Rock Island County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9416718404": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "City water, sewer, gas and electric are stated, which implies street access."
+          },
+          "zoning": {
+            "result": "flag",
+            "note": "Listing notes a road/HOA fee of about $100/month."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "flag",
+            "note": "About $32,500/acre, above the Rock Island County land median of about $12,500/acre. City utilities may explain part of the premium."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9978924292": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA point and 150 m radius are Zone X. A small creek is along the southern boundary."
+          },
+          "topography": {
+            "result": "pass",
+            "note": "Listing says the south-facing slope is suited to a walkout basement, so the slope is presented as usable."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $13,200/acre, at the Mercer County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9234673092": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing says access is via the cul-de-sac at the north end of Rockshire Drive."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Listing says no HOA."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "Listing describes bluff and bottomland along Joachim Creek. Bottomland can include flood-prone ground; parcel flood extent was not mapped."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Listing describes a towering rock bluff and bottomland."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $5,300/acre, below the Jefferson County land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-7351152090": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Summers Crossing subdivision with paved streets."
+          },
+          "zoning": {
+            "result": "flag",
+            "note": "Deed restrictions and a minimum build of 1,800 sq ft."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Lot description includes sloped down, a walkout lot."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $23,000/acre, near the Lincoln County land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-4308577892": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing places the property off a quiet dirt road."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Listing says buildable, residential zoning."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "FEMA returned no flood zone at the point (unmapped, not a pass). Forested/shrub wetland, pond and riverine are mapped within 100 m. Listing mentions a pond and Prairie Creek."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "flag",
+            "note": "About $26,100/acre, about twice the Montcalm County land median of about $12,500/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-3562540718": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Listing says residential use."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "FEMA point is Zone X, but emergent wetland is mapped within 100 m. Lakefront on Saddlebag Lake."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $24,000/acre, above the Barry County land median of about $13,100/acre, with lake frontage as a value factor."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9949005961": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states 329 feet of paved public road frontage."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Listing says zoned residential and no HOA."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "Listing describes wetland areas and says building may require EGLE permits."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $13,100/acre, at the Barry County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9483322661": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing says access is off East McMillan Road, a corner parcel."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Listing says zoned R-2."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $21,200/acre, below the Muskegon County active-land median of about $39,400/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "zpid-465280507": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states blacktop county road frontage on Willow Creek Road."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Soil evaluation says provisionally suitable for conventional septic. HOA about $42/month."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "FEMA point is Zone X, but Zone AE and 0.2% annual-chance flood hazard are within 150 m, and a pond is mapped within 100 m."
+          },
+          "topography": {
+            "result": "pass",
+            "note": "Listing says gently rolling terrain with a mostly flat layout, and a soil evaluation was completed."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $17,400/acre, at the Franklin County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9753751978": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states gravel frontage on private Hunters Hollow Lane."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Listing says light deed restrictions."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA point is Zone X. A 0.2% annual-chance area is within 150 m, not a mapped floodway."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Lot description includes sloped."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $12,600/acre, below the Lincoln County land median of about $20,000/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9549957538": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing places the tract on a gravel road."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $13,400/acre, at the Mercer County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9571424083": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Corner lot with frontage on Walker Way and Appaloosa Trail."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $25,700/acre, at the Ralls County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9273290113": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Lot at the end of a cul-de-sac."
+          },
+          "zoning": {
+            "result": "flag",
+            "note": "Listing says HOA. Horses allowed."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "pass",
+            "note": "Listing describes rolling acres, not extreme slope."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $20,400/acre, at the Lincoln County land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "mls-26044487": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Cul-de-sac lot in McIntosh Ridge Estates."
+          },
+          "zoning": {
+            "result": "flag",
+            "note": "Listing mentions HOA fees, and another note says Lot 6 is not in an HOA. HOA status conflicts."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "Listing says not in a floodplain, and the FEMA point is Zone X."
+          },
+          "topography": {
+            "result": "pass",
+            "note": "Listing says the front is level cleared ground."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $12,500/acre, below the Lincoln County land median of about $20,000/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "mls-26006528": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Subdivision cul-de-sac lot in The Timbers."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Subdivision lot; HOA about $300/year. No strict use ban stated."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Lot features include sloping. Not described as extreme, but slope should be checked."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $13,500/acre, below the Lincoln County active-land median of about $20,000/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9275617641": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "flag",
+            "note": "HOA covenants and a minimum home size of 1,650 sq ft. No mobile homes stated on related notes."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $20,800/acre, at the Lincoln County land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "realtor-9558065284": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "HOA about $29/month. No strict ban stated."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "FEMA point is Zone X, but Zone A is within 150 m and riverine is mapped within 100 m."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Listing says the wooded corner lot slopes down."
+          },
+          "pricing": {
+            "result": "flag",
+            "note": "About $26,600/acre, about twice the Jefferson County land median of about $12,500/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "landwatch-429136871": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states 242 feet of road frontage."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $10,500/acre, near the Montcalm County active-land median of about $12,500/acre."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "landwatch-429143887": {
+        "screen": {
+          "access": {
+            "result": "flag",
+            "note": "Access is a shared easement driveway to a front gate. Confirm the easement is recorded and usable."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $14,100/acre, at the Peoria County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "mls-26075877": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Subdivision lot; HOA about $425/year. No strict ban stated."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "pass",
+            "note": "Listing describes a gently sloping lot."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $4,900/acre, below the Jefferson County land median. Low price is a plausible value path, not an outlier high."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "mls-26063053": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states 800 feet of frontage on a private paved road."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Described as a buildable wooded lot. HOA about $350/year."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "flag",
+            "note": "About $24,800/acre, well above the Newaygo County active-land median of about $8,000/acre. Small-lot premium; not clearly a bargain."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "mls-26063216": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states paved frontage."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Listing describes scenic ravines. Usable building area is not confirmed."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $12,500/acre, at the Montcalm County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "mls-26063227": {
+        "screen": {
+          "access": {
+            "result": "unknown",
+            "note": "Road access or frontage is not stated on the listing."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "unknown",
+            "note": "No FEMA flood-map result or listing statement was available for this parcel."
+          },
+          "topography": {
+            "result": "flag",
+            "note": "Listing describes scenic ravines. Road frontage is not stated for Parcel C."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $12,500/acre, at the Montcalm County active-land median."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "zpid-467340132": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing states blacktop frontage on Allen Road and a gravel lane on the opposite side."
+          },
+          "zoning": {
+            "result": "pass",
+            "note": "Listing says no HOA."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a flood or wetland problem."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $18,600/acre, near the Jefferson County land median of about $12,500/acre and inside the county range."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      }
+    },
+    "dropped": [
+      {
+        "id": "landwatch-426876124",
+        "address": "Highway NN (Tract 3), Bowling Green, MO",
+        "price": 146610,
+        "acres": 10.86,
+        "reason": "Duplicate of 00 Highway NN, Bowling Green (landwatch-426717527), same 10.86 acres, listed higher at $146,610."
+      },
+      {
+        "id": "landwatch-427912912",
+        "address": "0 Riley Rd & Bennett Trail, Monroe City, MO",
+        "price": 125000,
+        "acres": 4.7,
+        "reason": "Duplicate of tracked Riley Rd and Bennett Trl (realtor-9112156405)."
+      },
+      {
+        "id": "landwatch-425724305",
+        "address": "4006 Concord Lane, Wapello, IA",
+        "price": 52000,
+        "acres": 2.23,
+        "reason": "Duplicate LandWatch listing of 4006 Concord Ln (landwatch-425732513)."
+      },
+      {
+        "id": "landwatch-428178073",
+        "address": "Lazy Acres Road, Protem, MO",
+        "price": 125000,
+        "acres": 5.28,
+        "reason": "Duplicate of landwatch-428200365 Lazy Acres Road."
+      },
+      {
+        "id": "coming-soon-1215-n-main-canton",
+        "address": "1215 N Main St, Canton, IL",
+        "price": 129900,
+        "reason": "Seen as coming soon on a Zillow county page, but the listing's own page was not opened and acreage was not confirmed."
+      },
+      {
+        "id": "coming-soon-1814-n-california-peoria",
+        "address": "1814 N California Ave, Peoria, IL",
+        "price": 85000,
+        "reason": "Seen as coming soon on a Zillow city page, but the listing's own page was not opened and acreage was not confirmed."
+      },
+      {
+        "id": "coming-soon-3217-w-latrobe-peoria",
+        "address": "3217 W Latrobe St, Peoria, IL",
+        "price": 48500,
+        "reason": "Seen as coming soon on a Zillow city page, but the listing's own page was not opened and acreage was not confirmed."
+      },
+      {
+        "id": "coming-soon-717-n-4th-de-soto",
+        "address": "717 N 4th St, De Soto, MO",
+        "price": 145000,
+        "reason": "Seen as coming soon on a Zillow county page, but the listing's own page was not opened and acreage was not confirmed."
+      },
+      {
+        "id": "redfin-keokuk-valley",
+        "address": "0000 Valley Rd, Keokuk, IA",
+        "price": 123900,
+        "acres": 13.0,
+        "reason": "Daily Redfin cache showed it active, but the detail page was not reopened tonight (Redfin blocked fetches), so current status was not verified."
+      },
+      {
+        "id": "redfin-orion-407",
+        "address": "Lot 407 162nd Ave, Orion, IL",
+        "price": 95000,
+        "acres": 5.25,
+        "reason": "Daily Redfin cache only; detail page not reopened tonight, so current status was not verified."
+      },
+      {
+        "id": "redfin-woodland-ln",
+        "address": "10381 Woodland Ln, Newaygo, MI",
+        "price": 54900,
+        "acres": 5.52,
+        "reason": "Daily Redfin cache only; detail page not reopened tonight, so current status was not verified."
+      },
+      {
+        "id": "redfin-tall-oak",
+        "address": "5 Tall Oak Trl, Warrenton area, MO",
+        "price": 100000,
+        "acres": 5.94,
+        "reason": "Daily Redfin cache only; detail page not reopened tonight, so current status was not verified."
+      },
+      {
+        "id": "redfin-county-line",
+        "address": "00000 SE County Line Rd, Mt Pleasant, MI",
+        "price": 59900,
+        "acres": 16.0,
+        "reason": "Daily Redfin cache only; detail page not reopened tonight. Also a pending split and wetlands toward the rear."
+      },
+      {
+        "id": "zoning-wataga",
+        "address": "1456 Greene St, Wataga, IL",
+        "price": 99900,
+        "acres": 3.15,
+        "reason": "Zoning check fails for residential use: listing says zoned M (Restricted Business) and residential dwellings are not allowed. Not re-verified tonight, and dropped as heavily restricted for a home or typical land hold."
+      },
+      {
+        "id": "zoning-centennial",
+        "address": "Lot 2 Centennial, Rock Island, IL",
+        "price": 125000,
+        "acres": 2.72,
+        "reason": "Industrial corner lot marketed for business use, not a land or home opportunity matching the screen's residential/land use. Not re-verified tonight."
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "landwatch-427204266",
+      "address": "24342 North Jackson Road, Canton, IL 61520",
+      "town": "Canton",
+      "state": "IL",
+      "county": "Fulton",
+      "url": "https://www.landwatch.com/fulton-county-illinois-farms-and-ranches-for-sale/pid/427204266",
+      "source": "LandWatch",
+      "price": 99000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 99000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 8.65,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Mature tree line along the south side; small pond",
+      "highlights": "Primarily tillable, planted in soybeans. Road access mentioned. Also shown on Realtor.com Canton land search.",
+      "distance_mi": 40,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing mentions road access."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $11,400/acre, near the Fulton County active-land median of about $7,500/acre and not obviously high."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-428381684",
+      "address": "00 RR 1, Victoria, IL 61523",
+      "town": "Victoria",
+      "state": "IL",
+      "county": "Knox",
+      "url": "https://www.landwatch.com/knox-county-illinois-farms-and-ranches-for-sale/pid/428381684",
+      "source": "LandWatch",
+      "price": 85000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 85000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 5.3,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "About 3.3 acres tillable around a small pond",
+      "highlights": "Build site; blacktop road frontage; across from Snake Den Hollow public land. Electricity and fiber at the road.",
+      "distance_mi": 20,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing states blacktop road frontage."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $16,000/acre, above the Knox County land median of about $8,900/acre but within the county range up to about $19,500/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-423963544",
+      "address": "N IVY LAKE Road, Chillicothe, IL 61523",
+      "town": "Chillicothe",
+      "state": "IL",
+      "county": "Peoria",
+      "url": "https://www.landwatch.com/peoria-county-illinois-undeveloped-land-for-sale/pid/423963544",
+      "source": "LandWatch",
+      "price": 94900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 94900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 5.51,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Mature timber with a natural clearing",
+      "highlights": "Private lake views; rolling topography; natural path into the property. IVC schools.",
+      "distance_mi": 60,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "flag",
+          "note": "Listing describes rolling topography. Not described as extreme."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $17,200/acre, near the Peoria County land median of about $14,100/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-424728126",
+      "address": "COUNTRY VIEW Drive, Peoria, IL 61604",
+      "town": "Peoria",
+      "state": "IL",
+      "county": "Peoria",
+      "url": "https://www.landwatch.com/peoria-county-illinois-undeveloped-land-for-sale/pid/424728126",
+      "source": "LandWatch",
+      "price": 75000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 75000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 4.95,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "About 5 wooded acres with lake frontage",
+      "highlights": "Wooded lakefront lot.",
+      "distance_mi": 55,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $15,200/acre, near the Peoria County land median of about $14,100/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-428023494",
+      "address": "S STONE SCHOOL Road, Trivoli, IL 61569",
+      "town": "Trivoli",
+      "state": "IL",
+      "county": "Peoria",
+      "url": "https://www.landwatch.com/peoria-county-illinois-undeveloped-land-for-sale/pid/428023494",
+      "source": "LandWatch",
+      "price": 129900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 129900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 13.92,
+      "land_only": false,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [
+        "40x30 pole barn",
+        "20x24 concrete pad"
+      ],
+      "woods_note": "Mature trees; 8+ acres tillable; fenced pasture",
+      "highlights": "Hobby farm near Canton Lake and Banner Marsh. Existing electric; previous well and septic. Still listed on Realtor.com.",
+      "distance_mi": 40,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $9,300/acre including a pole barn, below the Peoria County land median of about $14,100/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-428640521",
+      "address": "1600 E WALNUT Street, Canton, IL 61520",
+      "town": "Canton",
+      "state": "IL",
+      "county": "Fulton",
+      "url": "https://www.landwatch.com/fulton-county-illinois-undeveloped-land-for-sale/pid/428640521",
+      "source": "LandWatch",
+      "price": 94900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 94900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 7.52,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Zoned B-1, allowing general business or residential use. Three tax parcels. Also shown on Realtor.com.",
+      "distance_mi": 40,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "pass",
+          "note": "Listing says zoned B-1, allowing general business or residential use."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $12,600/acre, near the Fulton County land median of about $7,500/acre and not obviously out of line."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-427386535",
+      "address": "3.43 acres, N Downend Street, Toulon, IL 61483",
+      "town": "Toulon",
+      "state": "IL",
+      "county": "Stark",
+      "url": "https://www.landwatch.com/stark-county-illinois-farms-and-ranches-for-sale/pid/427386535",
+      "source": "LandWatch",
+      "price": 90000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 90000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 3.43,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Tillable and leased as farmland. Ag-1. In the Toulon TIF district. City water available but not run to the lot.",
+      "distance_mi": 35,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "pass",
+          "note": "Listing says currently zoned Ag-1."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "flag",
+          "note": "About $26,200/acre, more than three times the tracked Stark County wooded listing at about $8,000/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "zillow-91369732",
+      "address": "1365 S State Route 180, Williamsfield, IL 61489",
+      "town": "Williamsfield",
+      "state": "IL",
+      "county": "Knox",
+      "url": "https://www.zillow.com/homedetails/1365-S-State-Route-180-Williamsfield-IL-61489/91369732_zpid/",
+      "source": "Zillow",
+      "price": 139900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 139900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 4.5,
+      "land_only": false,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1864,
+      "year_built": 1900,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "House on 4.5 acres. Daily remarks mention outbuildings, a generator and city water. Zillow showed For sale on Dec 31, 2026.",
+      "distance_mi": 25,
+      "distance_from": "Galesburg",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Property is addressed on State Route 180."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "unknown",
+          "note": "This is a house on acreage, so land $/acre is not a fair comparison, and house comps were not checked for this screen."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "zillow-115709256",
+      "address": "1329 30th Ave, Seaton, IL 61476",
+      "town": "Seaton",
+      "state": "IL",
+      "county": "Mercer",
+      "url": "https://www.zillow.com/homedetails/1329-30th-Ave-Seaton-IL-61476/115709256_zpid/",
+      "source": "Zillow",
+      "price": 149900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 149900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 2.14,
+      "land_only": false,
+      "beds": 3,
+      "baths": 4,
+      "sqft": 2180,
+      "year_built": 1948,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Stone exterior country home on just over 2 acres. Zillow showed For sale, 3 beds, 4 baths, 2,180 sq ft.",
+      "distance_mi": 40,
+      "distance_from": "Quad Cities",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "unknown",
+          "note": "House price is not comparable to land $/acre, and house comps were not checked for this screen."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-427511326",
+      "address": "Wapiti Trl, New Haven, MO 63068",
+      "town": "New Haven",
+      "state": "MO",
+      "county": "Franklin",
+      "url": "https://www.landwatch.com/franklin-county-missouri-land-for-sale/pid/427511326",
+      "source": "LandWatch",
+      "price": 135000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 135000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 5.3,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Mature trees with open space",
+      "highlights": "Deed restrictions; minimum 1,600 sq ft for ranch homes. Soil test completed; survey available. 4-H animals permitted.",
+      "distance_mi": 45,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "flag",
+          "note": "Deed restrictions and a 1,600 sq ft minimum for ranch homes. Described as sensible, but they limit use."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA point and 150 m radius are Zone X. A riverine feature is mapped within 100 m; the listing does not describe flooding."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $25,500/acre, above the Franklin County land median of about $17,400/acre but inside a wide county range."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-425535451",
+      "address": "000 TBD Hill Klein Road, Leslie, MO 63056",
+      "town": "Leslie",
+      "state": "MO",
+      "county": "Franklin",
+      "url": "https://www.landwatch.com/franklin-county-missouri-undeveloped-land-for-sale/pid/425535451",
+      "source": "LandWatch",
+      "price": 54900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 54900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 5.71,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Wooded parcel with mature trees",
+      "highlights": "Wooded 5.71 acres.",
+      "distance_mi": 50,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $9,600/acre, below the Franklin County land median of about $17,400/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-428935462",
+      "address": "12849 Echo Woods Drive, Fletcher, MO 63030",
+      "town": "Fletcher",
+      "state": "MO",
+      "county": "Jefferson",
+      "url": "https://www.landwatch.com/jefferson-county-missouri-recreational-property-for-sale/pid/428935462",
+      "source": "LandWatch",
+      "price": 45000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 45000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 4.0,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Fully wooded",
+      "highlights": "Fully wooded lot at the end of a cul-de-sac.",
+      "distance_mi": 45,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing places the lot at the end of a cul-de-sac."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $11,300/acre, near the Jefferson County land median of about $12,500/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-426717527",
+      "address": "00 Highway NN, Bowling Green, MO 63334",
+      "town": "Bowling Green",
+      "state": "MO",
+      "county": "Pike",
+      "url": "https://www.landwatch.com/pike-county-missouri-farms-and-ranches-for-sale/pid/426717527",
+      "source": "LandWatch",
+      "price": 143895,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 143895
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 10.86,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Wooded back",
+      "highlights": "Blacktop frontage on Hwy NN; new gravel entrance; electric and water at the road. Bardominiums welcome.",
+      "distance_mi": 75,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing states blacktop frontage on Hwy NN."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing describes a gently rolling tract."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $13,300/acre, near the Pike County active-land median of about $16,000/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-427986394",
+      "address": "Sharps Pl, Perry, MO 63462",
+      "town": "Perry",
+      "state": "MO",
+      "county": "Ralls",
+      "url": "https://www.landwatch.com/ralls-county-missouri-undeveloped-land-for-sale/pid/427986394",
+      "source": "LandWatch",
+      "price": 142000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 142000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 7.6,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Already cleared 7.6 acres with a small stocked pond, near Mark Twain Lake.",
+      "distance_mi": 95,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA point and 150 m radius are Zone X. A freshwater pond is mapped within 100 m, matching the listed pond."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $18,700/acre, below the Ralls County land median of about $26,600/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-427993332",
+      "address": "0000 Hwy A, New London, MO 63459",
+      "town": "New London",
+      "state": "MO",
+      "county": "Ralls",
+      "url": "https://www.landwatch.com/ralls-county-missouri-recreational-property-for-sale/pid/427993332",
+      "source": "LandWatch",
+      "price": 70000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 70000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 4.72,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Flat parcel with highway frontage and a dead-end gravel road entrance. No restrictions. Electric, water and internet at the property line.",
+      "distance_mi": 100,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing states direct highway frontage and multiple entrances."
+        },
+        "zoning": {
+          "result": "pass",
+          "note": "Listing says no restrictions."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing describes a flat parcel."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $14,800/acre, below the Ralls County land median of about $26,600/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-427213890",
+      "address": "25 Halyon Estates, Perry, MO 63462",
+      "town": "Perry",
+      "state": "MO",
+      "county": "Ralls",
+      "url": "https://www.landwatch.com/ralls-county-missouri-undeveloped-land-for-sale/pid/427213890",
+      "source": "LandWatch",
+      "price": 92000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 92000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 4.08,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Mark Twain Lake acreage lot. Water, electric and internet at the roadside. No restrictions; campers allowed.",
+      "distance_mi": 95,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "pass",
+          "note": "Listing says no restrictions."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $22,500/acre, near the Ralls County land median of about $26,600/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-428538124",
+      "address": "3528 Hawthorne Ridge Drive, Eureka, MO 63025",
+      "town": "Eureka",
+      "state": "MO",
+      "county": "Jefferson",
+      "url": "https://www.landwatch.com/jefferson-county-missouri-recreational-property-for-sale/pid/428538124",
+      "source": "LandWatch",
+      "price": 32865,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 32865
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 4.04,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Gated subdivision. Power and sewer reported at the street. Mandatory central sewer noted in earlier review. Sloping.",
+      "distance_mi": 15,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing places the lot in a private gated subdivision, which implies subdivision road access."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "flag",
+          "note": "Earlier review noted sloping ground."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $8,100/acre, below the Jefferson County land median of about $12,500/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-425426121",
+      "address": "5 S Park Drive, Hannibal, MO 63401",
+      "town": "Hannibal",
+      "state": "MO",
+      "county": "Marion",
+      "url": "https://www.landwatch.com/marion-county-missouri-undeveloped-land-for-sale/pid/425426121",
+      "source": "LandWatch",
+      "price": 99000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 99000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 5.09,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Zoned multi-family, next to a golf course. Listing suggests duplexes or a single-family home.",
+      "distance_mi": 105,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "pass",
+          "note": "Listing says zoned multi-family, a clear development use."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "flag",
+          "note": "About $19,400/acre, about twice the Marion County land median of about $9,500/acre. In-town multi-family zoning may support the price."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-428200365",
+      "address": "000 Lazy Acres Road, Protem, MO 65733",
+      "town": "Protem",
+      "state": "MO",
+      "county": "Marion (Arkansas)",
+      "url": "https://www.landwatch.com/marion-county-missouri-recreational-property-for-sale/pid/428200365",
+      "source": "LandWatch",
+      "price": 125000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 125000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 5.28,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Wooded",
+      "highlights": "Description places the tract in Marion County, Arkansas, on the north side of Bull Shoals Lake, bordering Corps land. Paved road frontage. About 240 miles from Chesterfield.",
+      "distance_mi": 240,
+      "distance_from": "Chesterfield",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing states paved road frontage."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing describes gently rolling terrain."
+        },
+        "pricing": {
+          "result": "unknown",
+          "note": "No nearby Bull Shoals land comps were compared."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-429118173",
+      "address": "E Lakewood Rd, Twin Lake, MI 49457",
+      "town": "Twin Lake",
+      "state": "MI",
+      "county": "Muskegon",
+      "url": "https://www.landwatch.com/muskegon-county-michigan-recreational-property-for-sale/pid/429118173",
+      "source": "LandWatch",
+      "price": 44900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 44900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 5.0,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Wooded, with natural openings and a trail",
+      "highlights": "Zoned R-1. Listing says not in a FEMA flood zone and 0% mapped wetlands. Access by an unimproved two-track right of way. Gentle roll, about 8% slope.",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "flag",
+          "note": "Access is a county-mapped but unimproved two-track right of way along the north line. Legal status of the ROW should be confirmed."
+        },
+        "zoning": {
+          "result": "pass",
+          "note": "Listing says zoned R-1 Low Density Residential, which permits single-family homes."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "Listing says not in a FEMA flood zone and 0% mapped wetlands. FEMA point check is Zone X."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing describes a gentle roll averaging about 8% slope."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $9,000/acre, well below the Muskegon County land median of about $39,400/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-427941210",
+      "address": "0 V L Holton Rd, Twin Lake, MI 49457",
+      "town": "Twin Lake",
+      "state": "MI",
+      "county": "Muskegon",
+      "url": "https://www.landwatch.com/muskegon-county-michigan-undeveloped-land-for-sale/pid/427941210",
+      "source": "LandWatch",
+      "price": 99000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 99000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 8.46,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Open and wooded",
+      "highlights": "Corner parcel just off Holton Road. HOA none. LandWatch showed Available, updated Dec 31, 2026.",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "pass",
+          "note": "Listing says HOA none."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $11,700/acre, below the Muskegon County land median of about $39,400/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-427082854",
+      "address": "3115 Perch Point Drive, Delton, MI 49046",
+      "town": "Delton",
+      "state": "MI",
+      "county": "Barry",
+      "url": "https://www.landwatch.com/barry-county-michigan-undeveloped-land-for-sale/pid/427082854",
+      "source": "LandWatch",
+      "price": 119000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 119000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 5.2,
+      "land_only": false,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [
+        "manufactured home",
+        "pole barn"
+      ],
+      "woods_note": null,
+      "highlights": "Lakefront on Big Cedar Lake. Sold as-is. Portfolio loan or cash only.",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $22,900/acre including a manufactured home and pole barn, near the Barry County land median of about $13,100/acre for land alone. Not obviously high for lakefront with structures."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-426820758",
+      "address": "0 Grant Street, Bitely, MI 49309",
+      "town": "Bitely",
+      "state": "MI",
+      "county": "Newaygo",
+      "url": "https://www.landwatch.com/newaygo-county-michigan-undeveloped-land-for-sale/pid/426820758",
+      "source": "LandWatch",
+      "price": 47000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 47000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 2.0,
+      "land_only": false,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [
+        "rustic bunk house"
+      ],
+      "woods_note": "Wooded",
+      "highlights": "Lake access to Bluegill Lake; borders Manistee National Forest. About 70 miles from Grand Rapids.",
+      "distance_mi": 70,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "flag",
+          "note": "FEMA point is Zone X, but forested/shrub wetland is mapped within 100 m."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "flag",
+          "note": "About $23,500/acre, above the Newaygo County land median of about $8,000/acre, though a bunk house is included."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-425977228",
+      "address": "7746 N Woodbridge Road, White Cloud, MI 49349",
+      "town": "White Cloud",
+      "state": "MI",
+      "county": "Newaygo",
+      "url": "https://www.landwatch.com/newaygo-county-michigan-undeveloped-land-for-sale/pid/425977228",
+      "source": "LandWatch",
+      "price": 75000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 75000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 10.06,
+      "land_only": false,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [
+        "small cabin in disrepair"
+      ],
+      "woods_note": "Wooded 10 acres",
+      "highlights": "M-37 frontage. Mixed Use zoning. Pond edge, older well, electric pole. East end leads to federal land. LandWatch Available, updated Dec 27, 2026.",
+      "distance_mi": 50,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing states M-37 frontage."
+        },
+        "zoning": {
+          "result": "pass",
+          "note": "Listing says Mixed Use zoning."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $7,500/acre, near the Newaygo County land median of about $8,000/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "residential-beaver-bitely",
+      "address": "Beaver Road, Bitely, MI 49309",
+      "town": "Bitely",
+      "state": "MI",
+      "county": "Newaygo",
+      "url": "https://www.residential.com/l/Beaver-Road-Bitely-MI-49309-11ca1270d9",
+      "source": "Residential.com",
+      "price": 110000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 110000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 20.0,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "All wooded deer woods",
+      "highlights": "County maintained road, power available. Across from Lilley Lake. Price reduced from $124,900 to $110,000. Residential.com showed Active on Dec 31, 2026.",
+      "distance_mi": 70,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing says easily accessed via a county maintained road."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $5,500/acre, below the Newaygo County land median of about $8,000/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "residential-whitefish-newaygo",
+      "address": "00 Whitefish Rd, Newaygo, MI 49337",
+      "town": "Newaygo",
+      "state": "MI",
+      "county": "Montcalm",
+      "url": "https://www.residential.com/l/Whitefish-Road-Newaygo-MI-49337-feb008b184",
+      "source": "Residential.com",
+      "price": 119900,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 119900
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 10.7,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "About 95% wooded",
+      "highlights": "Flag lot behind 11442 Whitefish Rd. Cleared drive to a homesite clearing. Perc test passed. Fairly flat and dry. Residential.com showed Active, $119,900.",
+      "distance_mi": 50,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "flag",
+          "note": "Listing says this is a flag lot tucked back off Whitefish Road, with a cleared drive. Confirm the flag-pole access is deeded."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing says fairly flat and dry, and that a perc test passed."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $11,200/acre, near the Newaygo County land median of about $8,000/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-428566252",
+      "address": "874 Daulton Dr, Tipton, IA 52772",
+      "town": "Tipton",
+      "state": "IA",
+      "county": "Cedar",
+      "url": "https://www.landwatch.com/cedar-county-iowa-undeveloped-land-for-sale/pid/428566252",
+      "source": "LandWatch",
+      "price": 79000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 79000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 2.06,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Cedar Valley Heights acreage lot on a private drive cul-de-sac. $200 annual road fee. Community well fee $35/month.",
+      "distance_mi": 40,
+      "distance_from": "Quad Cities",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing places the lot on a private drive cul-de-sac, reached by hard surface road."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "flag",
+          "note": "About $38,300/acre, high versus larger rural tracts, though this is a subdivision acreage lot."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-425732513",
+      "address": "4006 Concord Ln, Wapello, IA 52653",
+      "town": "Wapello",
+      "state": "IA",
+      "county": "Louisa",
+      "url": "https://www.landwatch.com/louisa-county-iowa-undeveloped-land-for-sale/pid/425732513",
+      "source": "LandWatch",
+      "price": 52000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 52000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 2.23,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Concord Ridge lot near Heritage Oaks Golf Course. Chip-and-seal road, underground electric, shared well.",
+      "distance_mi": 125,
+      "distance_from": "Quad Cities",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing states a chip-and-seal road."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "flag",
+          "note": "FEMA point is Zone X, but Zone A is within 150 m."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $23,300/acre, above the one tracked Louisa County land figure of about $12,000/acre, but a subdivision lot."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-428114505",
+      "address": "26842 Sieverding Ridge Road, Bellevue, IA 52031",
+      "town": "Bellevue",
+      "state": "IA",
+      "county": "Jackson",
+      "url": "https://www.landwatch.com/jackson-county-iowa-homesite-for-sale/pid/428114505",
+      "source": "LandWatch",
+      "price": 95000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 95000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 2.44,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Plenty of mature trees",
+      "highlights": "Subdivision just outside Bellevue. Slope to the rear allows a walkout.",
+      "distance_mi": 65,
+      "distance_from": "Quad Cities",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing says a slope to the rear allows a walkout, presented as usable."
+        },
+        "pricing": {
+          "result": "flag",
+          "note": "About $38,900/acre, well above the one tracked Jackson County land figure of about $7,300/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-428306863",
+      "address": "38221 268th Street, Bellevue, IA 52031",
+      "town": "Bellevue",
+      "state": "IA",
+      "county": "Jackson",
+      "url": "https://www.landwatch.com/jackson-county-iowa-homesite-for-sale/pid/428306863",
+      "source": "LandWatch",
+      "price": 120000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 120000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 2.16,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "New subdivision residential lot. Listing agent is related to the seller.",
+      "distance_mi": 65,
+      "distance_from": "Quad Cities",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "flag",
+          "note": "About $55,600/acre, well above the one tracked Jackson County land figure of about $7,300/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-425615208",
+      "address": "Parcel 6 Kingston Road, Ionia, MI 48846",
+      "town": "Ionia",
+      "state": "MI",
+      "county": "Ionia",
+      "url": "https://www.landwatch.com/ionia-county-michigan-undeveloped-land-for-sale/pid/425615208",
+      "source": "LandWatch",
+      "price": 55000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 55000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 2.0,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Building site in South Ionia. No manufactured homes.",
+      "distance_mi": 40,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Road access or frontage is not stated on the listing."
+        },
+        "zoning": {
+          "result": "flag",
+          "note": "Listing says no manufactured homes."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA flood map at the listing point is Zone X (minimal flood hazard), and the listing does not describe a floodway or extensive wetlands."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $27,500/acre, above the one tracked Ionia County land figure of about $11,000/acre, but a 2-acre building site."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-426503811",
+      "address": "V/L Hyde Park Road, Sylvan Beach, MI 49461",
+      "town": "Sylvan Beach",
+      "state": "MI",
+      "county": "Muskegon",
+      "url": "https://www.landwatch.com/muskegon-county-michigan-undeveloped-land-for-sale/pid/426503811",
+      "source": "LandWatch",
+      "price": 135600,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 135600
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 3.39,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Corner lot with paved frontage on Hyde Park Rd and Holton-Whitehall Rd. Subject to township split approval and driveway permit.",
+      "distance_mi": 60,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing states paved road frontage on both Hyde Park Road and Holton-Whitehall Road."
+        },
+        "zoning": {
+          "result": "flag",
+          "note": "Subject to township split approval. Legal description is not yet established."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing says dry with gently rolling terrain."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $40,000/acre, near the Muskegon County land median of about $39,400/acre."
+        },
+        "title": {
+          "result": "flag",
+          "note": "Parcel is subject to a township split, and tax and legal descriptions would come from the parent parcel. Title and parcel identity are not settled."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-426503814",
+      "address": "V/L W Holton Whitehall Road, Whitehall, MI 49461",
+      "town": "Whitehall",
+      "state": "MI",
+      "county": "Muskegon",
+      "url": "https://www.landwatch.com/muskegon-county-michigan-undeveloped-land-for-sale/pid/426503814",
+      "source": "LandWatch",
+      "price": 90400,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 90400
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 2.26,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Lot A. Paved road frontage and electric at the street. Subject to township split approval and driveway permit.",
+      "distance_mi": 60,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing states paved road frontage."
+        },
+        "zoning": {
+          "result": "flag",
+          "note": "Subject to township split approval."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing says dry with natural rolling elevation."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $40,000/acre, near the Muskegon County land median."
+        },
+        "title": {
+          "result": "flag",
+          "note": "Split is not complete; legal description would come from the parent parcel."
+        }
+      },
+      "screen_result": "close-call"
+    },
+    {
+      "id": "landwatch-426514731",
+      "address": "VL 8.74 Whitehall Road, Muskegon, MI 49445",
+      "town": "Muskegon",
+      "state": "MI",
+      "county": "Muskegon",
+      "url": "https://www.landwatch.com/muskegon-county-michigan-undeveloped-land-for-sale/pid/426514731",
+      "source": "LandWatch",
+      "price": 129000,
+      "price_history": [
+        {
+          "date": "2026-12-31",
+          "price": 129000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2026-12-31",
+          "status": "active"
+        }
+      ],
+      "acres": 8.74,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": null,
+      "highlights": "Corner parcel, zoned NC Neighborhood Commercial. Mostly cleared and level. Divisions subject to municipal approval.",
+      "distance_mi": 45,
+      "distance_from": "Grand Rapids",
+      "is_favorite": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": null,
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing states frontage on both Whitehall Road and W Michillinda Road."
+        },
+        "zoning": {
+          "result": "pass",
+          "note": "Listing says zoned NC, Neighborhood Commercial, a clear commercial highest-and-best-use."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result or listing statement was available for this parcel."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing says mostly cleared with a level layout."
+        },
+        "pricing": {
+          "result": "pass",
+          "note": "About $14,800/acre, below the Muskegon County land median of about $39,400/acre."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call"
+    }
+  ]
+}
