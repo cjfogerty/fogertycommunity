@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated": "2026-12-31",
-    "last_updated": "2026-12-31",
+    "generated": "2027-01-01",
+    "last_updated": "2027-01-01",
     "notes": [
       "Extra under-$150k records that are not already in listings.json.",
       "Tracked listings at or under $150,000 stay in listings.json. Their desktop screens are in meta.tracked_screens.",
@@ -1490,6 +1490,93 @@
           }
         },
         "screen_result": "close-call"
+      },
+      "landwatch-429152127": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing places the lot at the front of The Saddlze development on Appaloosa Trail, closest to Route J."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "FEMA point is Zone X; Zone A occurs within 150 m of the listing point."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "pass",
+            "note": "About $26,053/acre, similar to other tracked Ralls County small wooded lots."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "landwatch-429152117": {
+        "screen": {
+          "access": {
+            "result": "pass",
+            "note": "Listing says a hard-surface road leads all the way to the property from Monroe City."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "flag",
+            "note": "FEMA point is Zone X; Zone A occurs within 150 m of the listing point."
+          },
+          "topography": {
+            "result": "pass",
+            "note": "Listing describes land suitable for a walkout basement, with a stream running through the property."
+          },
+          "pricing": {
+            "result": "flag",
+            "note": "About $23,023/acre, higher per acre than other tracked Marion County land, most of which is larger acreage."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
+      },
+      "landwatch-427646181": {
+        "screen": {
+          "access": {
+            "result": "flag",
+            "note": "Listing says the lot is situated on a private road; maintenance terms are not stated."
+          },
+          "zoning": {
+            "result": "unknown",
+            "note": "Zoning or deed restrictions are not stated on the listing."
+          },
+          "environmental": {
+            "result": "pass",
+            "note": "FEMA point and 150 m radius are Zone X."
+          },
+          "topography": {
+            "result": "unknown",
+            "note": "Topography and soils are not described on the listing."
+          },
+          "pricing": {
+            "result": "flag",
+            "note": "About $37,712/acre, well above other tracked Newaygo County land; the parcel includes riverfront."
+          },
+          "title": {
+            "result": "unknown",
+            "note": "No title search was done, and the listing does not state title condition."
+          }
+        },
+        "screen_result": "close-call"
       }
     },
     "dropped": [
@@ -1754,8 +1841,107 @@
         "price": 135000,
         "acres": 11.2,
         "reason": "Off market on residential.com when checked earlier."
+      },
+      {
+        "id": "landwatch-427941210",
+        "address": "0 V L Holton Rd Road, Twin Lake, MI 49457",
+        "price": 99000,
+        "acres": 8.46,
+        "reason": "Duplicate of tracked 0 V L Holton Rd, Twin Lake, MI (8.46 acres, $99,000)."
+      },
+      {
+        "id": "landwatch-427171419",
+        "address": "31927 County Highway 12, Center City, MN 55012",
+        "price": 149000,
+        "acres": 10,
+        "reason": "Unverified: the listed $149,000 price matches Lot 2, which the description marks pending."
       }
-    ]
+    ],
+    "changes": [
+      "Added 5 expanded Midwest records from Wisconsin and Minnesota and 3 tracked-region records.",
+      "401 Deep Forest Dr, Hawk Point, MO is off market; the original listing page returned 404."
+    ],
+    "expanded_rotation": {
+      "last_date": "2027-01-01",
+      "last_states": [
+        "WI",
+        "MN"
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "states": [
+            "WI",
+            "MN"
+          ]
+        }
+      ]
+    },
+    "recheck_rotation": {
+      "last_date": "2027-01-01",
+      "checked": [
+        "landwatch-427204266",
+        "landwatch-428381684",
+        "landwatch-423963544",
+        "landwatch-424728126",
+        "landwatch-428023494",
+        "landwatch-428640521",
+        "landwatch-427386535",
+        "zillow-91369732",
+        "zillow-115709256",
+        "landwatch-427511326",
+        "landwatch-425535451",
+        "landwatch-428935462",
+        "landwatch-426717527",
+        "landwatch-427986394",
+        "landwatch-427993332",
+        "landwatch-427213890",
+        "landwatch-428538124",
+        "landwatch-425426121",
+        "landwatch-428200365",
+        "landwatch-429118173",
+        "landwatch-427941210",
+        "landwatch-427082854",
+        "landwatch-426820758",
+        "landwatch-425977228",
+        "residential-beaver-bitely",
+        "residential-whitefish-newaygo",
+        "landwatch-428566252",
+        "landwatch-425732513",
+        "landwatch-428114505",
+        "landwatch-428306863",
+        "landwatch-425615208",
+        "landwatch-426503811",
+        "landwatch-426503814",
+        "landwatch-426514731",
+        "castlerock-manglos-sheldon",
+        "residential-sawyer-medford",
+        "acrevalue-hwy63-grandview",
+        "acrevalue-cre-westfield",
+        "c21-19th-necedah",
+        "acrevalue-crk-wausau",
+        "acrevalue-1st-crossing-florence",
+        "landwatch-426690059",
+        "acrevalue-cr73-osakis",
+        "landwatch-427887223",
+        "acrevalue-mn16-rushford",
+        "acrevalue-cohwy18-fergus",
+        "landwatch-428168277",
+        "landwatch-426540807",
+        "acrevalue-crane-orr",
+        "acrevalue-baudette",
+        "acrevalue-jacobson",
+        "acrevalue-gonvick",
+        "landwatch-423896076",
+        "c21-norman-625",
+        "acrevalue-chapel-laurel",
+        "residential-knox-750e",
+        "acrevalue-spry-deputy",
+        "c21-alamo-tellcity",
+        "zillow-medora-950w",
+        "landwatch-425886542"
+      ]
+    }
   },
   "records": [
     {
@@ -1794,7 +1980,7 @@
       "distance_from": "Galesburg",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -1870,7 +2056,7 @@
       "distance_from": "Galesburg",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -1946,7 +2132,7 @@
       "distance_from": "Galesburg",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2022,7 +2208,7 @@
       "distance_from": "Galesburg",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2101,7 +2287,7 @@
       "distance_from": "Galesburg",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2177,7 +2363,7 @@
       "distance_from": "Galesburg",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2253,7 +2439,7 @@
       "distance_from": "Galesburg",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2329,7 +2515,7 @@
       "distance_from": "Galesburg",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2405,7 +2591,7 @@
       "distance_from": "Quad Cities",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2481,7 +2667,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2557,7 +2743,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2633,7 +2819,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2709,7 +2895,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2785,7 +2971,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2861,7 +3047,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -2937,7 +3123,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3013,7 +3199,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3089,7 +3275,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3165,7 +3351,7 @@
       "distance_from": "Chesterfield",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3241,7 +3427,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3317,7 +3503,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3396,7 +3582,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3474,7 +3660,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3552,7 +3738,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3628,7 +3814,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3704,7 +3890,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3780,7 +3966,7 @@
       "distance_from": "Quad Cities",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3856,7 +4042,7 @@
       "distance_from": "Quad Cities",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -3932,7 +4118,7 @@
       "distance_from": "Quad Cities",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4008,7 +4194,7 @@
       "distance_from": "Quad Cities",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4084,7 +4270,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4160,7 +4346,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4236,7 +4422,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4312,7 +4498,7 @@
       "distance_from": "Grand Rapids",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4388,7 +4574,7 @@
       "distance_from": "Minneapolis",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4466,7 +4652,7 @@
       "distance_from": "Green Bay",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4544,7 +4730,7 @@
       "distance_from": "Duluth",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4622,7 +4808,7 @@
       "distance_from": "Madison",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4700,7 +4886,7 @@
       "distance_from": "Madison",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4778,7 +4964,7 @@
       "distance_from": "Green Bay",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4856,7 +5042,7 @@
       "distance_from": "Green Bay",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -4934,7 +5120,7 @@
       "distance_from": "Minneapolis",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5012,7 +5198,7 @@
       "distance_from": "Fargo",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5090,7 +5276,7 @@
       "distance_from": "Minneapolis",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5168,7 +5354,7 @@
       "distance_from": "Minneapolis",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5246,7 +5432,7 @@
       "distance_from": "Fargo",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5324,7 +5510,7 @@
       "distance_from": "Madison",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5402,7 +5588,7 @@
       "distance_from": "Fargo",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5480,7 +5666,7 @@
       "distance_from": "Duluth",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5558,7 +5744,7 @@
       "distance_from": "Fargo",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5636,7 +5822,7 @@
       "distance_from": "Duluth",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5714,7 +5900,7 @@
       "distance_from": "Fargo",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5792,7 +5978,7 @@
       "distance_from": "Cincinnati",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5870,7 +6056,7 @@
       "distance_from": "Louisville",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -5948,7 +6134,7 @@
       "distance_from": "Cincinnati",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -6026,7 +6212,7 @@
       "distance_from": "Fort Wayne",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -6104,7 +6290,7 @@
       "distance_from": "Louisville",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -6184,7 +6370,7 @@
       "distance_from": "Evansville",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -6262,7 +6448,7 @@
       "distance_from": "Louisville",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -6340,7 +6526,7 @@
       "distance_from": "Columbus",
       "is_favorite": false,
       "first_seen": "2026-12-31",
-      "last_checked": "2026-12-31",
+      "last_checked": "2027-01-01",
       "status_changed": null,
       "sold_date": null,
       "removed_date": null,
@@ -11630,6 +11816,400 @@
       "priority_region": false,
       "coord_note": "Listing-page coordinates.",
       "straight_line_mi": 46.5
+    },
+    {
+      "id": "landwatch-429076605",
+      "address": "E. Lost Lake Rd, Wausaukee, WI 54177",
+      "town": "Wausaukee",
+      "state": "WI",
+      "county": "Marinette",
+      "url": "https://www.landwatch.com/marinette-county-wisconsin-recreational-property-for-sale/pid/429076605",
+      "source": "LandWatch",
+      "price": 72000,
+      "price_history": [
+        {
+          "date": "2027-01-01",
+          "price": 72000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2027-01-01",
+          "status": "active"
+        }
+      ],
+      "acres": 2.34,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "2.34 acres of hardwoods at Lost Lake; a boat landing is across the road.",
+      "highlights": "Electricity and phone service available at the road.",
+      "distance_mi": 75,
+      "distance_from": "Green Bay",
+      "is_favorite": false,
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": "2026-12-15",
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "unknown",
+          "note": "Listing says the property is quiet and accessible; specific road frontage or an easement is not stated."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result was returned for the listing point."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing describes a gradual 30-foot rise toward the back and a level area near the lake."
+        },
+        "pricing": {
+          "result": "unknown",
+          "note": "About $30,769/acre; no directly comparable local sales were verified."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call",
+      "priority_region": false,
+      "coord_note": "Listing-page coordinates.",
+      "straight_line_mi": 61.3
+    },
+    {
+      "id": "landwatch-421623848",
+      "address": "TBD-Lot 3 N Blackduck Lake Road NE, Hines, MN 56647",
+      "town": "Hines",
+      "state": "MN",
+      "county": "Beltrami",
+      "url": "https://www.landwatch.com/beltrami-county-minnesota-undeveloped-land-for-sale/pid/421623848",
+      "source": "LandWatch",
+      "price": 92500,
+      "price_history": [
+        {
+          "date": "2027-01-01",
+          "price": 92500
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2027-01-01",
+          "status": "active"
+        }
+      ],
+      "acres": 10.6,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Approximately 1,413 feet of Blackduck River frontage; woods are not specifically described.",
+      "highlights": "Lot lines are approximate and not guaranteed.",
+      "distance_mi": 150,
+      "distance_from": "Fargo",
+      "is_favorite": false,
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": "2024-12-09",
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing is on Blackduck Lake Road NE and mentions paved roads."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "flag",
+          "note": "National Wetlands Inventory maps freshwater emergent wetland at the listing point."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "unknown",
+          "note": "About $8,726/acre; no directly comparable local sales were verified."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call",
+      "priority_region": false,
+      "coord_note": "Listing-page coordinates.",
+      "straight_line_mi": 118.9
+    },
+    {
+      "id": "landwatch-429155149",
+      "address": "TBD State Highway 59, Strandquist, MN 56758",
+      "town": "Strandquist",
+      "state": "MN",
+      "county": "Marshall",
+      "url": "https://www.landwatch.com/marshall-county-minnesota-recreational-property-for-sale/pid/429155149",
+      "source": "LandWatch",
+      "price": 78750,
+      "price_history": [
+        {
+          "date": "2027-01-01",
+          "price": 78750
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2027-01-01",
+          "status": "active"
+        }
+      ],
+      "acres": 35,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Mostly CRP cover used for deer hunting; woods are not specifically described.",
+      "highlights": "CRP pays approximately $2,208 per year through 2037.",
+      "distance_mi": 140,
+      "distance_from": "Fargo",
+      "is_favorite": false,
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": "2026-12-31",
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "flag",
+          "note": "Main CRP field is reached directly off the highway; about 4 acres lie across the highway and railroad tracks."
+        },
+        "zoning": {
+          "result": "flag",
+          "note": "About 30.9 acres are enrolled in CRP until 2037; contract terms should be checked for limits on land use."
+        },
+        "environmental": {
+          "result": "pass",
+          "note": "FEMA point and 150 m radius are Zone X."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "unknown",
+          "note": "About $2,250/acre; no directly comparable local sales were verified."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call",
+      "priority_region": false,
+      "coord_note": "Listing-page coordinates.",
+      "straight_line_mi": 110.9
+    },
+    {
+      "id": "landwatch-429008184",
+      "address": "11763 546th St, Gonvick, MN 56644",
+      "town": "Gonvick",
+      "state": "MN",
+      "county": "Clearwater",
+      "url": "https://www.landwatch.com/clearwater-county-minnesota-farms-and-ranches-for-sale/pid/429008184",
+      "source": "LandWatch",
+      "price": 79000,
+      "price_history": [
+        {
+          "date": "2027-01-01",
+          "price": 79000
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2027-01-01",
+          "status": "active"
+        }
+      ],
+      "acres": 4,
+      "land_only": false,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [
+        "Partially finished cabin",
+        "Pole barn",
+        "Deer blind"
+      ],
+      "woods_note": "Farmyard planted with new pine and spruce and native grass cover; east of the Gully Fen Scientific and Natural Area.",
+      "highlights": "Driveway and connected electricity; main cabin section is unfinished.",
+      "distance_mi": 110,
+      "distance_from": "Fargo",
+      "is_favorite": false,
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": "2026-12-05",
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "flag",
+          "note": "Access is by a private dead-end road; deeded access terms are not stated."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result was returned for the listing point."
+        },
+        "topography": {
+          "result": "unknown",
+          "note": "Topography and soils are not described on the listing."
+        },
+        "pricing": {
+          "result": "unknown",
+          "note": "About $19,750/acre; no directly comparable local sales were verified."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call",
+      "priority_region": false,
+      "coord_note": "Listing-page coordinates.",
+      "straight_line_mi": 86.3
+    },
+    {
+      "id": "landwatch-428726063",
+      "address": "TBD 315th Ave (Lots B&C), Laporte, MN 56461",
+      "town": "Laporte",
+      "state": "MN",
+      "county": "Hubbard",
+      "url": "https://www.landwatch.com/hubbard-county-minnesota-recreational-property-for-sale/pid/428726063",
+      "source": "LandWatch",
+      "price": 129500,
+      "price_history": [
+        {
+          "date": "2027-01-01",
+          "price": 129500
+        }
+      ],
+      "price_note": null,
+      "status": "active",
+      "status_history": [
+        {
+          "date": "2027-01-01",
+          "status": "active"
+        }
+      ],
+      "acres": 28.05,
+      "land_only": true,
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "year_built": null,
+      "structures": [],
+      "woods_note": "Rolling hills covered in mature oak hardwoods; borders about 80 acres of public land.",
+      "highlights": "Surveyed; about three-quarters of a mile of trails; Steamboat Lake is across the road.",
+      "distance_mi": 125,
+      "distance_from": "Fargo",
+      "is_favorite": false,
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "status_changed": null,
+      "sold_date": null,
+      "removed_date": null,
+      "acres_source": "listing page",
+      "listed_date": "2026-11-03",
+      "qc_area": false,
+      "tags": [],
+      "availability": "available",
+      "lead_source": null,
+      "lead_note": null,
+      "screen": {
+        "access": {
+          "result": "pass",
+          "note": "Listing describes a gated entrance and approach from the township road."
+        },
+        "zoning": {
+          "result": "unknown",
+          "note": "Zoning or deed restrictions are not stated on the listing."
+        },
+        "environmental": {
+          "result": "unknown",
+          "note": "No FEMA flood-map result was returned for the listing point."
+        },
+        "topography": {
+          "result": "pass",
+          "note": "Listing describes rolling hills; perk testing identified suitable septic locations."
+        },
+        "pricing": {
+          "result": "unknown",
+          "note": "About $4,617/acre; no directly comparable local sales were verified."
+        },
+        "title": {
+          "result": "unknown",
+          "note": "No title search was done, and the listing does not state title condition."
+        }
+      },
+      "screen_result": "close-call",
+      "priority_region": false,
+      "coord_note": "Listing-page coordinates.",
+      "straight_line_mi": 101.7
     }
   ]
 }
